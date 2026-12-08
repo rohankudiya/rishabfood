@@ -405,7 +405,8 @@ mark { background: rgba(234, 165, 62, .35); color: inherit; border-radius: 3px; 
   .nav__toggle i { display: block; width: 18px; height: 1.5px; background: currentColor; transition: transform .3s var(--ease-out); }
   .nav.is-open .nav__toggle i:first-of-type { transform: translateY(3.75px) rotate(45deg); }
   .nav.is-open .nav__toggle i:last-of-type { transform: translateY(-3.75px) rotate(-45deg); }
-  .nav.is-open { background: var(--night); color: var(--cream); }
+  /* backdrop-filter / transform on .nav would make it the containing block of the fixed link panel, collapsing it to the bar's height */
+  .nav.is-open { background: var(--night); color: var(--cream); backdrop-filter: none; transform: none; transition: background-color .35s, color .35s; }
   .nav.is-open .nav__links {
     display: grid; position: fixed; inset: var(--nav-h) 0 0; padding: 32px var(--gutter);
     background: var(--night); align-content: start; gap: 4px;
