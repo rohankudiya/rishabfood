@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rishab Food · Indian, Chinese, Tandoor & Shawarma</title>
+  <meta name="description" content="Charcoal tandoor, Indo-Chinese wok, shawarma spit and dum biryani, cooked to order at Rishab Food. See the full menu and prices, call or WhatsApp to order.">
+  <meta name="theme-color" content="#120D0A">
+  <meta property="og:title" content="Rishab Food · Four fires, one kitchen">
+  <meta property="og:description" content="Tandoor, wok, shawarma spit and dum biryani, cooked to order.">
+  <meta property="og:type" content="restaurant">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+      "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.mjs"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- The 3D kitchen: one fixed WebGL canvas behind the hero, the four fires, the kilo band and the visit section -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="scene-fallback" aria-hidden="true"></div>
+
+  <header class="nav" data-nav>
+    <a class="brand" href="#top" aria-label="Rishab Food, back to top">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">Rishab Food</span>
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="#kitchen">The fires</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Kitchen</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn--solid nav__call" data-call href="#visit">Call to order</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+      <span class="sr">Open menu</span><i></i><i></i>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO: the tandoor. Scrolling down tips the camera over the clay oven's mouth. -->
+    <section class="hero" id="top" data-section="hero">
+      <div class="hero__stage">
+        <div class="wrap hero__content">
+          <p class="eyebrow" data-enter>
+            <span>Indian</span><b>◆</b><span>Chinese</span><b>◆</b><span>Tandoor</span><b>◆</b><span>Shawarma</span>
+          </p>
+          <img class="hero__dev" src="assets/wordmark-dev.svg" alt="ऋषभ फूड" width="492" height="102" data-enter>
+          <h1 class="hero__title" data-split>Four fires. One kitchen.</h1>
+          <p class="hero__lede" data-enter>
+            A charcoal tandoor, a roaring wok, the shawarma spit and sealed dum pots,
+            all cooking to order at Rishab Food.
+          </p>
+          <div class="hero__actions" data-enter>
+            <a class="btn btn--solid" data-call href="#visit">Call to order</a>
+            <a class="btn btn--ghost" href="#menu">See the menu</a>
+          </div>
+          <ul class="hero__facts" data-enter>
+            <li><strong>8</strong><span>menu sections</span></li>
+            <li><strong>₹99</strong><span>shawarma from</span></li>
+            <li><strong>1 kg</strong><span>biryani packs</span></li>
+          </ul>
+        </div>
+        <div class="hero__cue" aria-hidden="true"><span>Scroll into the fire</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- 2. THE FOUR FIRES: pinned for four screens; the 3D object swaps as you scroll, in both directions. -->
+    <section class="fires" id="kitchen" data-section="fires" aria-label="The four fires of the kitchen">
+      <div class="fires__stage">
+        <div class="wrap fires__grid">
+          <ol class="fires__rail" aria-hidden="true">
+            <li><span>01</span>Tandoor</li>
+            <li><span>02</span>Wok</li>
+            <li><span>03</span>Spit</li>
+            <li><span>04</span>Dum</li>
+          </ol>
+
+          <div class="fires__panels">
+            <article class="fire" data-fire="0">
+              <p class="fire__num">01 <span lang="hi">तंदूर</span></p>
+              <h2 class="fire__title">The clay oven</h2>
+              <p class="fire__text">Marinated overnight, roasted over charcoal at the bottom of a clay drum. Naan slaps onto the wall and blisters in a minute.</p>
+              <ul class="fire__dishes">
+                <li><span>Chicken Tandoori</span><em>280 · 450</em></li>
+                <li><span>Chicken Malai Tikka</span><em>230</em></li>
+                <li><span>Classic Paneer Tikka</span><em>190</em></li>
+                <li><span>Cheese Garlic Naan</span><em>75</em></li>
+              </ul>
+              <figure class="fire__photo"><img data-photo="kebab-fire" alt=""></figure>
+            </article>
+
+            <article class="fire" data-fire="1">
+              <p class="fire__num">02 <span lang="hi">चाइनीज़</span></p>
+              <h2 class="fire__title">The wok</h2>
+              <p class="fire__text">Indo-Chinese the way the street likes it: dark manchow, sharp hot n sour, and tandoori chicken basted in Schezwan.</p>
+              <ul class="fire__dishes">
+                <li><span>Veg Manchow Soup</span><em>110</em></li>
+                <li><span>Chicken Hot N Sour Soup</span><em>130</em></li>
+                <li><span>Chicken Schezwan Tandoori</span><em>290 · 480</em></li>
+                <li><span>Veg Sweet Corn Soup</span><em>110</em></li>
+              </ul>
+              <figure class="fire__photo"><img data-photo="manchow" alt=""></figure>
+            </article>
+
+            <article class="fire" data-fire="2">
+              <p class="fire__num">03 <span lang="hi">शावरमा</span></p>
+              <h2 class="fire__title">The shawarma spit</h2>
+              <p class="fire__text">Chicken stacked and turned in front of the heat all day, shaved to order into warm pita with garlic toum and pickles.</p>
+              <ul class="fire__dishes">
+                <li><span>Classic Chicken Shawarma</span><em>99</em></li>
+                <li><span>Famous Chicken Shawarma <b class="tag">Bestseller</b></span><em>125</em></li>
+                <li><span>Peri Peri Spicy Chicken</span><em>120</em></li>
+                <li><span>Traditional Falafel Wrap</span><em>99</em></li>
+              </ul>
+              <figure class="fire__photo"><img data-photo="shawarma" alt=""></figure>
+            </article>
+
+            <article class="fire" data-fire="3">
+              <p class="fire__num">04 <span lang="hi">दम</span></p>
+              <h2 class="fire__title">The sealed pot</h2>
+              <p class="fire__text">Biryani layered, sealed with dough and left on low flame until the rice drinks the masala. Dal makhani simmers overnight.</p>
+              <ul class="fire__dishes">
+                <li><span>Ghee Roast Matka Biryani</span><em>300 · 350</em></li>
+                <li><span>Mutton Dum Biryani</span><em>340</em></li>
+                <li><span>Chicken Dum Biryani</span><em>220</em></li>
+                <li><span>Dal Makhani</span><em>160</em></li>
+              </ul>
+              <figure class="fire__photo"><img data-photo="biryani-handi" alt=""></figure>
+            </article>
+          </div>
+        </div>
+        <div class="fires__progress" aria-hidden="true"><i data-fires-bar></i></div>
+      </div>
+    </section>
+
+    <!-- 3. BIRYANI BY THE KILO: type moment, the numbers tip up in 3D as the band scrolls in. -->
+    <section class="kilo" id="kilo" data-section="kilo">
+      <div class="wrap">
+        <p class="eyebrow eyebrow--plain">Party &amp; family packs · cooked to order</p>
+        <h2 class="kilo__title">Biryani by the kilo</h2>
+        <ul class="kilo__grid" data-kilo></ul>
+        <p class="kilo__note">Served with raita &amp; mirchi ka salan. Order a day ahead for big gatherings.</p>
+        <a class="btn btn--solid" data-whatsapp href="#visit">Order on WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- 4. MENU: rendered from data/menu.json, so it can later come from an admin panel. -->
+    <section class="menu" id="menu" data-section="menu">
+      <div class="wrap">
+        <header class="menu__head">
+          <div>
+            <p class="eyebrow eyebrow--dark">The full menu <span lang="hi">· मेनू</span></p>
+            <h2 class="menu__title">Everything we cook</h2>
+          </div>
+          <div class="menu__tools">
+            <label class="search">
+              <span class="sr">Search dishes</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <input type="search" placeholder="Search paneer, biryani, naan…" data-menu-search autocomplete="off">
+            </label>
+            <div class="diet" role="radiogroup" aria-label="Filter by diet" data-diet>
+              <button type="button" role="radio" aria-checked="true" data-diet-value="all">All</button>
+              <button type="button" role="radio" aria-checked="false" data-diet-value="veg"><i class="mark mark--veg" aria-hidden="true"></i>Veg</button>
+              <button type="button" role="radio" aria-checked="false" data-diet-value="nonveg"><i class="mark mark--nonveg" aria-hidden="true"></i>Non-veg</button>
+            </div>
+          </div>
+        </header>
+
+        <nav class="menu__tabs" aria-label="Menu sections" data-menu-tabs></nav>
+        <div class="menu__body" data-menu-body aria-live="polite"></div>
+        <p class="menu__note" data-menu-note></p>
+      </div>
+    </section>
+
+    <!-- 5. KITCHEN GALLERY: a 3D tunnel of photographs you fly through by scrolling. -->
+    <section class="tunnel" id="gallery" data-section="tunnel" aria-label="Photographs from the kitchen">
+      <div class="tunnel__stage">
+        <div class="tunnel__title">
+          <p class="eyebrow">From the kitchen</p>
+          <h2>Hot off the coals</h2>
+        </div>
+        <div class="tunnel__world" data-tunnel></div>
+      </div>
+    </section>
+
+    <!-- 6. VISIT: the tandoor returns behind the details. -->
+    <section class="visit" id="visit" data-section="visit">
+      <div class="wrap visit__grid">
+        <div>
+          <p class="eyebrow">Visit · call · order</p>
+          <h2 class="visit__title">Come hungry.</h2>
+          <img class="visit__dev" src="assets/wordmark-dev.svg" alt="" width="492" height="102">
+        </div>
+        <div class="visit__card">
+          <dl class="visit__list" data-visit-list></dl>
+          <div class="visit__actions">
+            <a class="btn btn--solid" data-call href="#visit">Call to order</a>
+            <a class="btn btn--ghost" data-whatsapp href="#visit">WhatsApp us</a>
+            <a class="btn btn--ghost" data-directions href="#visit">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true"></span><span class="brand__name">Rishab Food</span></a>
+      <p class="foot__strip">Indian <b>◆</b> Chinese <b>◆</b> Tandoor <b>◆</b> Shawarma</p>
+      <p class="foot__small" data-foot-note></p>
+      <details class="foot__credits">
+        <summary>Photo credits</summary>
+        <p>Prototype photographs are stand-ins from Wikimedia Commons, used under their licences until the restaurant's own photographs arrive:</p>
+        <ul data-credits></ul>
+      </details>
+    </div>
+  </footer>
+
+  <!-- Phone action bar -->
+  <nav class="actionbar" aria-label="Quick actions">
+    <a data-call href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+    <a data-whatsapp href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/></svg>WhatsApp</a>
+    <a href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>Menu</a>
+  </nav>
+</body>
+</html>

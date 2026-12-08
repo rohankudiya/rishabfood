@@ -1,0 +1,10 @@
+{
+  "name": "rishab-food-prototype",
+  "private": true,
+  "description": "Dev tools for building the offline demo (python build-offline.py)",
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "lenis": "1.1.18",
+    "three": "0.170.0"
+  }
+}

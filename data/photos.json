@@ -1,0 +1,21 @@
+{
+  "_comment": "STAND-IN photographs from Wikimedia Commons, hotlinked for the prototype only. Replace every one with the client's own photos before launch.",
+  "photos": [
+    { "id": "kebab-fire", "file": "Seekh_Kebabs_on_Fire.JPG", "alt": "Seekh kebabs on skewers over glowing charcoal", "by": "Sumitmalhotra", "licence": "CC BY-SA 4.0" },
+    { "id": "naan-tandoor", "file": "Naan_Flatbread_inside_Tandoor_01.jpg", "alt": "Naan baking on the inside wall of a clay tandoor", "by": "Ravi Dwivedi", "licence": "CC BY-SA 4.0" },
+    { "id": "tandoori", "file": "Tandoori_chicken_Indian.jpg", "alt": "Charred tandoori chicken on a plate", "by": "pelican", "licence": "CC BY-SA 2.0" },
+    { "id": "paneer-tikka", "file": "Panir_Tikka_Indian_cheese_grilled.jpg", "alt": "Paneer tikka skewer with peppers and onion", "by": "Sonja Pauen", "licence": "CC BY 2.0 DE" },
+    { "id": "manchow", "file": "Manchow_soup_-_Indo-Chinese_cuisine.jpg", "alt": "A bowl of dark manchow soup with crispy noodles", "by": "Sarkar Sayantan", "licence": "CC BY-SA 4.0" },
+    { "id": "hot-sour", "file": "Hot-and-Sour-Soup-Bowl.jpg", "alt": "A bowl of hot and sour soup", "by": "Evan-Amos", "licence": "Public domain" },
+    { "id": "shawarma", "file": "Shawarma_Sandwich.jpg", "alt": "A toasted chicken shawarma wrap cut open", "by": "Siqbal", "licence": "CC BY-SA 3.0" },
+    { "id": "shawarma-hand", "file": "Шаурма_в_руке_1.jpg", "alt": "A shawarma wrap held in hand", "by": "Varvara Kless-Kaminskaia", "licence": "CC BY-SA 4.0" },
+    { "id": "biryani-handi", "file": "Chicken_Hyderabadi_Biryani.JPG", "alt": "Chicken biryani served in a copper handi", "by": "Dheerajk88", "licence": "CC BY-SA 4.0" },
+    { "id": "biryani-plate", "file": "Dum_Biryani_Plate.jpg", "alt": "A plate of dum biryani", "by": "Umesh Tongbra", "licence": "CC BY-SA 3.0" },
+    { "id": "butter-chicken", "file": "CreamyButterChicken.jpg", "alt": "Butter chicken in a creamy tomato gravy", "by": "Amar Nath Adak", "licence": "CC BY-SA 4.0" },
+    { "id": "dal-makhani", "file": "Dal_Makhani..JPG", "alt": "Dal makhani finished with cream", "by": "Miansari66", "licence": "CC0" },
+    { "id": "naan-stack", "file": "Naan_baked_in_Tandoor.jpg", "alt": "Freshly baked naan stacked high", "by": "Ravi Dwivedi", "licence": "CC BY-SA 4.0" },
+    { "id": "seekh", "file": "Seekh_Kabab_2.JPG", "alt": "Seekh kebabs with salad and chutney", "by": "Miansari66", "licence": "CC0" },
+    { "id": "lassi", "file": "Plain_Lassi_in_a_glass.jpg", "alt": "A tall glass of lassi", "by": "Kyu3a", "licence": "CC BY-SA 4.0" },
+    { "id": "tandoor-oven", "file": "Tandoori_Chicken_with_oven.jpg", "alt": "Chicken roasting inside a clay tandoor", "by": "Nitinmaul", "licence": "CC BY-SA 4.0" }
+  ]
+}

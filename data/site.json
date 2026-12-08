@@ -1,0 +1,14 @@
+{
+  "_comment": "Client details still to come (Project Notes, section 3). Empty strings render as clearly marked placeholders.",
+  "name": "Rishab Food",
+  "nameHi": "ऋषभ फूड",
+  "cuisines": ["Indian", "Chinese", "Tandoor", "Shawarma"],
+  "area": "",
+  "address": "",
+  "mapsUrl": "",
+  "phone": "",
+  "whatsapp": "",
+  "hours": "",
+  "instagram": "",
+  "fssai": ""
+}
