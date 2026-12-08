@@ -213,7 +213,7 @@ function wireContacts() {
     ['Hours', s.hours || todo('opening hours')],
     ['Call', s.phone || todo('phone number')],
     ['WhatsApp', s.whatsapp || todo('WhatsApp number')],
-    ['Instagram', s.instagram || todo('handle')],
+    ['Instagram', s.instagram ? `<a href="https://www.instagram.com/${s.instagram}/" target="_blank" rel="noopener">@${s.instagram}</a>` : todo('handle')],
   ];
   $('[data-visit-list]').innerHTML = rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
 
