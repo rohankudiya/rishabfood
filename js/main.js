@@ -3,6 +3,7 @@
 // so every motion is scrubbed by the scroll position and plays backwards when you scroll up.
 
 import Lenis from 'lenis';
+import { initOrder, orderAdd, orderPill } from './order.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -45,6 +46,7 @@ async function boot() {
 
   const lenis = reduced ? null : new Lenis({ lerp: 0.085, wheelMultiplier: 0.9 });
   wireAnchors(lenis);
+  initOrder({ site, lenis });
 
   addEventListener('pointermove', (e) => {
     state.pointerX = (e.clientX / innerWidth) * 2 - 1;
@@ -322,8 +324,8 @@ function dishHtml(d) {
   const search = `${d.name} ${d.desc} ${(d.prices || []).map((p) => p.label).join(' ')}`.toLowerCase();
   const single = d.prices ? '' : `<span class="dish__price">${fmt(d.price)}</span>`;
   const multi = d.prices
-    ? `<div class="dish__prices">${d.prices.map((p) => `<span>${esc(p.label)} <b>${fmt(p.price)}</b></span>`).join('')}</div>`
-    : '';
+    ? `<div class="dish__prices">${d.prices.map((p) => orderPill(d, p)).join('')}</div>`
+    : orderAdd(d);
   return `<li class="dish" data-veg="${d.veg ? 1 : 0}" data-search="${esc(search)}">
     <i class="mark ${d.veg ? 'mark--veg' : 'mark--nonveg'}" role="img" aria-label="${d.veg ? 'Vegetarian' : 'Non-vegetarian'}"></i>
     <span class="dish__name"><span class="dish__name-text" data-raw="${esc(d.name)}">${esc(d.name)}</span>${d.tag ? `<b class="tag">${esc(d.tag)}</b>` : ''}</span>
