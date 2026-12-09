@@ -44,7 +44,7 @@ async function boot() {
   renderCredits();
   wireNav();
 
-  const lenis = reduced ? null : new Lenis({ lerp: 0.085, wheelMultiplier: 0.9 });
+  const lenis = reduced ? null : new Lenis({ lerp: 0.11, wheelMultiplier: 0.9 });
   wireAnchors(lenis);
   initOrder({ site, menu, lenis });
 
