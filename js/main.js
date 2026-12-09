@@ -109,6 +109,13 @@ function measure() {
   state.tunnelP = progressThrough(els.tunnel);
   const m = els.menu.getBoundingClientRect();
   state.menuCovers = m.top <= 0 && m.bottom >= innerHeight;
+  state.menuInView = m.top < innerHeight && m.bottom > 0;
+  els.menuBody ??= $('[data-menu-body]');
+  if (els.menuBody) { // document top from offsets, which the bend's own transform doesn't change
+    let top = 0;
+    for (let el = els.menuBody; el; el = el.offsetParent) top += el.offsetTop;
+    state.menuBodyTop = top;
+  }
   const t = els.tunnel.getBoundingClientRect();
   state.tunnelCovers = t.top <= 0 && t.bottom >= innerHeight;
 }
@@ -152,11 +159,16 @@ function applyCss() {
     li.style.opacity = String(Math.min(enter, 1 - leave * 0.8));
   });
 
-  // Menu: the page bends slightly with scroll speed, then springs flat
-  const mb = $('[data-menu-body]');
+  // Menu: the page bends slightly with scroll speed, then springs flat. The bend pivots on the middle of the
+  // screen: pivoting on the middle of the (very tall) menu threw the visible part at the camera, hugely magnified.
+  const mb = els.menuBody;
   if (mb && !reduced) {
-    const bend = clamp(state.velocity * 0.12, -3.5, 3.5);
-    mb.style.transform = Math.abs(bend) < 0.02 ? '' : `perspective(1400px) rotateX(${-bend}deg)`;
+    const bend = state.menuInView ? clamp(state.velocity * 0.12, -3.5, 3.5) : 0;
+    if (Math.abs(bend) < 0.02) mb.style.transform = '';
+    else {
+      mb.style.transformOrigin = `50% ${scrollY + innerHeight / 2 - state.menuBodyTop}px`;
+      mb.style.transform = `perspective(1400px) rotateX(${-bend}deg)`;
+    }
   }
 
   updateTunnel();
