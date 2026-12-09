@@ -1,11 +1,11 @@
 {
-  "_comment": "Client details still to come (Project Notes, section 3). Empty strings render as clearly marked placeholders. orderHours is a PLACEHOLDER (11 AM to 11 PM, Indian time; closedDays uses 0 = Sunday) until the client confirms.",
+  "_comment": "Client details still to come (Project Notes, section 3). Empty strings render as clearly marked placeholders. mapsUrl opens directions to the pin the client shared (https://maps.app.goo.gl/D1zLe8xYcPm6b6sn9, Antop Hill, Mumbai 400037); swap it for the Google listing link once the shop is on Maps. orderHours is a PLACEHOLDER (11 AM to 11 PM, Indian time; closedDays uses 0 = Sunday) until the client confirms.",
   "name": "Rishab Food",
   "nameHi": "ऋषभ फूड",
   "cuisines": ["Indian", "Chinese", "Tandoor", "Shawarma"],
   "area": "",
   "address": "",
-  "mapsUrl": "",
+  "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=19.0222532,72.862984",
   "phone": "+91 93954 61249",
   "whatsapp": "+91 93954 61249",
   "hours": "",
