@@ -579,6 +579,13 @@ html.order-open { overflow: hidden; }
 .order__total { display: flex; justify-content: space-between; align-items: baseline; font-weight: 600; }
 .order__total b { font: 400 28px/1 var(--f-display); }
 .order__err { color: var(--nonveg); font-weight: 600; font-size: 15px; }
+.order__tax { margin-top: -6px; font-size: 13px; color: var(--ink-soft); text-align: right; }
+.order__notice, .order__closed { padding: 10px 14px; border-radius: 12px; background: rgba(234, 165, 62, .18); font-size: 14px; font-weight: 600; line-height: 1.4; }
+.order__notice:empty, .order__closed:empty { display: none; }
+.order__send:disabled { opacity: .45; cursor: not-allowed; box-shadow: none; }
+.step button:disabled, .pill:disabled { opacity: .4; cursor: not-allowed; }
+.no-order .dish__order, .no-order .pill__qty { display: none; }
+.no-order .dish__prices .pill { pointer-events: none; padding-right: 12px; }
 .order__err:empty { display: none; }
 .order__send, .order__send:hover { width: 100%; justify-content: center; gap: 10px; background: #1f8a4c; color: #fff; box-shadow: 0 10px 24px -12px rgba(31, 138, 76, .8); }
 .order__send:hover { background: #1a7a43; }

@@ -46,7 +46,7 @@ async function boot() {
 
   const lenis = reduced ? null : new Lenis({ lerp: 0.085, wheelMultiplier: 0.9 });
   wireAnchors(lenis);
-  initOrder({ site, lenis });
+  initOrder({ site, menu, lenis });
 
   addEventListener('pointermove', (e) => {
     state.pointerX = (e.clientX / innerWidth) * 2 - 1;

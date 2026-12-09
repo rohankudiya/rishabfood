@@ -1,5 +1,5 @@
 {
-  "_comment": "Client details still to come (Project Notes, section 3). Empty strings render as clearly marked placeholders.",
+  "_comment": "Client details still to come (Project Notes, section 3). Empty strings render as clearly marked placeholders. orderHours is a PLACEHOLDER (11 AM to 11 PM, Indian time; closedDays uses 0 = Sunday) until the client confirms.",
   "name": "Rishab Food",
   "nameHi": "ऋषभ फूड",
   "cuisines": ["Indian", "Chinese", "Tandoor", "Shawarma"],
@@ -10,5 +10,6 @@
   "whatsapp": "+91 93954 61249",
   "hours": "",
   "instagram": "rishab.food",
-  "fssai": ""
+  "fssai": "",
+  "orderHours": { "open": "11:00", "close": "23:00", "closedDays": [] }
 }

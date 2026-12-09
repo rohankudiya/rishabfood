@@ -6,6 +6,7 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const inr = (n) => `₹${n.toLocaleString('en-IN')}`;
 const STORE = 'rf-cart-v1';
+const MAX_QTY = 20; // per line; stops prank orders like 99 biryanis
 
 const cart = new Map(); // key -> { name, label, price (number | null for MRP), qty }
 const keyOf = (name, label = '') => `${name}|${label}`;
@@ -38,14 +39,39 @@ export function orderAdd(d) {
 
 /* ---------- cart ---------- */
 
-function load() {
-  try { JSON.parse(localStorage.getItem(STORE) || '[]').forEach((l) => cart.set(keyOf(l.name, l.label), l)); } catch { /* ignore */ }
+// Prices always come from today's menu, never from the saved cart or the button:
+// a saved cart can be weeks old, and page markup can be edited.
+const livePrices = new Map(); // key -> price (null for MRP items)
+let cartNotice = '';
+function load(menu) {
+  menu.sections.forEach((s) => s.groups.forEach((g) => g.items.forEach((d) => {
+    if (d.prices) d.prices.forEach((p) => livePrices.set(keyOf(d.name, p.label), p.price));
+    else livePrices.set(keyOf(d.name), typeof d.price === 'number' ? d.price : null);
+  })));
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem(STORE) || '[]'); } catch { /* ignore */ }
+  let dropped = false;
+  let repriced = false;
+  saved.forEach((l) => {
+    const key = keyOf(l.name, l.label);
+    if (!livePrices.has(key)) { dropped = true; return; }
+    const price = livePrices.get(key);
+    if (price !== l.price) repriced = true;
+    cart.set(key, { name: l.name, label: l.label || '', price, qty: Math.min(Math.max(1, l.qty | 0), MAX_QTY) });
+  });
+  cartNotice = [
+    dropped && 'Some dishes in your saved order are no longer on the menu, so we removed them.',
+    repriced && 'Prices in your saved order were updated to today’s menu.',
+  ].filter(Boolean).join(' ');
+  if (dropped || repriced) save();
 }
 const save = () => localStorage.setItem(STORE, JSON.stringify([...cart.values()]));
 
 function add(el) {
   const key = el.dataset.add;
-  const line = cart.get(key) || { name: el.dataset.name, label: el.dataset.label, price: el.dataset.price ? +el.dataset.price : null, qty: 0 };
+  if (!livePrices.has(key)) return;
+  const line = cart.get(key) || { name: el.dataset.name, label: el.dataset.label, price: livePrices.get(key), qty: 0 };
+  if (line.qty >= MAX_QTY) return;
   line.qty++;
   cart.set(key, line);
   changed(key);
@@ -107,6 +133,8 @@ function sync() {
       <span class="oline__sum">${l.price == null ? 'MRP' : inr(l.price * l.qty)}</span>
     </li>`).join('');
   $('[data-sum]', ui.dialog).textContent = inr(sum) + (mrp ? ' + MRP items' : '');
+  $('[data-cart-notice]', ui.dialog).textContent = cartNotice;
+  $$('[data-add]').forEach((b) => { b.disabled = (cart.get(b.dataset.add)?.qty || 0) >= MAX_QTY; });
   if (items === 0 && ui.dialog.open && ui.done.hidden) close();
 }
 
@@ -114,6 +142,31 @@ function bump(el) {
   el.classList.remove('bump');
   void el.offsetWidth; // restart the animation
   el.classList.add('bump');
+}
+
+/* ---------- opening hours (site.json orderHours, Indian time) ---------- */
+
+const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const toMin = (t) => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+const to12 = (t) => { const [h, m] = t.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+function openState(hours, date = new Date()) {
+  if (!hours?.open || !hours?.close) return { open: true };
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(date).map((p) => [p.type, p.value]));
+  const now = +parts.hour * 60 + +parts.minute;
+  const o = toMin(hours.open);
+  const c = toMin(hours.close);
+  const inHours = c > o ? now >= o && now < c : now >= o || now < c; // close after midnight wraps
+  if ((hours.closedDays || []).includes(DAYS.indexOf(parts.weekday))) return { open: false, text: 'We’re closed today.' };
+  return inHours ? { open: true } : { open: false, text: `We’re closed now. Orders open at ${to12(hours.open)}.` };
+}
+let siteRef = {};
+function refreshOpen() {
+  const st = openState(siteRef.orderHours);
+  $('.order__send', ui.dialog).disabled = !st.open;
+  $('[data-closed]', ui.dialog).textContent = st.open ? '' : `${st.text} Your order stays saved here, so you can send it then.`;
+  return st.open;
 }
 
 function orderId() {
@@ -133,6 +186,7 @@ function message(id, f) {
     ...lines,
     '',
     `*Total: ${inr(sum)}*${mrp ? ' + MRP items' : ''}`,
+    'Taxes/packaging as applicable',
     f.type === 'Delivery' ? 'Delivery charge: to be confirmed' : null,
     '',
     `Type: ${f.type}`,
@@ -148,6 +202,7 @@ function open() {
   ui.done.hidden = true;
   ui.main.hidden = false;
   $('[data-order-err]', ui.dialog).textContent = '';
+  refreshOpen();
   ui.dialog.showModal();
   document.documentElement.classList.add('order-open');
   lenisRef?.stop();
@@ -156,9 +211,12 @@ function close() {
   ui.dialog.close();
 }
 
-export function initOrder({ site, lenis }) {
+export function initOrder({ site, menu, lenis }) {
+  // No WhatsApp number, no ordering: otherwise wa.me would open a "choose a contact" screen.
+  if (!site.whatsapp) { document.documentElement.classList.add('no-order'); return; }
   lenisRef = lenis;
-  load();
+  siteRef = site;
+  load(menu);
 
   document.body.insertAdjacentHTML('beforeend', `
   <div class="cartbar" data-cartbar>
@@ -177,6 +235,7 @@ export function initOrder({ site, lenis }) {
       </header>
       <div class="order__main" data-order-main>
         <div class="order__body">
+          <p class="order__notice" data-cart-notice role="status"></p>
           <ul class="order__lines" data-order-lines></ul>
           <fieldset class="seg" data-type>
             <legend>Pickup or delivery?</legend>
@@ -194,6 +253,8 @@ export function initOrder({ site, lenis }) {
         </div>
         <footer class="order__foot">
           <p class="order__total"><span>Total</span><b data-sum></b></p>
+          <p class="order__tax">Taxes and packaging as applicable</p>
+          <p class="order__closed" data-closed role="status"></p>
           <p class="order__err" data-order-err role="alert"></p>
           <button class="btn btn--solid order__send" type="submit">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/></svg>
@@ -207,7 +268,9 @@ export function initOrder({ site, lenis }) {
         <h3>Your order is ready in WhatsApp</h3>
         <p>Tap <b>send</b> in WhatsApp to place it. Rishab Food replies there to confirm.</p>
         <a class="btn btn--ghost order__retry" data-retry target="_blank" rel="noopener">WhatsApp didn't open? Try again</a>
-        <button type="button" class="btn btn--solid" data-new-order>Start a new order</button>
+        <button type="button" class="btn btn--ghost order__retry" data-copy>Copy order</button>
+        <p class="order__fine" data-alt></p>
+        <button type="button" class="btn btn--solid" data-close-order>Back to the menu</button>
       </div>
     </form>
   </dialog>`);
@@ -252,27 +315,43 @@ export function initOrder({ site, lenis }) {
       note: fe.note.value.trim(),
     };
     const err = $('[data-order-err]', form);
+    if (!refreshOpen()) { err.textContent = ''; return; }
     if (!f.name) { err.textContent = 'Please add your name.'; fe.name.focus(); return; }
     if (f.type === 'Delivery' && !f.address) { err.textContent = 'Please add the delivery address.'; fe.address.focus(); return; }
     err.textContent = '';
 
     const id = orderId();
     const num = (site.whatsapp || '').replace(/\D/g, '');
-    const url = `https://wa.me/${num}?text=${encodeURIComponent(message(id, f))}`;
+    const text = message(id, f);
+    const url = `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
     window.open(url, '_blank', 'noopener');
 
     $('[data-done-id]', form).textContent = `Order ${id}`;
     $('[data-retry]', form).href = url;
+    $('[data-alt]', form).textContent = `No WhatsApp on this device? Copy the order and send it to ${site.whatsapp}.`;
+    lastText = text;
     ui.main.hidden = true;
     ui.done.hidden = false;
+    // Empty the cart once the order is handed to WhatsApp, so it can't be sent twice by accident.
+    // "Try again" and "Copy order" still carry this order.
+    cart.clear();
+    cartNotice = '';
+    fe.note.value = '';
+    save();
+    sync();
   });
 
-  $('[data-new-order]', form).addEventListener('click', () => {
-    cart.clear();
-    save();
-    fe.note.value = '';
-    close();
-    sync();
+  let lastText = '';
+  $('[data-copy]', form).addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    try {
+      await navigator.clipboard.writeText(lastText);
+    } catch {
+      const ta = Object.assign(document.createElement('textarea'), { value: lastText });
+      form.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
+    }
+    btn.textContent = 'Copied ✓';
+    setTimeout(() => { btn.textContent = 'Copy order'; }, 2000);
   });
 
   sync();
