@@ -17,7 +17,16 @@ python -m http.server 5173 --bind 127.0.0.1 --directory prototype
 
 Then open http://localhost:5173. Add `?debug` to the address to expose the 3D scene as `window.__kitchen`.
 
-Three.js, Lenis and the fonts load from CDNs, so you need an internet connection.
+Three.js, Lenis and the fonts are served from this folder (`assets/vendor`, `assets/fonts`); only the stand-in photos need an internet connection. See SECURITY.md before changing what the page loads.
+
+## After editing `data/`: readable without JavaScript
+
+```
+cd prototype
+python build-static.py
+```
+
+The page draws the menu, the contact list and the credits with JavaScript, which many AI assistants and some search bots never run. This script renders the page in headless Edge and writes that same markup into `index.html`, adds the restaurant's details for Google and AI as schema.org data, and writes `llms.txt` (a plain-text summary with the full menu). Visitors see no difference: the page script redraws the same markup on load. Run it from PowerShell or a normal terminal, and commit `index.html` and `llms.txt` with the data change. If you forget, visitors still see the new data, but bots see the old copy.
 
 ## Offline demo (one file, no internet)
 

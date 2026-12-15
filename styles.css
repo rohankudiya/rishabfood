@@ -9,6 +9,7 @@
   --cream-dim: #c9b9a4;
   --saffron: #eaa53e;
   --turmeric: #b97a2b;
+  --turmeric-ink: #8a5716; /* turmeric dark enough for small text on the cream paper (5.3:1) */
   --ember: #ff6b2c;
   --clay: #b5542c;
   --paper: #f7efe3;
@@ -98,7 +99,7 @@ main, .foot, .nav, .actionbar { position: relative; z-index: 1; }
   color: var(--saffron);
 }
 .eyebrow b { font-size: 9px; color: var(--clay); }
-.eyebrow--dark { color: var(--turmeric); }
+.eyebrow--dark { color: var(--turmeric-ink); }
 .eyebrow--plain { color: var(--cream-dim); }
 
 /* ---------- Nav ---------- */
@@ -183,7 +184,7 @@ main, .foot, .nav, .actionbar { position: relative; z-index: 1; }
   display: grid; grid-template-columns: 120px minmax(0, 520px); gap: clamp(24px, 4vw, 64px);
   align-items: center; padding-top: var(--nav-h);
 }
-.fires__rail { display: grid; gap: 18px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: rgba(246, 236, 221, .38); }
+.fires__rail { display: grid; gap: 18px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: rgba(246, 236, 221, .58); }
 .fires__rail li { display: grid; gap: 2px; transition: color .4s, transform .5s var(--ease-out); }
 .fires__rail span { font: 400 26px/1 var(--f-display); letter-spacing: 0; }
 .fires__rail li.is-active { color: var(--cream); transform: translateX(8px); }
@@ -257,6 +258,34 @@ main, .foot, .nav, .actionbar { position: relative; z-index: 1; }
 .mark--nonveg { color: var(--nonveg); }
 .mark--nonveg::after { width: 0; height: 0; border-left: 4.5px solid transparent; border-right: 4.5px solid transparent; border-bottom: 7.5px solid currentColor; }
 
+/* ---------- The dinner, taken apart (scroll-scrubbed frames, js/dinner.js) ---------- */
+.dinner { position: relative; background: var(--night); }
+.dinner__track { height: 400vh; }
+.dinner__sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
+.dinner__media { position: relative; width: min(100vw, 177.78svh); aspect-ratio: 16 / 9; }
+.dinner__frame { display: block; width: 100%; height: 100%; }
+.dinner__sticky::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 70% at 50% 50%, transparent 62%, var(--night) 100%); }
+.dinner__tag {
+  position: absolute; z-index: 2; right: 14px; bottom: 12px; margin: 0;
+  padding: 3px 10px; border-radius: 999px; background: rgba(18, 13, 10, .45);
+  font-size: 11px; color: var(--cream-dim); opacity: .6;
+}
+.dinner__copy, .dinner__end { position: absolute; z-index: 2; bottom: clamp(56px, 11vh, 110px); transition: opacity .6s var(--ease-out), transform .6s var(--ease-out); }
+.dinner__copy {
+  left: var(--gutter); width: min(380px, 100% - 2 * var(--gutter)); padding: 22px 24px 20px; border-radius: 18px;
+  background: rgba(18, 13, 10, .74); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, .7);
+}
+.dinner__title { margin: 10px 0 14px; font: 400 clamp(30px, 3.2vw, 46px)/1.04 var(--f-display); letter-spacing: -.01em; }
+.dinner__dishes { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid rgba(246, 236, 221, .14); display: grid; gap: 6px; }
+.dinner__dishes li { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; white-space: nowrap; }
+.dinner__dishes b { font: 400 17px var(--f-display); }
+.dinner__dishes span { color: var(--saffron); font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums; }
+.dinner__end { right: var(--gutter); display: flex; gap: 12px; opacity: 0; transform: translateY(14px); pointer-events: none; }
+.dinner__end.is-on { opacity: 1; transform: none; pointer-events: auto; }
+.dinner__copy.is-off { opacity: 0; transform: translateY(14px); }
+.dinner[hidden] { display: none; }
+
 /* ---------- Menu (paper) ---------- */
 .menu {
   position: relative; background: var(--paper); color: var(--ink);
@@ -308,7 +337,7 @@ main, .foot, .nav, .actionbar { position: relative; z-index: 1; }
 .msec__intro { grid-column: 1 / -1; margin-top: 8px; color: var(--ink-soft); }
 .mgroup { margin-top: 30px; }
 .mgroup[hidden] { display: none; }
-.mgroup__name { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--turmeric); }
+.mgroup__name { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--turmeric-ink); }
 .mgroup__name span[lang] { font: 400 17px/1 var(--f-dev); letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
 .mgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
 .dish {
@@ -323,7 +352,7 @@ main, .foot, .nav, .actionbar { position: relative; z-index: 1; }
 .dish__prices { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 6px; }
 .dish__prices span { display: inline-flex; gap: 6px; align-items: baseline; padding: 3px 10px; border-radius: 999px; background: var(--paper-2); font-size: 14px; }
 .dish__prices b { font: 400 16px/1.2 var(--f-display); }
-.dish .tag { background: var(--turmeric); color: #fff; }
+.dish .tag { background: var(--turmeric-ink); color: #fff; }
 mark { background: rgba(234, 165, 62, .35); color: inherit; border-radius: 3px; padding: 0 1px; }
 .msec__foot { margin-top: 14px; font-size: 14px; color: var(--ink-soft); }
 .menu__empty { padding: 60px 0; text-align: center; color: var(--ink-soft); font-size: 18px; }
@@ -475,6 +504,9 @@ mark { background: rgba(234, 165, 62, .35); color: inherit; border-radius: 3px; 
   .tunnel__title { position: relative; margin-bottom: 40px; }
   .tunnel__world { position: relative; left: auto; top: auto; width: auto; height: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
   .tunnel__item { position: relative; transform: none !important; opacity: 1 !important; width: auto; }
+  .dinner__track { height: auto; }
+  .dinner__sticky { position: relative; height: auto; display: block; padding: calc(var(--nav-h) + 40px) 0 40px; }
+  .dinner__copy, .dinner__end { position: relative; left: auto; right: auto; bottom: auto; margin: 28px var(--gutter) 0; opacity: 1; transform: none; pointer-events: auto; }
 }
 
 /* ---------- WhatsApp ordering (trial) ---------- */
@@ -604,4 +636,46 @@ html.order-open { overflow: hidden; }
   .order { inset: auto 0 0 0; width: 100%; height: auto; max-height: 92dvh; border-radius: 20px 20px 0 0; }
   .order[open] { animation: order-in-up .35s var(--ease-out); }
   .order__form { max-height: 92dvh; }
+}
+
+/* ---------- Policies page (policies.html) ---------- */
+.doc-nav { position: sticky; top: 0; z-index: 5; padding: 14px 0; background: rgba(18, 13, 10, .92); border-bottom: 1px solid rgba(246, 236, 221, .1); }
+.doc-nav__in { display: flex; align-items: center; gap: 16px; }
+.doc-nav__back { font-weight: 600; color: var(--saffron); text-decoration: none; }
+.doc-nav__back:hover { text-decoration: underline; text-underline-offset: 4px; }
+.doc { max-width: 760px; padding: 64px 0 96px; }
+.doc h1 { margin: 14px 0 16px; font: 400 clamp(40px, 6vw, 64px)/1.05 var(--f-display); }
+.doc__lede { font-size: 19px; color: var(--cream-dim); }
+.doc__toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 32px 0 8px; }
+.doc__toc a { padding: 8px 14px; border: 1px solid rgba(246, 236, 221, .2); border-radius: 999px; font-size: 15px; text-decoration: none; }
+.doc__toc a:hover { border-color: var(--saffron); color: var(--saffron); }
+.doc section { padding-top: 48px; scroll-margin-top: 72px; }
+.doc h2 { margin-bottom: 8px; font: 400 32px/1.15 var(--f-display); color: var(--saffron); }
+.doc h3 { margin: 24px 0 6px; font-size: 18px; font-weight: 600; }
+.doc p + p { margin-top: 12px; }
+.doc p, .doc li { max-width: 68ch; color: #e6d9c6; }
+.doc a { color: var(--saffron); text-underline-offset: 3px; }
+.doc__contact { margin-top: 12px; display: grid; gap: 6px; }
+.doc-page .foot { padding-bottom: 56px; }
+.foot__links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; }
+.foot__links a { color: var(--cream); text-underline-offset: 3px; }
+.order__fine a { color: inherit; text-underline-offset: 2px; }
+
+/* The dinner on phones: a shorter scroll, the clip full width near the top, copy and buttons below it. */
+@media (max-width: 860px) {
+  .dinner__track { height: 300vh; }
+  .dinner__sticky { place-items: start center; padding-top: calc(var(--nav-h) + 56px); }
+  .dinner__tag { right: calc(12.5vw + 10px); bottom: 8px; }
+  .dinner__media { width: 125vw; max-width: none; margin-inline: -12.5vw; }
+  .dinner__copy { right: var(--gutter); width: auto; padding: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; bottom: calc(160px + env(safe-area-inset-bottom)); }
+  .dinner__end { left: var(--gutter); bottom: calc(96px + env(safe-area-inset-bottom)); }
+  .dinner__end .btn { flex: 1; padding: 0 12px; font-size: 15px; white-space: nowrap; }
+}
+
+/* Reduced motion on phones: the dinner section is a still picture with the text below it.
+   Kept after the phone block, which would otherwise restore the tall scroll track and offsets. */
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) {
+  .dinner__track { height: auto; }
+  .dinner__sticky { padding-top: calc(var(--nav-h) + 40px); }
+  .dinner__copy, .dinner__end { bottom: auto; margin: 24px var(--gutter) 0; }
 }

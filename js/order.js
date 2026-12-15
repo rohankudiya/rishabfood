@@ -242,14 +242,14 @@ export function initOrder({ site, menu, lenis }) {
             <label><input type="radio" name="type" value="Pickup" checked><span>Pickup</span></label>
             <label><input type="radio" name="type" value="Delivery"><span>Delivery</span></label>
           </fieldset>
-          <label class="field"><span>Your name</span><input name="name" autocomplete="name" required></label>
-          <label class="field" data-address hidden><span>Delivery address</span><textarea name="address" rows="2" autocomplete="street-address"></textarea></label>
+          <label class="field"><span>Your name</span><input name="name" autocomplete="name" maxlength="60" required></label>
+          <label class="field" data-address hidden><span>Delivery address</span><textarea name="address" rows="2" autocomplete="street-address" maxlength="300"></textarea></label>
           <fieldset class="seg">
             <legend>Payment</legend>
             <label><input type="radio" name="payment" value="UPI" checked><span>UPI</span></label>
             <label><input type="radio" name="payment" value="Cash"><span>Cash</span></label>
           </fieldset>
-          <label class="field"><span>Note for the kitchen <i>optional</i></span><textarea name="note" rows="2" placeholder="Less spicy, no onion…"></textarea></label>
+          <label class="field"><span>Note for the kitchen <i>optional</i></span><textarea name="note" rows="2" maxlength="200" placeholder="Less spicy, no onion…"></textarea></label>
         </div>
         <footer class="order__foot">
           <p class="order__total"><span>Total</span><b data-sum></b></p>
@@ -260,7 +260,7 @@ export function initOrder({ site, menu, lenis }) {
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/></svg>
             Send order on WhatsApp
           </button>
-          <p class="order__fine">WhatsApp opens with your order typed out. Tap send, and Rishab Food confirms the total and time in the chat.</p>
+          <p class="order__fine">WhatsApp opens with your order typed out. Nothing is shared until you tap send there, and Rishab Food then confirms the total and time in the chat. Your details are used only for this order: <a href="policies.html#privacy" target="_blank" rel="noopener">privacy and ordering terms</a>.</p>
         </footer>
       </div>
       <div class="order__done" data-order-done hidden>

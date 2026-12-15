@@ -10,23 +10,26 @@
   <meta property="og:description" content="Tandoor, wok, shawarma spit and dum biryani, cooked to order.">
   <meta property="og:type" content="restaurant">
   <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <!-- Security: only this site's own scripts run (the import map below is allowed by its hash; change one, update
+       the other: see SECURITY.md). Photos may come from Wikimedia until the client's own arrive. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8q76poZ7WAPaK5qnMKA7QkgWzszk5oCiXlX03n96uxU=' 'sha256-3viMqvGzBTIugcZOZl/DHUiKHmuGAGKwfc9ty3e42N8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
   <link rel="stylesheet" href="styles.css">
 
   <script type="importmap">
   {
     "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
-      "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.mjs"
+      "three": "./assets/vendor/three/build/three.module.min.js",
+      "three/addons/": "./assets/vendor/three/addons/",
+      "lenis": "./assets/vendor/lenis/lenis.mjs"
     }
   }
   </script>
   <script type="module" src="js/main.js"></script>
+  <script type="application/ld+json" id="restaurant-data">{"@context":"https://schema.org","@type":"Restaurant","name":"Rishab Food","alternateName":"ऋषभ फूड","url":"https://rohankudiya.github.io/rishabfood/","logo":"https://rohankudiya.github.io/rishabfood/assets/logo-mark.svg","description":"Charcoal tandoor, Indo-Chinese wok, shawarma spit and dum biryani, cooked to order. Order on WhatsApp for pickup or delivery.","servesCuisine":["Indian","Chinese","Tandoor","Shawarma"],"priceRange":"₹12–₹480","currenciesAccepted":"INR","paymentAccepted":"Cash, UPI","hasMenu":{"@type":"Menu","name":"Rishab Food menu","url":"https://rohankudiya.github.io/rishabfood/#menu","hasMenuSection":[{"@type":"MenuSection","name":"Soups","description":"Slow-simmered broths with garden vegetables and whole spices.","hasMenuItem":[{"@type":"MenuItem","name":"Veg Manchow Soup","description":"Dark Indo-Chinese broth, garlic, ginger, soy, crispy fried noodles.","offers":{"@type":"Offer","price":110,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Hot N Sour Soup","description":"Chilli heat meets tangy vinegar; cabbage, carrot, mushroom, bamboo shoot.","offers":{"@type":"Offer","price":110,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Sweet Corn Soup","description":"Velvety golden corn and diced vegetables, crushed black pepper.","offers":{"@type":"Offer","price":110,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Lemon Coriander Soup","description":"Light clear broth, fresh lemon, coriander leaves, fine-diced veg.","offers":{"@type":"Offer","price":110,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Cream of Tomato Soup","description":"Slow-roasted tomatoes, fresh cream and herbs, golden croutons.","offers":{"@type":"Offer","price":100,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Chicken Manchow Soup","description":"Spiced chicken broth, shredded chicken, garlic, crunchy fried noodles.","offers":{"@type":"Offer","price":130,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Hot N Sour Soup","description":"Spicy, tangy stock with shredded chicken, egg ribbons, white pepper.","offers":{"@type":"Offer","price":130,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Sweet Corn Soup","description":"Mild, creamy broth with sweet corn, tender chicken, egg-drop swirls.","offers":{"@type":"Offer","price":130,"priceCurrency":"INR"}}]},{"@type":"MenuSection","name":"Tandoor & Kebabs","description":"Marinated overnight, roasted over charcoal. Served with mint chutney & masala onion rings.","hasMenuItem":[{"@type":"MenuItem","name":"Chicken Tandoori","description":"Bone-in, hung curd, Kashmiri chilli, smoky clay-oven roast.","offers":[{"@type":"Offer","price":280,"priceCurrency":"INR","name":"Half"},{"@type":"Offer","price":450,"priceCurrency":"INR","name":"Full"}]},{"@type":"MenuItem","name":"Chicken Schezwan Tandoori","description":"Indo-Chinese twist, basted in fiery Schezwan, char-grilled.","offers":[{"@type":"Offer","price":290,"priceCurrency":"INR","name":"Half"},{"@type":"Offer","price":480,"priceCurrency":"INR","name":"Full"}]},{"@type":"MenuItem","name":"Chicken Tikka","description":"Boneless chunks in spiced yogurt, skewered and roasted juicy.","offers":{"@type":"Offer","price":210,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Achari Tikka","description":"Tangy pickling spices, mustard oil and fennel. Chatpata.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Malai Tikka","description":"Cream, cashew, cheese and cardamom. Melt-in-the-mouth.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Hariyali Tikka","description":"Fresh mint, coriander and green chilli marinade.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Lasooni Tikka","description":"Roasted garlic and cream for a smoky garlic punch.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Reshmi Kebab","description":"Silky, mildly spiced, cream and yogurt marinade.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Angara Kebab","description":"Fiery, smoked red chilli and robust tandoori spice.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Banjara Kebab","description":"Rustic crushed coriander, black pepper and green herbs.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Kalimiri Kebab","description":"Creamy and peppery with freshly crushed black pepper.","offers":{"@type":"Offer","price":200,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Seekh Kebab","description":"Minced chicken, ginger, garlic, coriander, garam masala.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Classic Paneer Tikka","description":"Paneer, peppers and onion in spiced yogurt, clay-oven roasted.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Achari Paneer Tikka","description":"Tangy Indian pickle spices and mustard.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Malai Paneer Tikka","description":"Fresh cream, cashew paste, mild aromatic spice.","offers":{"@type":"Offer","price":200,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Hariyali Paneer Tikka","description":"Mint, coriander and spinach green marinade.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Lasooni Paneer Tikka","description":"Roasted garlic, hung curd, smoky tandoori spice.","offers":{"@type":"Offer","price":200,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Tandoori Mushroom","description":"Button mushrooms in spiced yogurt, charcoal-roasted.","offers":{"@type":"Offer","price":180,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Seekh Kebab","description":"Minced vegetables and paneer, grilled on skewers.","offers":{"@type":"Offer","price":180,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Hara Bhara Kebab","description":"Spinach, green peas and potato. Crisp outside, soft inside.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"}]},{"@type":"MenuSection","name":"House of Shawarma","description":"Roasted fresh daily, wrapped in warm pita, with garlic toum & pickles.","hasMenuItem":[{"@type":"MenuItem","name":"Classic Chicken Shawarma","description":"Spit-roasted chicken, garlic toum, lettuce, pickles, fries.","offers":{"@type":"Offer","price":99,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Spicy Chicken Shawarma","description":"House red chilli-garlic sauce, pickled turnip, spicy mayo.","offers":{"@type":"Offer","price":120,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Famous Chicken Shawarma","description":"Our signature: extra chicken, double garlic, tahini, fries.","offers":{"@type":"Offer","price":125,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Tikka Shawarma","description":"Tandoori chicken tikka, mint chutney, onion, capsicum.","offers":{"@type":"Offer","price":125,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Shish Kebab Shawarma","description":"Chargrilled herb-yogurt chicken skewers, garlic, pickles.","offers":{"@type":"Offer","price":145,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Peri Peri Spicy Chicken Shawarma","description":"Flame-roasted peri-peri chicken, jalapeños, peri mayo.","offers":{"@type":"Offer","price":120,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Special Cheese Chicken Shawarma","description":"Mozzarella & cheddar, garlic sauce, fries, toasted wrap.","offers":{"@type":"Offer","price":150,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Exotic Veg Shawarma","description":"Grilled peppers, zucchini, corn, garlic toum and tahini.","offers":{"@type":"Offer","price":110,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Traditional Falafel Wrap","description":"Chickpea falafel, hummus, pickled turnip, tahini.","offers":{"@type":"Offer","price":99,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Classic Batata Wrap","description":"Lebanese-style spiced fries, garlic paste, pickles.","offers":{"@type":"Offer","price":90,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Tikka Shawarma","description":"Tandoori paneer, mint chutney, onion, capsicum.","offers":{"@type":"Offer","price":110,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"}]},{"@type":"MenuSection","name":"Veg Mains","description":"Cooked fresh to order. Ask us to make it milder or hotter.","hasMenuItem":[{"@type":"MenuItem","name":"Paneer Butter Masala","description":"Rich tomato, butter and cashew gravy.","offers":{"@type":"Offer","price":195,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Tikka Masala","description":"Char-grilled paneer tikka in smoky onion-tomato masala.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Shahi Paneer","description":"Mughlai cashew and cream sauce, mildly sweet.","offers":{"@type":"Offer","price":200,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Lababdar","description":"Creamy, tangy gravy with grated paneer and melon seeds.","offers":{"@type":"Offer","price":210,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Makhani","description":"Smooth buttery tomato gravy, kasuri methi.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Kadai","description":"Capsicum, onion, roasted coriander-chilli kadai spice.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Palak Paneer","description":"Mildly spiced spinach and garlic purée.","offers":{"@type":"Offer","price":180,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Mutter Paneer","description":"Paneer and sweet green peas in spiced tomato gravy.","offers":{"@type":"Offer","price":170,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Bhurji","description":"Scrambled paneer, onion, tomato, green chilli.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Kolhapuri","description":"Fiery Maharashtrian roasted coconut-chilli masala.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Mix Veg","description":"Seasonal vegetables in a mild onion-tomato masala.","offers":{"@type":"Offer","price":130,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Kadai","description":"Vegetables and peppers wok-tossed in kadai spices.","offers":{"@type":"Offer","price":150,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Kolhapuri","description":"Spicy coconut and red chilli Kolhapuri gravy.","offers":{"@type":"Offer","price":160,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Jaipuri","description":"Rajasthani vegetables and paneer, topped with papad.","offers":{"@type":"Offer","price":170,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Handi","description":"Clay-pot style brown onion and cashew gravy.","offers":{"@type":"Offer","price":170,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Malai Kofta","description":"Paneer-potato dumplings in creamy cashew-tomato sauce.","offers":{"@type":"Offer","price":180,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Mutter Mushroom","description":"Button mushrooms and green peas, robust curry.","offers":{"@type":"Offer","price":160,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Bhindi Masala / Fry","description":"Okra with caramelised onion, semi-dry or crispy.","offers":{"@type":"Offer","price":125,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Aloo Gobi Masala","description":"Potato and cauliflower with turmeric and ginger.","offers":{"@type":"Offer","price":120,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Aloo Jeera","description":"Golden potatoes tempered with roasted cumin.","offers":{"@type":"Offer","price":120,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Chana Masala","description":"Chickpeas, tangy tomato-onion gravy, dry mango.","offers":{"@type":"Offer","price":150,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Amritsari Chhole","description":"Punjabi dark chickpeas, tea-infused, bold whole spice.","offers":{"@type":"Offer","price":170,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"}]},{"@type":"MenuSection","name":"Non-Veg Mains","description":"Chicken, mutton and egg, cooked the way North Indian kitchens have for generations.","hasMenuItem":[{"@type":"MenuItem","name":"Butter Chicken","description":"Tandoor-roasted chicken, velvety tomato-cashew, cream & butter.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Tikka Masala","description":"Smoky tikka in rich, spiced onion-tomato masala.","offers":{"@type":"Offer","price":250,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Angara","description":"Charcoal-smoked, bold red chilli gravy. For spice lovers.","offers":{"@type":"Offer","price":240,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Do Pyaza","description":"Double onions, caramelised and crunchy, semi-thick masala.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Kadai Chicken","description":"Bell peppers, onion, tomato, coriander-peppercorn spice.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Masala","description":"Classic thick onion-tomato gravy with garam masala.","offers":{"@type":"Offer","price":210,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Curry (Homestyle)","description":"Light, slow-simmered with ginger, garlic, whole spice.","offers":{"@type":"Offer","price":190,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Handi","description":"Earthen-pot cooked in yogurt and browned-onion gravy.","offers":[{"@type":"Offer","price":230,"priceCurrency":"INR","name":"Half"},{"@type":"Offer","price":420,"priceCurrency":"INR","name":"Full"}]},{"@type":"MenuItem","name":"Chicken Korma","description":"Mughlai cashew, almond and saffron-kissed sauce.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Mughlai","description":"Nuts, cream, whole spice and egg-enriched gravy.","offers":{"@type":"Offer","price":230,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Laziz","description":"Boneless, cashew-tomato gravy with kasuri methi.","offers":{"@type":"Offer","price":240,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Hyderabadi","description":"Nizami green masala of coriander, mint and chilli.","offers":{"@type":"Offer","price":240,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Mutton Rogan Josh","description":"Kashmiri chilli, fennel and whole spice, slow-braised.","offers":{"@type":"Offer","price":380,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Mutton Rara","description":"Punjabi mutton pieces with spiced kheema in rich gravy.","offers":{"@type":"Offer","price":350,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Mutton Masala","description":"Thick, heavily spiced onion-tomato masala.","offers":{"@type":"Offer","price":320,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Mutton Curry","description":"Traditional homestyle curry, ginger, garlic, whole spice.","offers":{"@type":"Offer","price":300,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Mutton Handi","description":"Clay pot, browned onion and yogurt. Fall-apart tender.","offers":{"@type":"Offer","price":390,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Mutton Kheema Ghotala","description":"Spiced minced mutton folded with creamy scrambled egg.","offers":{"@type":"Offer","price":280,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Egg Masala","description":"Boiled eggs in thick, tangy, spicy onion-tomato masala.","offers":{"@type":"Offer","price":160,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Egg Curry","description":"Homestyle aromatic onion and tomato gravy.","offers":{"@type":"Offer","price":150,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Egg Bhurji","description":"Street-style spiced scrambled eggs.","offers":{"@type":"Offer","price":140,"priceCurrency":"INR"}}]},{"@type":"MenuSection","name":"Dal & Breads","description":"Slow-cooked lentils, and flatbreads made to order.","hasMenuItem":[{"@type":"MenuItem","name":"Dal Tadka","description":"Toor dal tempered in desi ghee, cumin, garlic, red chilli.","offers":{"@type":"Offer","price":140,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Dal Fry","description":"Yellow lentils with onion, tomato, ginger and garlic.","offers":{"@type":"Offer","price":120,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Butter Dal Fry","description":"Finished with a generous dollop of white butter.","offers":{"@type":"Offer","price":140,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Dal Makhani","description":"Black urad and rajma simmered overnight, cream & butter.","offers":{"@type":"Offer","price":160,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Chapati","description":"Soft whole-wheat tawa bread.","offers":[{"@type":"Offer","price":12,"priceCurrency":"INR","name":"Plain"},{"@type":"Offer","price":15,"priceCurrency":"INR","name":"Butter"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Tandoori Roti","description":"Crisp-edged whole wheat, clay-oven baked.","offers":[{"@type":"Offer","price":18,"priceCurrency":"INR","name":"Plain"},{"@type":"Offer","price":25,"priceCurrency":"INR","name":"Butter"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Tandoori Naan","description":"Soft, pillowy, blistered in the tandoor.","offers":[{"@type":"Offer","price":25,"priceCurrency":"INR","name":"Plain"},{"@type":"Offer","price":35,"priceCurrency":"INR","name":"Butter"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Kulcha","description":"Mildly leavened, coriander and nigella seeds.","offers":[{"@type":"Offer","price":30,"priceCurrency":"INR","name":"Plain"},{"@type":"Offer","price":35,"priceCurrency":"INR","name":"Butter"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Cheese Naan","description":"Stuffed with melted cheese, brushed with butter.","offers":{"@type":"Offer","price":65,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Cheese Garlic Naan","description":"Cheese naan with roasted garlic and coriander.","offers":{"@type":"Offer","price":75,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Stuffed Naan (Aloo / Paneer)","description":"Spiced potato or seasoned paneer filling.","offers":{"@type":"Offer","price":55,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Laccha Paratha","description":"Multi-layered, flaky, brushed with ghee.","offers":{"@type":"Offer","price":35,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Roomali Roti","description":"Paper-thin, hand-tossed handkerchief bread.","offers":{"@type":"Offer","price":35,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paratha","description":"Pan-roasted whole wheat: plain, layered with mint, or stuffed.","offers":[{"@type":"Offer","price":35,"priceCurrency":"INR","name":"Plain"},{"@type":"Offer","price":40,"priceCurrency":"INR","name":"Pudina"},{"@type":"Offer","price":45,"priceCurrency":"INR","name":"Gobi"},{"@type":"Offer","price":45,"priceCurrency":"INR","name":"Aloo"},{"@type":"Offer","price":65,"priceCurrency":"INR","name":"Paneer"}],"suitableForDiet":"https://schema.org/VegetarianDiet"}]},{"@type":"MenuSection","name":"Rice & Biryani","description":"Every biryani is sealed and slow-cooked, and served with raita & salan.","hasMenuItem":[{"@type":"MenuItem","name":"Ghee Roast Matka Biryani","description":"House speciality: desi ghee, coastal spice, sealed in a clay matka.","offers":[{"@type":"Offer","price":300,"priceCurrency":"INR","name":"Chicken"},{"@type":"Offer","price":350,"priceCurrency":"INR","name":"Mutton"}]},{"@type":"MenuItem","name":"Mutton Dum Biryani","description":"Fall-off-the-bone mutton, birista, kewra, aged basmati.","offers":{"@type":"Offer","price":340,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Tikka Biryani","description":"Clay-oven chicken tikka layered with rich masala.","offers":{"@type":"Offer","price":240,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Chicken Dum Biryani","description":"Overnight-marinated chicken, saffron rice, dough-sealed.","offers":{"@type":"Offer","price":220,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Egg Dum Biryani","description":"Golden-roasted spiced eggs, herb-infused basmati.","offers":{"@type":"Offer","price":170,"priceCurrency":"INR"}},{"@type":"MenuItem","name":"Paneer Tikka Biryani","description":"Smoky tandoori paneer tikka, fresh herbs.","offers":{"@type":"Offer","price":180,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Paneer Biryani","description":"Paneer in Mughlai masala, caramelised onion, mint.","offers":{"@type":"Offer","price":170,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Dum Biryani","description":"Garden vegetables in yogurt and spice, saffron basmati.","offers":{"@type":"Offer","price":160,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Steam Rice","description":"Fluffy long-grain basmati.","offers":{"@type":"Offer","price":100,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Jeera Rice","description":"Tempered in ghee with roasted cumin.","offers":{"@type":"Offer","price":120,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Veg Pulao","description":"Seasonal vegetables and whole garam masala.","offers":{"@type":"Offer","price":150,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Peas / Paneer Pulao","description":"Sweet green peas or pan-seared paneer.","offers":[{"@type":"Offer","price":140,"priceCurrency":"INR","name":"Peas"},{"@type":"Offer","price":170,"priceCurrency":"INR","name":"Paneer"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Kashmiri Pulao","description":"Mildly sweet, saffron, dry fruits and fresh fruit.","offers":{"@type":"Offer","price":160,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Dal Khichadi","description":"Lentils and rice, plain or with garlic-cumin tadka.","offers":[{"@type":"Offer","price":150,"priceCurrency":"INR","name":"Plain"},{"@type":"Offer","price":160,"priceCurrency":"INR","name":"Tadka"}],"suitableForDiet":"https://schema.org/VegetarianDiet"}]},{"@type":"MenuSection","name":"Sides & Drinks","description":"The little things that complete a good Indian meal.","hasMenuItem":[{"@type":"MenuItem","name":"Fresh Green Salad","description":"Cucumber, tomato, onion, carrot, radish, lemon, green chilli.","offers":{"@type":"Offer","price":70,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Russian Salad","description":"Potato, carrot, peas and pineapple in creamy mayonnaise.","offers":{"@type":"Offer","price":140,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Plain Curd (200 g)","description":"Thick, fresh homestyle yogurt, served chilled.","offers":{"@type":"Offer","price":40,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Raita","description":"Chilled whisked yogurt with roasted cumin, black salt and coriander.","offers":[{"@type":"Offer","price":70,"priceCurrency":"INR","name":"Mix Veg"},{"@type":"Offer","price":75,"priceCurrency":"INR","name":"Boondi"},{"@type":"Offer","price":90,"priceCurrency":"INR","name":"Pineapple"},{"@type":"Offer","price":100,"priceCurrency":"INR","name":"Cucumber"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Papad","description":"Crisp lentil wafers: flame-roasted, fried, or topped with onion, tomato & chaat masala.","offers":[{"@type":"Offer","price":20,"priceCurrency":"INR","name":"Roasted"},{"@type":"Offer","price":25,"priceCurrency":"INR","name":"Fry"},{"@type":"Offer","price":30,"priceCurrency":"INR","name":"Masala"}],"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Gulab Jamun (2 pcs)","description":"Khoya dumplings in warm cardamom and rose syrup.","offers":{"@type":"Offer","price":30,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Buttermilk (Chaas)","description":"Spiced with roasted cumin, mint and black salt.","offers":{"@type":"Offer","price":40,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Punjabi Lassi","description":"Thick, sweet, churned yogurt topped with malai.","offers":{"@type":"Offer","price":80,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Virgin Mojito","description":"Fresh mint, lime and chilled soda.","offers":{"@type":"Offer","price":90,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Fresh Lime Soda","description":"Sweet, salted or mixed.","offers":{"@type":"Offer","price":50,"priceCurrency":"INR"},"suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Mineral Water","description":"Sealed packaged drinking water.","suitableForDiet":"https://schema.org/VegetarianDiet"},{"@type":"MenuItem","name":"Soft Drinks","description":"Chilled can or bottle.","suitableForDiet":"https://schema.org/VegetarianDiet"}]}]},"telephone":"+91 93954 61249","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressRegion":"Maharashtra","addressCountry":"IN","streetAddress":"Antop Hill, Mumbai 400037","postalCode":"400037"},"geo":{"@type":"GeoCoordinates","latitude":19.0222532,"longitude":72.862984},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=19.0222532,72.862984","sameAs":["https://www.instagram.com/rishab.food/"]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -150,12 +153,57 @@
       </div>
     </section>
 
+    <!-- 2b. THE DINNER, TAKEN APART: an AI-generated clip (Google Flow), cut into 192 frames in assets/dinner/
+         and scrubbed by the scroll (js/dinner.js). Labelled on screen and disclaimed in the footer, never passed off as a
+         photograph. Swap the frames for the client's own footage once it is shot. -->
+    <section class="dinner" id="dinner" data-section="dinner" aria-labelledby="dinner-title" data-dinner>
+      <div class="dinner__track" data-dinner-track>
+      <div class="dinner__sticky">
+        <div class="dinner__media">
+        <canvas class="dinner__frame" width="1280" height="720" data-dinner-canvas
+                aria-label="A dal makhani dinner on dark slate coming apart in slow motion: paratha layers fan out, the cream swirl and butter rise, rice scatters and the spices bloom into coloured clouds"></canvas>
+        <p class="dinner__tag">AI-generated visual representation</p>
+        </div>
+        <div class="dinner__copy" data-dinner-copy>
+          <p class="eyebrow">From the menu · Dal &amp; breads</p>
+          <h2 class="dinner__title" id="dinner-title">The dal makhani dinner</h2>
+          <ul class="dinner__dishes">
+            <li><b>Dal Makhani</b><span>₹160</span></li>
+            <li><b>Laccha Paratha</b><span>₹35</span></li>
+            <li><b>Jeera Rice</b><span>₹120</span></li>
+            <li><b>Fresh Green Salad</b><span>₹70</span></li>
+          </ul>
+        </div>
+        <div class="dinner__end" data-dinner-end>
+          <a class="btn btn--ghost" href="#m-dal-breads">See dal &amp; breads</a>
+          <a class="btn btn--solid" data-whatsapp href="#visit">Order on WhatsApp</a>
+        </div>
+      </div>
+      </div>
+    </section>
+
     <!-- 3. BIRYANI BY THE KILO: type moment, the numbers tip up in 3D as the band scrolls in. -->
     <section class="kilo" id="kilo" data-section="kilo">
       <div class="wrap">
         <p class="eyebrow eyebrow--plain">Party &amp; family packs · cooked to order</p>
         <h2 class="kilo__title">Biryani by the kilo</h2>
-        <ul class="kilo__grid" data-kilo></ul>
+        <ul class="kilo__grid" data-kilo><li>
+      <span class="kilo__label"><i class="mark mark--veg" aria-hidden="true"></i>Veg</span>
+      <span class="kilo__price"><small>₹</small>1,000</span>
+      <span class="kilo__unit">per kg</span>
+    </li><li>
+      <span class="kilo__label"><i class="mark mark--veg" aria-hidden="true"></i>Paneer</span>
+      <span class="kilo__price"><small>₹</small>1,200</span>
+      <span class="kilo__unit">per kg</span>
+    </li><li>
+      <span class="kilo__label"><i class="mark mark--nonveg" aria-hidden="true"></i>Chicken</span>
+      <span class="kilo__price"><small>₹</small>1,350</span>
+      <span class="kilo__unit">per kg</span>
+    </li><li>
+      <span class="kilo__label"><i class="mark mark--nonveg" aria-hidden="true"></i>Mutton</span>
+      <span class="kilo__price"><small>₹</small>1,800</span>
+      <span class="kilo__unit">per kg</span>
+    </li></ul>
         <p class="kilo__note">Served with raita &amp; mirchi ka salan. Order a day ahead for big gatherings.</p>
         <a class="btn btn--solid" data-whatsapp href="#visit">Order on WhatsApp</a>
       </div>
@@ -183,9 +231,1704 @@
           </div>
         </header>
 
-        <nav class="menu__tabs" aria-label="Menu sections" data-menu-tabs></nav>
-        <div class="menu__body" data-menu-body aria-live="polite"></div>
-        <p class="menu__note" data-menu-note></p>
+        <nav class="menu__tabs" aria-label="Menu sections" data-menu-tabs><a href="#m-soups" data-tab="soups">Soups <span lang="hi">सूप</span></a><a href="#m-tandoor" data-tab="tandoor">Tandoor &amp; Kebabs <span lang="hi">तंदूर और कबाब</span></a><a href="#m-shawarma" data-tab="shawarma">House of Shawarma <span lang="hi">शावरमा</span></a><a href="#m-veg-mains" data-tab="veg-mains">Veg Mains <span lang="hi">शाकाहारी व्यंजन</span></a><a href="#m-non-veg-mains" data-tab="non-veg-mains">Non-Veg Mains <span lang="hi">मांसाहारी व्यंजन</span></a><a href="#m-dal-breads" data-tab="dal-breads">Dal &amp; Breads <span lang="hi">दाल और रोटी</span></a><a href="#m-biryani" data-tab="biryani">Rice &amp; Biryani <span lang="hi">चावल और बिरयानी</span></a><a href="#m-sides" data-tab="sides">Sides &amp; Drinks <span lang="hi">साथ में</span></a></nav>
+        <div class="menu__body" data-menu-body aria-live="polite">
+    <section class="msec" id="m-soups" data-msec="soups" aria-labelledby="mh-soups">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">सूप</span>
+        <p class="msec__kicker">Freshly prepared · served piping hot</p>
+        <h3 class="msec__name" id="mh-soups">Soups</h3>
+        <p class="msec__intro">Slow-simmered broths with garden vegetables and whole spices.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Vegetarian <span lang="hi">शाकाहारी</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="veg manchow soup dark indo-chinese broth, garlic, ginger, soy, crispy fried noodles. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Manchow Soup">Veg Manchow Soup</span></span>
+    <span class="dish__price">110</span>
+    <p class="dish__desc">Dark Indo-Chinese broth, garlic, ginger, soy, crispy fried noodles.</p>
+    <div class="dish__order" data-stepper="Veg Manchow Soup|">
+    <button type="button" class="add" data-add="Veg Manchow Soup|" data-name="Veg Manchow Soup" data-label="" data-price="110" aria-label="Add Veg Manchow Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Manchow Soup|" aria-label="One less Veg Manchow Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Manchow Soup|" data-name="Veg Manchow Soup" data-label="" data-price="110" aria-label="One more Veg Manchow Soup">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg hot n sour soup chilli heat meets tangy vinegar; cabbage, carrot, mushroom, bamboo shoot. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Hot N Sour Soup">Veg Hot N Sour Soup</span></span>
+    <span class="dish__price">110</span>
+    <p class="dish__desc">Chilli heat meets tangy vinegar; cabbage, carrot, mushroom, bamboo shoot.</p>
+    <div class="dish__order" data-stepper="Veg Hot N Sour Soup|">
+    <button type="button" class="add" data-add="Veg Hot N Sour Soup|" data-name="Veg Hot N Sour Soup" data-label="" data-price="110" aria-label="Add Veg Hot N Sour Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Hot N Sour Soup|" aria-label="One less Veg Hot N Sour Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Hot N Sour Soup|" data-name="Veg Hot N Sour Soup" data-label="" data-price="110" aria-label="One more Veg Hot N Sour Soup">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg sweet corn soup velvety golden corn and diced vegetables, crushed black pepper. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Sweet Corn Soup">Veg Sweet Corn Soup</span></span>
+    <span class="dish__price">110</span>
+    <p class="dish__desc">Velvety golden corn and diced vegetables, crushed black pepper.</p>
+    <div class="dish__order" data-stepper="Veg Sweet Corn Soup|">
+    <button type="button" class="add" data-add="Veg Sweet Corn Soup|" data-name="Veg Sweet Corn Soup" data-label="" data-price="110" aria-label="Add Veg Sweet Corn Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Sweet Corn Soup|" aria-label="One less Veg Sweet Corn Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Sweet Corn Soup|" data-name="Veg Sweet Corn Soup" data-label="" data-price="110" aria-label="One more Veg Sweet Corn Soup">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="lemon coriander soup light clear broth, fresh lemon, coriander leaves, fine-diced veg. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Lemon Coriander Soup">Lemon Coriander Soup</span></span>
+    <span class="dish__price">110</span>
+    <p class="dish__desc">Light clear broth, fresh lemon, coriander leaves, fine-diced veg.</p>
+    <div class="dish__order" data-stepper="Lemon Coriander Soup|">
+    <button type="button" class="add" data-add="Lemon Coriander Soup|" data-name="Lemon Coriander Soup" data-label="" data-price="110" aria-label="Add Lemon Coriander Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Lemon Coriander Soup|" aria-label="One less Lemon Coriander Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Lemon Coriander Soup|" data-name="Lemon Coriander Soup" data-label="" data-price="110" aria-label="One more Lemon Coriander Soup">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="cream of tomato soup slow-roasted tomatoes, fresh cream and herbs, golden croutons. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Cream of Tomato Soup">Cream of Tomato Soup</span></span>
+    <span class="dish__price">100</span>
+    <p class="dish__desc">Slow-roasted tomatoes, fresh cream and herbs, golden croutons.</p>
+    <div class="dish__order" data-stepper="Cream of Tomato Soup|">
+    <button type="button" class="add" data-add="Cream of Tomato Soup|" data-name="Cream of Tomato Soup" data-label="" data-price="100" aria-label="Add Cream of Tomato Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Cream of Tomato Soup|" aria-label="One less Cream of Tomato Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Cream of Tomato Soup|" data-name="Cream of Tomato Soup" data-label="" data-price="100" aria-label="One more Cream of Tomato Soup">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Chicken <span lang="hi">चिकन</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="chicken manchow soup spiced chicken broth, shredded chicken, garlic, crunchy fried noodles. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Manchow Soup">Chicken Manchow Soup</span></span>
+    <span class="dish__price">130</span>
+    <p class="dish__desc">Spiced chicken broth, shredded chicken, garlic, crunchy fried noodles.</p>
+    <div class="dish__order" data-stepper="Chicken Manchow Soup|">
+    <button type="button" class="add" data-add="Chicken Manchow Soup|" data-name="Chicken Manchow Soup" data-label="" data-price="130" aria-label="Add Chicken Manchow Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Manchow Soup|" aria-label="One less Chicken Manchow Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Manchow Soup|" data-name="Chicken Manchow Soup" data-label="" data-price="130" aria-label="One more Chicken Manchow Soup">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken hot n sour soup spicy, tangy stock with shredded chicken, egg ribbons, white pepper. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Hot N Sour Soup">Chicken Hot N Sour Soup</span></span>
+    <span class="dish__price">130</span>
+    <p class="dish__desc">Spicy, tangy stock with shredded chicken, egg ribbons, white pepper.</p>
+    <div class="dish__order" data-stepper="Chicken Hot N Sour Soup|">
+    <button type="button" class="add" data-add="Chicken Hot N Sour Soup|" data-name="Chicken Hot N Sour Soup" data-label="" data-price="130" aria-label="Add Chicken Hot N Sour Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Hot N Sour Soup|" aria-label="One less Chicken Hot N Sour Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Hot N Sour Soup|" data-name="Chicken Hot N Sour Soup" data-label="" data-price="130" aria-label="One more Chicken Hot N Sour Soup">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken sweet corn soup mild, creamy broth with sweet corn, tender chicken, egg-drop swirls. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Sweet Corn Soup">Chicken Sweet Corn Soup</span></span>
+    <span class="dish__price">130</span>
+    <p class="dish__desc">Mild, creamy broth with sweet corn, tender chicken, egg-drop swirls.</p>
+    <div class="dish__order" data-stepper="Chicken Sweet Corn Soup|">
+    <button type="button" class="add" data-add="Chicken Sweet Corn Soup|" data-name="Chicken Sweet Corn Soup" data-label="" data-price="130" aria-label="Add Chicken Sweet Corn Soup">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Sweet Corn Soup|" aria-label="One less Chicken Sweet Corn Soup">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Sweet Corn Soup|" data-name="Chicken Sweet Corn Soup" data-label="" data-price="130" aria-label="One more Chicken Sweet Corn Soup">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+      
+    </section>
+    <section class="msec" id="m-tandoor" data-msec="tandoor" aria-labelledby="mh-tandoor">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">तंदूर और कबाब</span>
+        <p class="msec__kicker">Straight from the clay oven</p>
+        <h3 class="msec__name" id="mh-tandoor">Tandoor &amp; Kebabs</h3>
+        <p class="msec__intro">Marinated overnight, roasted over charcoal. Served with mint chutney &amp; masala onion rings.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Chicken Tandoor <span lang="hi">चिकन तंदूरी</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="chicken tandoori bone-in, hung curd, kashmiri chilli, smoky clay-oven roast. half full">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Tandoori">Chicken Tandoori</span></span>
+    
+    <p class="dish__desc">Bone-in, hung curd, Kashmiri chilli, smoky clay-oven roast.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Chicken Tandoori|Half" data-name="Chicken Tandoori" data-label="Half" data-price="280" aria-label="Add Chicken Tandoori, Half, ₹280">Half <b>280</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Chicken Tandoori|Full" data-name="Chicken Tandoori" data-label="Full" data-price="450" aria-label="Add Chicken Tandoori, Full, ₹450">Full <b>450</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="0" data-search="chicken schezwan tandoori indo-chinese twist, basted in fiery schezwan, char-grilled. half full">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Schezwan Tandoori">Chicken Schezwan Tandoori</span></span>
+    
+    <p class="dish__desc">Indo-Chinese twist, basted in fiery Schezwan, char-grilled.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Chicken Schezwan Tandoori|Half" data-name="Chicken Schezwan Tandoori" data-label="Half" data-price="290" aria-label="Add Chicken Schezwan Tandoori, Half, ₹290">Half <b>290</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Chicken Schezwan Tandoori|Full" data-name="Chicken Schezwan Tandoori" data-label="Full" data-price="480" aria-label="Add Chicken Schezwan Tandoori, Full, ₹480">Full <b>480</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="0" data-search="chicken tikka boneless chunks in spiced yogurt, skewered and roasted juicy. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Tikka">Chicken Tikka</span></span>
+    <span class="dish__price">210</span>
+    <p class="dish__desc">Boneless chunks in spiced yogurt, skewered and roasted juicy.</p>
+    <div class="dish__order" data-stepper="Chicken Tikka|">
+    <button type="button" class="add" data-add="Chicken Tikka|" data-name="Chicken Tikka" data-label="" data-price="210" aria-label="Add Chicken Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Tikka|" aria-label="One less Chicken Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Tikka|" data-name="Chicken Tikka" data-label="" data-price="210" aria-label="One more Chicken Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken achari tikka tangy pickling spices, mustard oil and fennel. chatpata. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Achari Tikka">Chicken Achari Tikka</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Tangy pickling spices, mustard oil and fennel. Chatpata.</p>
+    <div class="dish__order" data-stepper="Chicken Achari Tikka|">
+    <button type="button" class="add" data-add="Chicken Achari Tikka|" data-name="Chicken Achari Tikka" data-label="" data-price="220" aria-label="Add Chicken Achari Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Achari Tikka|" aria-label="One less Chicken Achari Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Achari Tikka|" data-name="Chicken Achari Tikka" data-label="" data-price="220" aria-label="One more Chicken Achari Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken malai tikka cream, cashew, cheese and cardamom. melt-in-the-mouth. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Malai Tikka">Chicken Malai Tikka</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Cream, cashew, cheese and cardamom. Melt-in-the-mouth.</p>
+    <div class="dish__order" data-stepper="Chicken Malai Tikka|">
+    <button type="button" class="add" data-add="Chicken Malai Tikka|" data-name="Chicken Malai Tikka" data-label="" data-price="230" aria-label="Add Chicken Malai Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Malai Tikka|" aria-label="One less Chicken Malai Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Malai Tikka|" data-name="Chicken Malai Tikka" data-label="" data-price="230" aria-label="One more Chicken Malai Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken hariyali tikka fresh mint, coriander and green chilli marinade. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Hariyali Tikka">Chicken Hariyali Tikka</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Fresh mint, coriander and green chilli marinade.</p>
+    <div class="dish__order" data-stepper="Chicken Hariyali Tikka|">
+    <button type="button" class="add" data-add="Chicken Hariyali Tikka|" data-name="Chicken Hariyali Tikka" data-label="" data-price="230" aria-label="Add Chicken Hariyali Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Hariyali Tikka|" aria-label="One less Chicken Hariyali Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Hariyali Tikka|" data-name="Chicken Hariyali Tikka" data-label="" data-price="230" aria-label="One more Chicken Hariyali Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken lasooni tikka roasted garlic and cream for a smoky garlic punch. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Lasooni Tikka">Chicken Lasooni Tikka</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Roasted garlic and cream for a smoky garlic punch.</p>
+    <div class="dish__order" data-stepper="Chicken Lasooni Tikka|">
+    <button type="button" class="add" data-add="Chicken Lasooni Tikka|" data-name="Chicken Lasooni Tikka" data-label="" data-price="220" aria-label="Add Chicken Lasooni Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Lasooni Tikka|" aria-label="One less Chicken Lasooni Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Lasooni Tikka|" data-name="Chicken Lasooni Tikka" data-label="" data-price="220" aria-label="One more Chicken Lasooni Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken reshmi kebab silky, mildly spiced, cream and yogurt marinade. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Reshmi Kebab">Chicken Reshmi Kebab</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Silky, mildly spiced, cream and yogurt marinade.</p>
+    <div class="dish__order" data-stepper="Chicken Reshmi Kebab|">
+    <button type="button" class="add" data-add="Chicken Reshmi Kebab|" data-name="Chicken Reshmi Kebab" data-label="" data-price="230" aria-label="Add Chicken Reshmi Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Reshmi Kebab|" aria-label="One less Chicken Reshmi Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Reshmi Kebab|" data-name="Chicken Reshmi Kebab" data-label="" data-price="230" aria-label="One more Chicken Reshmi Kebab">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken angara kebab fiery, smoked red chilli and robust tandoori spice. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Angara Kebab">Chicken Angara Kebab</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Fiery, smoked red chilli and robust tandoori spice.</p>
+    <div class="dish__order" data-stepper="Chicken Angara Kebab|">
+    <button type="button" class="add" data-add="Chicken Angara Kebab|" data-name="Chicken Angara Kebab" data-label="" data-price="230" aria-label="Add Chicken Angara Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Angara Kebab|" aria-label="One less Chicken Angara Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Angara Kebab|" data-name="Chicken Angara Kebab" data-label="" data-price="230" aria-label="One more Chicken Angara Kebab">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken banjara kebab rustic crushed coriander, black pepper and green herbs. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Banjara Kebab">Chicken Banjara Kebab</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Rustic crushed coriander, black pepper and green herbs.</p>
+    <div class="dish__order" data-stepper="Chicken Banjara Kebab|">
+    <button type="button" class="add" data-add="Chicken Banjara Kebab|" data-name="Chicken Banjara Kebab" data-label="" data-price="220" aria-label="Add Chicken Banjara Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Banjara Kebab|" aria-label="One less Chicken Banjara Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Banjara Kebab|" data-name="Chicken Banjara Kebab" data-label="" data-price="220" aria-label="One more Chicken Banjara Kebab">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken kalimiri kebab creamy and peppery with freshly crushed black pepper. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Kalimiri Kebab">Chicken Kalimiri Kebab</span></span>
+    <span class="dish__price">200</span>
+    <p class="dish__desc">Creamy and peppery with freshly crushed black pepper.</p>
+    <div class="dish__order" data-stepper="Chicken Kalimiri Kebab|">
+    <button type="button" class="add" data-add="Chicken Kalimiri Kebab|" data-name="Chicken Kalimiri Kebab" data-label="" data-price="200" aria-label="Add Chicken Kalimiri Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Kalimiri Kebab|" aria-label="One less Chicken Kalimiri Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Kalimiri Kebab|" data-name="Chicken Kalimiri Kebab" data-label="" data-price="200" aria-label="One more Chicken Kalimiri Kebab">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken seekh kebab minced chicken, ginger, garlic, coriander, garam masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Seekh Kebab">Chicken Seekh Kebab</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Minced chicken, ginger, garlic, coriander, garam masala.</p>
+    <div class="dish__order" data-stepper="Chicken Seekh Kebab|">
+    <button type="button" class="add" data-add="Chicken Seekh Kebab|" data-name="Chicken Seekh Kebab" data-label="" data-price="220" aria-label="Add Chicken Seekh Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Seekh Kebab|" aria-label="One less Chicken Seekh Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Seekh Kebab|" data-name="Chicken Seekh Kebab" data-label="" data-price="220" aria-label="One more Chicken Seekh Kebab">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Veg Kebabs <span lang="hi">शाकाहारी कबाब</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="classic paneer tikka paneer, peppers and onion in spiced yogurt, clay-oven roasted. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Classic Paneer Tikka">Classic Paneer Tikka</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Paneer, peppers and onion in spiced yogurt, clay-oven roasted.</p>
+    <div class="dish__order" data-stepper="Classic Paneer Tikka|">
+    <button type="button" class="add" data-add="Classic Paneer Tikka|" data-name="Classic Paneer Tikka" data-label="" data-price="190" aria-label="Add Classic Paneer Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Classic Paneer Tikka|" aria-label="One less Classic Paneer Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Classic Paneer Tikka|" data-name="Classic Paneer Tikka" data-label="" data-price="190" aria-label="One more Classic Paneer Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="achari paneer tikka tangy indian pickle spices and mustard. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Achari Paneer Tikka">Achari Paneer Tikka</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Tangy Indian pickle spices and mustard.</p>
+    <div class="dish__order" data-stepper="Achari Paneer Tikka|">
+    <button type="button" class="add" data-add="Achari Paneer Tikka|" data-name="Achari Paneer Tikka" data-label="" data-price="190" aria-label="Add Achari Paneer Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Achari Paneer Tikka|" aria-label="One less Achari Paneer Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Achari Paneer Tikka|" data-name="Achari Paneer Tikka" data-label="" data-price="190" aria-label="One more Achari Paneer Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="malai paneer tikka fresh cream, cashew paste, mild aromatic spice. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Malai Paneer Tikka">Malai Paneer Tikka</span></span>
+    <span class="dish__price">200</span>
+    <p class="dish__desc">Fresh cream, cashew paste, mild aromatic spice.</p>
+    <div class="dish__order" data-stepper="Malai Paneer Tikka|">
+    <button type="button" class="add" data-add="Malai Paneer Tikka|" data-name="Malai Paneer Tikka" data-label="" data-price="200" aria-label="Add Malai Paneer Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Malai Paneer Tikka|" aria-label="One less Malai Paneer Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Malai Paneer Tikka|" data-name="Malai Paneer Tikka" data-label="" data-price="200" aria-label="One more Malai Paneer Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="hariyali paneer tikka mint, coriander and spinach green marinade. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Hariyali Paneer Tikka">Hariyali Paneer Tikka</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Mint, coriander and spinach green marinade.</p>
+    <div class="dish__order" data-stepper="Hariyali Paneer Tikka|">
+    <button type="button" class="add" data-add="Hariyali Paneer Tikka|" data-name="Hariyali Paneer Tikka" data-label="" data-price="190" aria-label="Add Hariyali Paneer Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Hariyali Paneer Tikka|" aria-label="One less Hariyali Paneer Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Hariyali Paneer Tikka|" data-name="Hariyali Paneer Tikka" data-label="" data-price="190" aria-label="One more Hariyali Paneer Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="lasooni paneer tikka roasted garlic, hung curd, smoky tandoori spice. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Lasooni Paneer Tikka">Lasooni Paneer Tikka</span></span>
+    <span class="dish__price">200</span>
+    <p class="dish__desc">Roasted garlic, hung curd, smoky tandoori spice.</p>
+    <div class="dish__order" data-stepper="Lasooni Paneer Tikka|">
+    <button type="button" class="add" data-add="Lasooni Paneer Tikka|" data-name="Lasooni Paneer Tikka" data-label="" data-price="200" aria-label="Add Lasooni Paneer Tikka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Lasooni Paneer Tikka|" aria-label="One less Lasooni Paneer Tikka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Lasooni Paneer Tikka|" data-name="Lasooni Paneer Tikka" data-label="" data-price="200" aria-label="One more Lasooni Paneer Tikka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="tandoori mushroom button mushrooms in spiced yogurt, charcoal-roasted. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Tandoori Mushroom">Tandoori Mushroom</span></span>
+    <span class="dish__price">180</span>
+    <p class="dish__desc">Button mushrooms in spiced yogurt, charcoal-roasted.</p>
+    <div class="dish__order" data-stepper="Tandoori Mushroom|">
+    <button type="button" class="add" data-add="Tandoori Mushroom|" data-name="Tandoori Mushroom" data-label="" data-price="180" aria-label="Add Tandoori Mushroom">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Tandoori Mushroom|" aria-label="One less Tandoori Mushroom">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Tandoori Mushroom|" data-name="Tandoori Mushroom" data-label="" data-price="180" aria-label="One more Tandoori Mushroom">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg seekh kebab minced vegetables and paneer, grilled on skewers. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Seekh Kebab">Veg Seekh Kebab</span></span>
+    <span class="dish__price">180</span>
+    <p class="dish__desc">Minced vegetables and paneer, grilled on skewers.</p>
+    <div class="dish__order" data-stepper="Veg Seekh Kebab|">
+    <button type="button" class="add" data-add="Veg Seekh Kebab|" data-name="Veg Seekh Kebab" data-label="" data-price="180" aria-label="Add Veg Seekh Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Seekh Kebab|" aria-label="One less Veg Seekh Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Seekh Kebab|" data-name="Veg Seekh Kebab" data-label="" data-price="180" aria-label="One more Veg Seekh Kebab">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="hara bhara kebab spinach, green peas and potato. crisp outside, soft inside. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Hara Bhara Kebab">Hara Bhara Kebab</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Spinach, green peas and potato. Crisp outside, soft inside.</p>
+    <div class="dish__order" data-stepper="Hara Bhara Kebab|">
+    <button type="button" class="add" data-add="Hara Bhara Kebab|" data-name="Hara Bhara Kebab" data-label="" data-price="190" aria-label="Add Hara Bhara Kebab">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Hara Bhara Kebab|" aria-label="One less Hara Bhara Kebab">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Hara Bhara Kebab|" data-name="Hara Bhara Kebab" data-label="" data-price="190" aria-label="One more Hara Bhara Kebab">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+      
+    </section>
+    <section class="msec" id="m-shawarma" data-msec="shawarma" aria-labelledby="mh-shawarma">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">शावरमा</span>
+        <p class="msec__kicker">Middle Eastern &amp; tandoori wraps</p>
+        <h3 class="msec__name" id="mh-shawarma">House of Shawarma</h3>
+        <p class="msec__intro">Roasted fresh daily, wrapped in warm pita, with garlic toum &amp; pickles.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Chicken Shawarma <span lang="hi">चिकन शावरमा</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="classic chicken shawarma spit-roasted chicken, garlic toum, lettuce, pickles, fries. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Classic Chicken Shawarma">Classic Chicken Shawarma</span></span>
+    <span class="dish__price">99</span>
+    <p class="dish__desc">Spit-roasted chicken, garlic toum, lettuce, pickles, fries.</p>
+    <div class="dish__order" data-stepper="Classic Chicken Shawarma|">
+    <button type="button" class="add" data-add="Classic Chicken Shawarma|" data-name="Classic Chicken Shawarma" data-label="" data-price="99" aria-label="Add Classic Chicken Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Classic Chicken Shawarma|" aria-label="One less Classic Chicken Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Classic Chicken Shawarma|" data-name="Classic Chicken Shawarma" data-label="" data-price="99" aria-label="One more Classic Chicken Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="spicy chicken shawarma house red chilli-garlic sauce, pickled turnip, spicy mayo. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Spicy Chicken Shawarma">Spicy Chicken Shawarma</span></span>
+    <span class="dish__price">120</span>
+    <p class="dish__desc">House red chilli-garlic sauce, pickled turnip, spicy mayo.</p>
+    <div class="dish__order" data-stepper="Spicy Chicken Shawarma|">
+    <button type="button" class="add" data-add="Spicy Chicken Shawarma|" data-name="Spicy Chicken Shawarma" data-label="" data-price="120" aria-label="Add Spicy Chicken Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Spicy Chicken Shawarma|" aria-label="One less Spicy Chicken Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Spicy Chicken Shawarma|" data-name="Spicy Chicken Shawarma" data-label="" data-price="120" aria-label="One more Spicy Chicken Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="famous chicken shawarma our signature: extra chicken, double garlic, tahini, fries. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Famous Chicken Shawarma">Famous Chicken Shawarma</span><b class="tag">Bestseller</b></span>
+    <span class="dish__price">125</span>
+    <p class="dish__desc">Our signature: extra chicken, double garlic, tahini, fries.</p>
+    <div class="dish__order" data-stepper="Famous Chicken Shawarma|">
+    <button type="button" class="add" data-add="Famous Chicken Shawarma|" data-name="Famous Chicken Shawarma" data-label="" data-price="125" aria-label="Add Famous Chicken Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Famous Chicken Shawarma|" aria-label="One less Famous Chicken Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Famous Chicken Shawarma|" data-name="Famous Chicken Shawarma" data-label="" data-price="125" aria-label="One more Famous Chicken Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken tikka shawarma tandoori chicken tikka, mint chutney, onion, capsicum. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Tikka Shawarma">Chicken Tikka Shawarma</span></span>
+    <span class="dish__price">125</span>
+    <p class="dish__desc">Tandoori chicken tikka, mint chutney, onion, capsicum.</p>
+    <div class="dish__order" data-stepper="Chicken Tikka Shawarma|">
+    <button type="button" class="add" data-add="Chicken Tikka Shawarma|" data-name="Chicken Tikka Shawarma" data-label="" data-price="125" aria-label="Add Chicken Tikka Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Tikka Shawarma|" aria-label="One less Chicken Tikka Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Tikka Shawarma|" data-name="Chicken Tikka Shawarma" data-label="" data-price="125" aria-label="One more Chicken Tikka Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="shish kebab shawarma chargrilled herb-yogurt chicken skewers, garlic, pickles. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Shish Kebab Shawarma">Shish Kebab Shawarma</span></span>
+    <span class="dish__price">145</span>
+    <p class="dish__desc">Chargrilled herb-yogurt chicken skewers, garlic, pickles.</p>
+    <div class="dish__order" data-stepper="Shish Kebab Shawarma|">
+    <button type="button" class="add" data-add="Shish Kebab Shawarma|" data-name="Shish Kebab Shawarma" data-label="" data-price="145" aria-label="Add Shish Kebab Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Shish Kebab Shawarma|" aria-label="One less Shish Kebab Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Shish Kebab Shawarma|" data-name="Shish Kebab Shawarma" data-label="" data-price="145" aria-label="One more Shish Kebab Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="peri peri spicy chicken shawarma flame-roasted peri-peri chicken, jalapeños, peri mayo. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Peri Peri Spicy Chicken Shawarma">Peri Peri Spicy Chicken Shawarma</span></span>
+    <span class="dish__price">120</span>
+    <p class="dish__desc">Flame-roasted peri-peri chicken, jalapeños, peri mayo.</p>
+    <div class="dish__order" data-stepper="Peri Peri Spicy Chicken Shawarma|">
+    <button type="button" class="add" data-add="Peri Peri Spicy Chicken Shawarma|" data-name="Peri Peri Spicy Chicken Shawarma" data-label="" data-price="120" aria-label="Add Peri Peri Spicy Chicken Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Peri Peri Spicy Chicken Shawarma|" aria-label="One less Peri Peri Spicy Chicken Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Peri Peri Spicy Chicken Shawarma|" data-name="Peri Peri Spicy Chicken Shawarma" data-label="" data-price="120" aria-label="One more Peri Peri Spicy Chicken Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="special cheese chicken shawarma mozzarella &amp; cheddar, garlic sauce, fries, toasted wrap. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Special Cheese Chicken Shawarma">Special Cheese Chicken Shawarma</span></span>
+    <span class="dish__price">150</span>
+    <p class="dish__desc">Mozzarella &amp; cheddar, garlic sauce, fries, toasted wrap.</p>
+    <div class="dish__order" data-stepper="Special Cheese Chicken Shawarma|">
+    <button type="button" class="add" data-add="Special Cheese Chicken Shawarma|" data-name="Special Cheese Chicken Shawarma" data-label="" data-price="150" aria-label="Add Special Cheese Chicken Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Special Cheese Chicken Shawarma|" aria-label="One less Special Cheese Chicken Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Special Cheese Chicken Shawarma|" data-name="Special Cheese Chicken Shawarma" data-label="" data-price="150" aria-label="One more Special Cheese Chicken Shawarma">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Veg Wraps <span lang="hi">शाकाहारी रैप</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="exotic veg shawarma grilled peppers, zucchini, corn, garlic toum and tahini. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Exotic Veg Shawarma">Exotic Veg Shawarma</span></span>
+    <span class="dish__price">110</span>
+    <p class="dish__desc">Grilled peppers, zucchini, corn, garlic toum and tahini.</p>
+    <div class="dish__order" data-stepper="Exotic Veg Shawarma|">
+    <button type="button" class="add" data-add="Exotic Veg Shawarma|" data-name="Exotic Veg Shawarma" data-label="" data-price="110" aria-label="Add Exotic Veg Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Exotic Veg Shawarma|" aria-label="One less Exotic Veg Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Exotic Veg Shawarma|" data-name="Exotic Veg Shawarma" data-label="" data-price="110" aria-label="One more Exotic Veg Shawarma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="traditional falafel wrap chickpea falafel, hummus, pickled turnip, tahini. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Traditional Falafel Wrap">Traditional Falafel Wrap</span></span>
+    <span class="dish__price">99</span>
+    <p class="dish__desc">Chickpea falafel, hummus, pickled turnip, tahini.</p>
+    <div class="dish__order" data-stepper="Traditional Falafel Wrap|">
+    <button type="button" class="add" data-add="Traditional Falafel Wrap|" data-name="Traditional Falafel Wrap" data-label="" data-price="99" aria-label="Add Traditional Falafel Wrap">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Traditional Falafel Wrap|" aria-label="One less Traditional Falafel Wrap">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Traditional Falafel Wrap|" data-name="Traditional Falafel Wrap" data-label="" data-price="99" aria-label="One more Traditional Falafel Wrap">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="classic batata wrap lebanese-style spiced fries, garlic paste, pickles. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Classic Batata Wrap">Classic Batata Wrap</span></span>
+    <span class="dish__price">90</span>
+    <p class="dish__desc">Lebanese-style spiced fries, garlic paste, pickles.</p>
+    <div class="dish__order" data-stepper="Classic Batata Wrap|">
+    <button type="button" class="add" data-add="Classic Batata Wrap|" data-name="Classic Batata Wrap" data-label="" data-price="90" aria-label="Add Classic Batata Wrap">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Classic Batata Wrap|" aria-label="One less Classic Batata Wrap">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Classic Batata Wrap|" data-name="Classic Batata Wrap" data-label="" data-price="90" aria-label="One more Classic Batata Wrap">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer tikka shawarma tandoori paneer, mint chutney, onion, capsicum. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Tikka Shawarma">Paneer Tikka Shawarma</span></span>
+    <span class="dish__price">110</span>
+    <p class="dish__desc">Tandoori paneer, mint chutney, onion, capsicum.</p>
+    <div class="dish__order" data-stepper="Paneer Tikka Shawarma|">
+    <button type="button" class="add" data-add="Paneer Tikka Shawarma|" data-name="Paneer Tikka Shawarma" data-label="" data-price="110" aria-label="Add Paneer Tikka Shawarma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Tikka Shawarma|" aria-label="One less Paneer Tikka Shawarma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Tikka Shawarma|" data-name="Paneer Tikka Shawarma" data-label="" data-price="110" aria-label="One more Paneer Tikka Shawarma">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+      <p class="msec__foot">Add-ons: extra cheese, extra filling, garlic toum or peri-peri dip, rumali roti or open platter. Ask our team for add-on prices.</p>
+    </section>
+    <section class="msec" id="m-veg-mains" data-msec="veg-mains" aria-labelledby="mh-veg-mains">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">शाकाहारी व्यंजन</span>
+        <p class="msec__kicker">Homestyle &amp; royal vegetarian curries</p>
+        <h3 class="msec__name" id="mh-veg-mains">Veg Mains</h3>
+        <p class="msec__intro">Cooked fresh to order. Ask us to make it milder or hotter.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Paneer Special <span lang="hi">पनीर स्पेशल</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="paneer butter masala rich tomato, butter and cashew gravy. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Butter Masala">Paneer Butter Masala</span></span>
+    <span class="dish__price">195</span>
+    <p class="dish__desc">Rich tomato, butter and cashew gravy.</p>
+    <div class="dish__order" data-stepper="Paneer Butter Masala|">
+    <button type="button" class="add" data-add="Paneer Butter Masala|" data-name="Paneer Butter Masala" data-label="" data-price="195" aria-label="Add Paneer Butter Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Butter Masala|" aria-label="One less Paneer Butter Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Butter Masala|" data-name="Paneer Butter Masala" data-label="" data-price="195" aria-label="One more Paneer Butter Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer tikka masala char-grilled paneer tikka in smoky onion-tomato masala. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Tikka Masala">Paneer Tikka Masala</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Char-grilled paneer tikka in smoky onion-tomato masala.</p>
+    <div class="dish__order" data-stepper="Paneer Tikka Masala|">
+    <button type="button" class="add" data-add="Paneer Tikka Masala|" data-name="Paneer Tikka Masala" data-label="" data-price="220" aria-label="Add Paneer Tikka Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Tikka Masala|" aria-label="One less Paneer Tikka Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Tikka Masala|" data-name="Paneer Tikka Masala" data-label="" data-price="220" aria-label="One more Paneer Tikka Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="shahi paneer mughlai cashew and cream sauce, mildly sweet. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Shahi Paneer">Shahi Paneer</span></span>
+    <span class="dish__price">200</span>
+    <p class="dish__desc">Mughlai cashew and cream sauce, mildly sweet.</p>
+    <div class="dish__order" data-stepper="Shahi Paneer|">
+    <button type="button" class="add" data-add="Shahi Paneer|" data-name="Shahi Paneer" data-label="" data-price="200" aria-label="Add Shahi Paneer">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Shahi Paneer|" aria-label="One less Shahi Paneer">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Shahi Paneer|" data-name="Shahi Paneer" data-label="" data-price="200" aria-label="One more Shahi Paneer">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer lababdar creamy, tangy gravy with grated paneer and melon seeds. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Lababdar">Paneer Lababdar</span></span>
+    <span class="dish__price">210</span>
+    <p class="dish__desc">Creamy, tangy gravy with grated paneer and melon seeds.</p>
+    <div class="dish__order" data-stepper="Paneer Lababdar|">
+    <button type="button" class="add" data-add="Paneer Lababdar|" data-name="Paneer Lababdar" data-label="" data-price="210" aria-label="Add Paneer Lababdar">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Lababdar|" aria-label="One less Paneer Lababdar">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Lababdar|" data-name="Paneer Lababdar" data-label="" data-price="210" aria-label="One more Paneer Lababdar">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer makhani smooth buttery tomato gravy, kasuri methi. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Makhani">Paneer Makhani</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Smooth buttery tomato gravy, kasuri methi.</p>
+    <div class="dish__order" data-stepper="Paneer Makhani|">
+    <button type="button" class="add" data-add="Paneer Makhani|" data-name="Paneer Makhani" data-label="" data-price="220" aria-label="Add Paneer Makhani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Makhani|" aria-label="One less Paneer Makhani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Makhani|" data-name="Paneer Makhani" data-label="" data-price="220" aria-label="One more Paneer Makhani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer kadai capsicum, onion, roasted coriander-chilli kadai spice. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Kadai">Paneer Kadai</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Capsicum, onion, roasted coriander-chilli kadai spice.</p>
+    <div class="dish__order" data-stepper="Paneer Kadai|">
+    <button type="button" class="add" data-add="Paneer Kadai|" data-name="Paneer Kadai" data-label="" data-price="190" aria-label="Add Paneer Kadai">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Kadai|" aria-label="One less Paneer Kadai">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Kadai|" data-name="Paneer Kadai" data-label="" data-price="190" aria-label="One more Paneer Kadai">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="palak paneer mildly spiced spinach and garlic purée. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Palak Paneer">Palak Paneer</span></span>
+    <span class="dish__price">180</span>
+    <p class="dish__desc">Mildly spiced spinach and garlic purée.</p>
+    <div class="dish__order" data-stepper="Palak Paneer|">
+    <button type="button" class="add" data-add="Palak Paneer|" data-name="Palak Paneer" data-label="" data-price="180" aria-label="Add Palak Paneer">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Palak Paneer|" aria-label="One less Palak Paneer">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Palak Paneer|" data-name="Palak Paneer" data-label="" data-price="180" aria-label="One more Palak Paneer">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="mutter paneer paneer and sweet green peas in spiced tomato gravy. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutter Paneer">Mutter Paneer</span></span>
+    <span class="dish__price">170</span>
+    <p class="dish__desc">Paneer and sweet green peas in spiced tomato gravy.</p>
+    <div class="dish__order" data-stepper="Mutter Paneer|">
+    <button type="button" class="add" data-add="Mutter Paneer|" data-name="Mutter Paneer" data-label="" data-price="170" aria-label="Add Mutter Paneer">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutter Paneer|" aria-label="One less Mutter Paneer">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutter Paneer|" data-name="Mutter Paneer" data-label="" data-price="170" aria-label="One more Mutter Paneer">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer bhurji scrambled paneer, onion, tomato, green chilli. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Bhurji">Paneer Bhurji</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Scrambled paneer, onion, tomato, green chilli.</p>
+    <div class="dish__order" data-stepper="Paneer Bhurji|">
+    <button type="button" class="add" data-add="Paneer Bhurji|" data-name="Paneer Bhurji" data-label="" data-price="220" aria-label="Add Paneer Bhurji">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Bhurji|" aria-label="One less Paneer Bhurji">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Bhurji|" data-name="Paneer Bhurji" data-label="" data-price="220" aria-label="One more Paneer Bhurji">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer kolhapuri fiery maharashtrian roasted coconut-chilli masala. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Kolhapuri">Paneer Kolhapuri</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Fiery Maharashtrian roasted coconut-chilli masala.</p>
+    <div class="dish__order" data-stepper="Paneer Kolhapuri|">
+    <button type="button" class="add" data-add="Paneer Kolhapuri|" data-name="Paneer Kolhapuri" data-label="" data-price="190" aria-label="Add Paneer Kolhapuri">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Kolhapuri|" aria-label="One less Paneer Kolhapuri">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Kolhapuri|" data-name="Paneer Kolhapuri" data-label="" data-price="190" aria-label="One more Paneer Kolhapuri">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Veg &amp; Kofta <span lang="hi">सब्ज़ी और कोफ़्ता</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="mix veg seasonal vegetables in a mild onion-tomato masala. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mix Veg">Mix Veg</span></span>
+    <span class="dish__price">130</span>
+    <p class="dish__desc">Seasonal vegetables in a mild onion-tomato masala.</p>
+    <div class="dish__order" data-stepper="Mix Veg|">
+    <button type="button" class="add" data-add="Mix Veg|" data-name="Mix Veg" data-label="" data-price="130" aria-label="Add Mix Veg">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mix Veg|" aria-label="One less Mix Veg">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mix Veg|" data-name="Mix Veg" data-label="" data-price="130" aria-label="One more Mix Veg">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg kadai vegetables and peppers wok-tossed in kadai spices. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Kadai">Veg Kadai</span></span>
+    <span class="dish__price">150</span>
+    <p class="dish__desc">Vegetables and peppers wok-tossed in kadai spices.</p>
+    <div class="dish__order" data-stepper="Veg Kadai|">
+    <button type="button" class="add" data-add="Veg Kadai|" data-name="Veg Kadai" data-label="" data-price="150" aria-label="Add Veg Kadai">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Kadai|" aria-label="One less Veg Kadai">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Kadai|" data-name="Veg Kadai" data-label="" data-price="150" aria-label="One more Veg Kadai">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg kolhapuri spicy coconut and red chilli kolhapuri gravy. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Kolhapuri">Veg Kolhapuri</span></span>
+    <span class="dish__price">160</span>
+    <p class="dish__desc">Spicy coconut and red chilli Kolhapuri gravy.</p>
+    <div class="dish__order" data-stepper="Veg Kolhapuri|">
+    <button type="button" class="add" data-add="Veg Kolhapuri|" data-name="Veg Kolhapuri" data-label="" data-price="160" aria-label="Add Veg Kolhapuri">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Kolhapuri|" aria-label="One less Veg Kolhapuri">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Kolhapuri|" data-name="Veg Kolhapuri" data-label="" data-price="160" aria-label="One more Veg Kolhapuri">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg jaipuri rajasthani vegetables and paneer, topped with papad. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Jaipuri">Veg Jaipuri</span></span>
+    <span class="dish__price">170</span>
+    <p class="dish__desc">Rajasthani vegetables and paneer, topped with papad.</p>
+    <div class="dish__order" data-stepper="Veg Jaipuri|">
+    <button type="button" class="add" data-add="Veg Jaipuri|" data-name="Veg Jaipuri" data-label="" data-price="170" aria-label="Add Veg Jaipuri">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Jaipuri|" aria-label="One less Veg Jaipuri">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Jaipuri|" data-name="Veg Jaipuri" data-label="" data-price="170" aria-label="One more Veg Jaipuri">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg handi clay-pot style brown onion and cashew gravy. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Handi">Veg Handi</span></span>
+    <span class="dish__price">170</span>
+    <p class="dish__desc">Clay-pot style brown onion and cashew gravy.</p>
+    <div class="dish__order" data-stepper="Veg Handi|">
+    <button type="button" class="add" data-add="Veg Handi|" data-name="Veg Handi" data-label="" data-price="170" aria-label="Add Veg Handi">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Handi|" aria-label="One less Veg Handi">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Handi|" data-name="Veg Handi" data-label="" data-price="170" aria-label="One more Veg Handi">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="malai kofta paneer-potato dumplings in creamy cashew-tomato sauce. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Malai Kofta">Malai Kofta</span></span>
+    <span class="dish__price">180</span>
+    <p class="dish__desc">Paneer-potato dumplings in creamy cashew-tomato sauce.</p>
+    <div class="dish__order" data-stepper="Malai Kofta|">
+    <button type="button" class="add" data-add="Malai Kofta|" data-name="Malai Kofta" data-label="" data-price="180" aria-label="Add Malai Kofta">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Malai Kofta|" aria-label="One less Malai Kofta">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Malai Kofta|" data-name="Malai Kofta" data-label="" data-price="180" aria-label="One more Malai Kofta">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="mutter mushroom button mushrooms and green peas, robust curry. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutter Mushroom">Mutter Mushroom</span></span>
+    <span class="dish__price">160</span>
+    <p class="dish__desc">Button mushrooms and green peas, robust curry.</p>
+    <div class="dish__order" data-stepper="Mutter Mushroom|">
+    <button type="button" class="add" data-add="Mutter Mushroom|" data-name="Mutter Mushroom" data-label="" data-price="160" aria-label="Add Mutter Mushroom">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutter Mushroom|" aria-label="One less Mutter Mushroom">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutter Mushroom|" data-name="Mutter Mushroom" data-label="" data-price="160" aria-label="One more Mutter Mushroom">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="bhindi masala / fry okra with caramelised onion, semi-dry or crispy. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Bhindi Masala / Fry">Bhindi Masala / Fry</span></span>
+    <span class="dish__price">125</span>
+    <p class="dish__desc">Okra with caramelised onion, semi-dry or crispy.</p>
+    <div class="dish__order" data-stepper="Bhindi Masala / Fry|">
+    <button type="button" class="add" data-add="Bhindi Masala / Fry|" data-name="Bhindi Masala / Fry" data-label="" data-price="125" aria-label="Add Bhindi Masala / Fry">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Bhindi Masala / Fry|" aria-label="One less Bhindi Masala / Fry">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Bhindi Masala / Fry|" data-name="Bhindi Masala / Fry" data-label="" data-price="125" aria-label="One more Bhindi Masala / Fry">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Aloo &amp; Chana <span lang="hi">आलू और चना</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="aloo gobi masala potato and cauliflower with turmeric and ginger. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Aloo Gobi Masala">Aloo Gobi Masala</span></span>
+    <span class="dish__price">120</span>
+    <p class="dish__desc">Potato and cauliflower with turmeric and ginger.</p>
+    <div class="dish__order" data-stepper="Aloo Gobi Masala|">
+    <button type="button" class="add" data-add="Aloo Gobi Masala|" data-name="Aloo Gobi Masala" data-label="" data-price="120" aria-label="Add Aloo Gobi Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Aloo Gobi Masala|" aria-label="One less Aloo Gobi Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Aloo Gobi Masala|" data-name="Aloo Gobi Masala" data-label="" data-price="120" aria-label="One more Aloo Gobi Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="aloo jeera golden potatoes tempered with roasted cumin. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Aloo Jeera">Aloo Jeera</span></span>
+    <span class="dish__price">120</span>
+    <p class="dish__desc">Golden potatoes tempered with roasted cumin.</p>
+    <div class="dish__order" data-stepper="Aloo Jeera|">
+    <button type="button" class="add" data-add="Aloo Jeera|" data-name="Aloo Jeera" data-label="" data-price="120" aria-label="Add Aloo Jeera">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Aloo Jeera|" aria-label="One less Aloo Jeera">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Aloo Jeera|" data-name="Aloo Jeera" data-label="" data-price="120" aria-label="One more Aloo Jeera">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="chana masala chickpeas, tangy tomato-onion gravy, dry mango. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chana Masala">Chana Masala</span></span>
+    <span class="dish__price">150</span>
+    <p class="dish__desc">Chickpeas, tangy tomato-onion gravy, dry mango.</p>
+    <div class="dish__order" data-stepper="Chana Masala|">
+    <button type="button" class="add" data-add="Chana Masala|" data-name="Chana Masala" data-label="" data-price="150" aria-label="Add Chana Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chana Masala|" aria-label="One less Chana Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chana Masala|" data-name="Chana Masala" data-label="" data-price="150" aria-label="One more Chana Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="amritsari chhole punjabi dark chickpeas, tea-infused, bold whole spice. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Amritsari Chhole">Amritsari Chhole</span></span>
+    <span class="dish__price">170</span>
+    <p class="dish__desc">Punjabi dark chickpeas, tea-infused, bold whole spice.</p>
+    <div class="dish__order" data-stepper="Amritsari Chhole|">
+    <button type="button" class="add" data-add="Amritsari Chhole|" data-name="Amritsari Chhole" data-label="" data-price="170" aria-label="Add Amritsari Chhole">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Amritsari Chhole|" aria-label="One less Amritsari Chhole">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Amritsari Chhole|" data-name="Amritsari Chhole" data-label="" data-price="170" aria-label="One more Amritsari Chhole">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+      
+    </section>
+    <section class="msec" id="m-non-veg-mains" data-msec="non-veg-mains" aria-labelledby="mh-non-veg-mains">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">मांसाहारी व्यंजन</span>
+        <p class="msec__kicker">Slow-cooked curries &amp; royal spices</p>
+        <h3 class="msec__name" id="mh-non-veg-mains">Non-Veg Mains</h3>
+        <p class="msec__intro">Chicken, mutton and egg, cooked the way North Indian kitchens have for generations.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Chicken Special <span lang="hi">चिकन स्पेशल</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="butter chicken tandoor-roasted chicken, velvety tomato-cashew, cream &amp; butter. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Butter Chicken">Butter Chicken</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Tandoor-roasted chicken, velvety tomato-cashew, cream &amp; butter.</p>
+    <div class="dish__order" data-stepper="Butter Chicken|">
+    <button type="button" class="add" data-add="Butter Chicken|" data-name="Butter Chicken" data-label="" data-price="230" aria-label="Add Butter Chicken">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Butter Chicken|" aria-label="One less Butter Chicken">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Butter Chicken|" data-name="Butter Chicken" data-label="" data-price="230" aria-label="One more Butter Chicken">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken tikka masala smoky tikka in rich, spiced onion-tomato masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Tikka Masala">Chicken Tikka Masala</span></span>
+    <span class="dish__price">250</span>
+    <p class="dish__desc">Smoky tikka in rich, spiced onion-tomato masala.</p>
+    <div class="dish__order" data-stepper="Chicken Tikka Masala|">
+    <button type="button" class="add" data-add="Chicken Tikka Masala|" data-name="Chicken Tikka Masala" data-label="" data-price="250" aria-label="Add Chicken Tikka Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Tikka Masala|" aria-label="One less Chicken Tikka Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Tikka Masala|" data-name="Chicken Tikka Masala" data-label="" data-price="250" aria-label="One more Chicken Tikka Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken angara charcoal-smoked, bold red chilli gravy. for spice lovers. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Angara">Chicken Angara</span></span>
+    <span class="dish__price">240</span>
+    <p class="dish__desc">Charcoal-smoked, bold red chilli gravy. For spice lovers.</p>
+    <div class="dish__order" data-stepper="Chicken Angara|">
+    <button type="button" class="add" data-add="Chicken Angara|" data-name="Chicken Angara" data-label="" data-price="240" aria-label="Add Chicken Angara">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Angara|" aria-label="One less Chicken Angara">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Angara|" data-name="Chicken Angara" data-label="" data-price="240" aria-label="One more Chicken Angara">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken do pyaza double onions, caramelised and crunchy, semi-thick masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Do Pyaza">Chicken Do Pyaza</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Double onions, caramelised and crunchy, semi-thick masala.</p>
+    <div class="dish__order" data-stepper="Chicken Do Pyaza|">
+    <button type="button" class="add" data-add="Chicken Do Pyaza|" data-name="Chicken Do Pyaza" data-label="" data-price="220" aria-label="Add Chicken Do Pyaza">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Do Pyaza|" aria-label="One less Chicken Do Pyaza">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Do Pyaza|" data-name="Chicken Do Pyaza" data-label="" data-price="220" aria-label="One more Chicken Do Pyaza">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="kadai chicken bell peppers, onion, tomato, coriander-peppercorn spice. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Kadai Chicken">Kadai Chicken</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Bell peppers, onion, tomato, coriander-peppercorn spice.</p>
+    <div class="dish__order" data-stepper="Kadai Chicken|">
+    <button type="button" class="add" data-add="Kadai Chicken|" data-name="Kadai Chicken" data-label="" data-price="220" aria-label="Add Kadai Chicken">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Kadai Chicken|" aria-label="One less Kadai Chicken">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Kadai Chicken|" data-name="Kadai Chicken" data-label="" data-price="220" aria-label="One more Kadai Chicken">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken masala classic thick onion-tomato gravy with garam masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Masala">Chicken Masala</span></span>
+    <span class="dish__price">210</span>
+    <p class="dish__desc">Classic thick onion-tomato gravy with garam masala.</p>
+    <div class="dish__order" data-stepper="Chicken Masala|">
+    <button type="button" class="add" data-add="Chicken Masala|" data-name="Chicken Masala" data-label="" data-price="210" aria-label="Add Chicken Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Masala|" aria-label="One less Chicken Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Masala|" data-name="Chicken Masala" data-label="" data-price="210" aria-label="One more Chicken Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken curry (homestyle) light, slow-simmered with ginger, garlic, whole spice. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Curry (Homestyle)">Chicken Curry (Homestyle)</span></span>
+    <span class="dish__price">190</span>
+    <p class="dish__desc">Light, slow-simmered with ginger, garlic, whole spice.</p>
+    <div class="dish__order" data-stepper="Chicken Curry (Homestyle)|">
+    <button type="button" class="add" data-add="Chicken Curry (Homestyle)|" data-name="Chicken Curry (Homestyle)" data-label="" data-price="190" aria-label="Add Chicken Curry (Homestyle)">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Curry (Homestyle)|" aria-label="One less Chicken Curry (Homestyle)">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Curry (Homestyle)|" data-name="Chicken Curry (Homestyle)" data-label="" data-price="190" aria-label="One more Chicken Curry (Homestyle)">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken handi earthen-pot cooked in yogurt and browned-onion gravy. half full">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Handi">Chicken Handi</span></span>
+    
+    <p class="dish__desc">Earthen-pot cooked in yogurt and browned-onion gravy.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Chicken Handi|Half" data-name="Chicken Handi" data-label="Half" data-price="230" aria-label="Add Chicken Handi, Half, ₹230">Half <b>230</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Chicken Handi|Full" data-name="Chicken Handi" data-label="Full" data-price="420" aria-label="Add Chicken Handi, Full, ₹420">Full <b>420</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="0" data-search="chicken korma mughlai cashew, almond and saffron-kissed sauce. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Korma">Chicken Korma</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Mughlai cashew, almond and saffron-kissed sauce.</p>
+    <div class="dish__order" data-stepper="Chicken Korma|">
+    <button type="button" class="add" data-add="Chicken Korma|" data-name="Chicken Korma" data-label="" data-price="230" aria-label="Add Chicken Korma">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Korma|" aria-label="One less Chicken Korma">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Korma|" data-name="Chicken Korma" data-label="" data-price="230" aria-label="One more Chicken Korma">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken mughlai nuts, cream, whole spice and egg-enriched gravy. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Mughlai">Chicken Mughlai</span></span>
+    <span class="dish__price">230</span>
+    <p class="dish__desc">Nuts, cream, whole spice and egg-enriched gravy.</p>
+    <div class="dish__order" data-stepper="Chicken Mughlai|">
+    <button type="button" class="add" data-add="Chicken Mughlai|" data-name="Chicken Mughlai" data-label="" data-price="230" aria-label="Add Chicken Mughlai">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Mughlai|" aria-label="One less Chicken Mughlai">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Mughlai|" data-name="Chicken Mughlai" data-label="" data-price="230" aria-label="One more Chicken Mughlai">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken laziz boneless, cashew-tomato gravy with kasuri methi. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Laziz">Chicken Laziz</span></span>
+    <span class="dish__price">240</span>
+    <p class="dish__desc">Boneless, cashew-tomato gravy with kasuri methi.</p>
+    <div class="dish__order" data-stepper="Chicken Laziz|">
+    <button type="button" class="add" data-add="Chicken Laziz|" data-name="Chicken Laziz" data-label="" data-price="240" aria-label="Add Chicken Laziz">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Laziz|" aria-label="One less Chicken Laziz">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Laziz|" data-name="Chicken Laziz" data-label="" data-price="240" aria-label="One more Chicken Laziz">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken hyderabadi nizami green masala of coriander, mint and chilli. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Hyderabadi">Chicken Hyderabadi</span></span>
+    <span class="dish__price">240</span>
+    <p class="dish__desc">Nizami green masala of coriander, mint and chilli.</p>
+    <div class="dish__order" data-stepper="Chicken Hyderabadi|">
+    <button type="button" class="add" data-add="Chicken Hyderabadi|" data-name="Chicken Hyderabadi" data-label="" data-price="240" aria-label="Add Chicken Hyderabadi">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Hyderabadi|" aria-label="One less Chicken Hyderabadi">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Hyderabadi|" data-name="Chicken Hyderabadi" data-label="" data-price="240" aria-label="One more Chicken Hyderabadi">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Mutton <span lang="hi">मटन</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="mutton rogan josh kashmiri chilli, fennel and whole spice, slow-braised. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Rogan Josh">Mutton Rogan Josh</span></span>
+    <span class="dish__price">380</span>
+    <p class="dish__desc">Kashmiri chilli, fennel and whole spice, slow-braised.</p>
+    <div class="dish__order" data-stepper="Mutton Rogan Josh|">
+    <button type="button" class="add" data-add="Mutton Rogan Josh|" data-name="Mutton Rogan Josh" data-label="" data-price="380" aria-label="Add Mutton Rogan Josh">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Rogan Josh|" aria-label="One less Mutton Rogan Josh">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Rogan Josh|" data-name="Mutton Rogan Josh" data-label="" data-price="380" aria-label="One more Mutton Rogan Josh">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="mutton rara punjabi mutton pieces with spiced kheema in rich gravy. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Rara">Mutton Rara</span></span>
+    <span class="dish__price">350</span>
+    <p class="dish__desc">Punjabi mutton pieces with spiced kheema in rich gravy.</p>
+    <div class="dish__order" data-stepper="Mutton Rara|">
+    <button type="button" class="add" data-add="Mutton Rara|" data-name="Mutton Rara" data-label="" data-price="350" aria-label="Add Mutton Rara">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Rara|" aria-label="One less Mutton Rara">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Rara|" data-name="Mutton Rara" data-label="" data-price="350" aria-label="One more Mutton Rara">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="mutton masala thick, heavily spiced onion-tomato masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Masala">Mutton Masala</span></span>
+    <span class="dish__price">320</span>
+    <p class="dish__desc">Thick, heavily spiced onion-tomato masala.</p>
+    <div class="dish__order" data-stepper="Mutton Masala|">
+    <button type="button" class="add" data-add="Mutton Masala|" data-name="Mutton Masala" data-label="" data-price="320" aria-label="Add Mutton Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Masala|" aria-label="One less Mutton Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Masala|" data-name="Mutton Masala" data-label="" data-price="320" aria-label="One more Mutton Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="mutton curry traditional homestyle curry, ginger, garlic, whole spice. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Curry">Mutton Curry</span></span>
+    <span class="dish__price">300</span>
+    <p class="dish__desc">Traditional homestyle curry, ginger, garlic, whole spice.</p>
+    <div class="dish__order" data-stepper="Mutton Curry|">
+    <button type="button" class="add" data-add="Mutton Curry|" data-name="Mutton Curry" data-label="" data-price="300" aria-label="Add Mutton Curry">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Curry|" aria-label="One less Mutton Curry">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Curry|" data-name="Mutton Curry" data-label="" data-price="300" aria-label="One more Mutton Curry">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="mutton handi clay pot, browned onion and yogurt. fall-apart tender. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Handi">Mutton Handi</span></span>
+    <span class="dish__price">390</span>
+    <p class="dish__desc">Clay pot, browned onion and yogurt. Fall-apart tender.</p>
+    <div class="dish__order" data-stepper="Mutton Handi|">
+    <button type="button" class="add" data-add="Mutton Handi|" data-name="Mutton Handi" data-label="" data-price="390" aria-label="Add Mutton Handi">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Handi|" aria-label="One less Mutton Handi">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Handi|" data-name="Mutton Handi" data-label="" data-price="390" aria-label="One more Mutton Handi">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="mutton kheema ghotala spiced minced mutton folded with creamy scrambled egg. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Kheema Ghotala">Mutton Kheema Ghotala</span></span>
+    <span class="dish__price">280</span>
+    <p class="dish__desc">Spiced minced mutton folded with creamy scrambled egg.</p>
+    <div class="dish__order" data-stepper="Mutton Kheema Ghotala|">
+    <button type="button" class="add" data-add="Mutton Kheema Ghotala|" data-name="Mutton Kheema Ghotala" data-label="" data-price="280" aria-label="Add Mutton Kheema Ghotala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Kheema Ghotala|" aria-label="One less Mutton Kheema Ghotala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Kheema Ghotala|" data-name="Mutton Kheema Ghotala" data-label="" data-price="280" aria-label="One more Mutton Kheema Ghotala">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Egg <span lang="hi">अंडा</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="egg masala boiled eggs in thick, tangy, spicy onion-tomato masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Egg Masala">Egg Masala</span></span>
+    <span class="dish__price">160</span>
+    <p class="dish__desc">Boiled eggs in thick, tangy, spicy onion-tomato masala.</p>
+    <div class="dish__order" data-stepper="Egg Masala|">
+    <button type="button" class="add" data-add="Egg Masala|" data-name="Egg Masala" data-label="" data-price="160" aria-label="Add Egg Masala">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Egg Masala|" aria-label="One less Egg Masala">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Egg Masala|" data-name="Egg Masala" data-label="" data-price="160" aria-label="One more Egg Masala">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="egg curry homestyle aromatic onion and tomato gravy. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Egg Curry">Egg Curry</span></span>
+    <span class="dish__price">150</span>
+    <p class="dish__desc">Homestyle aromatic onion and tomato gravy.</p>
+    <div class="dish__order" data-stepper="Egg Curry|">
+    <button type="button" class="add" data-add="Egg Curry|" data-name="Egg Curry" data-label="" data-price="150" aria-label="Add Egg Curry">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Egg Curry|" aria-label="One less Egg Curry">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Egg Curry|" data-name="Egg Curry" data-label="" data-price="150" aria-label="One more Egg Curry">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="egg bhurji street-style spiced scrambled eggs. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Egg Bhurji">Egg Bhurji</span></span>
+    <span class="dish__price">140</span>
+    <p class="dish__desc">Street-style spiced scrambled eggs.</p>
+    <div class="dish__order" data-stepper="Egg Bhurji|">
+    <button type="button" class="add" data-add="Egg Bhurji|" data-name="Egg Bhurji" data-label="" data-price="140" aria-label="Add Egg Bhurji">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Egg Bhurji|" aria-label="One less Egg Bhurji">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Egg Bhurji|" data-name="Egg Bhurji" data-label="" data-price="140" aria-label="One more Egg Bhurji">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+      
+    </section>
+    <section class="msec" id="m-dal-breads" data-msec="dal-breads" aria-labelledby="mh-dal-breads">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">दाल और रोटी</span>
+        <p class="msec__kicker">Fresh from the tawa &amp; tandoor</p>
+        <h3 class="msec__name" id="mh-dal-breads">Dal &amp; Breads</h3>
+        <p class="msec__intro">Slow-cooked lentils, and flatbreads made to order.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Dal Special <span lang="hi">दाल स्पेशल</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="dal tadka toor dal tempered in desi ghee, cumin, garlic, red chilli. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Dal Tadka">Dal Tadka</span></span>
+    <span class="dish__price">140</span>
+    <p class="dish__desc">Toor dal tempered in desi ghee, cumin, garlic, red chilli.</p>
+    <div class="dish__order" data-stepper="Dal Tadka|">
+    <button type="button" class="add" data-add="Dal Tadka|" data-name="Dal Tadka" data-label="" data-price="140" aria-label="Add Dal Tadka">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Dal Tadka|" aria-label="One less Dal Tadka">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Dal Tadka|" data-name="Dal Tadka" data-label="" data-price="140" aria-label="One more Dal Tadka">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="dal fry yellow lentils with onion, tomato, ginger and garlic. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Dal Fry">Dal Fry</span></span>
+    <span class="dish__price">120</span>
+    <p class="dish__desc">Yellow lentils with onion, tomato, ginger and garlic.</p>
+    <div class="dish__order" data-stepper="Dal Fry|">
+    <button type="button" class="add" data-add="Dal Fry|" data-name="Dal Fry" data-label="" data-price="120" aria-label="Add Dal Fry">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Dal Fry|" aria-label="One less Dal Fry">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Dal Fry|" data-name="Dal Fry" data-label="" data-price="120" aria-label="One more Dal Fry">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="butter dal fry finished with a generous dollop of white butter. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Butter Dal Fry">Butter Dal Fry</span></span>
+    <span class="dish__price">140</span>
+    <p class="dish__desc">Finished with a generous dollop of white butter.</p>
+    <div class="dish__order" data-stepper="Butter Dal Fry|">
+    <button type="button" class="add" data-add="Butter Dal Fry|" data-name="Butter Dal Fry" data-label="" data-price="140" aria-label="Add Butter Dal Fry">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Butter Dal Fry|" aria-label="One less Butter Dal Fry">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Butter Dal Fry|" data-name="Butter Dal Fry" data-label="" data-price="140" aria-label="One more Butter Dal Fry">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="dal makhani black urad and rajma simmered overnight, cream &amp; butter. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Dal Makhani">Dal Makhani</span></span>
+    <span class="dish__price">160</span>
+    <p class="dish__desc">Black urad and rajma simmered overnight, cream &amp; butter.</p>
+    <div class="dish__order" data-stepper="Dal Makhani|">
+    <button type="button" class="add" data-add="Dal Makhani|" data-name="Dal Makhani" data-label="" data-price="160" aria-label="Add Dal Makhani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Dal Makhani|" aria-label="One less Dal Makhani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Dal Makhani|" data-name="Dal Makhani" data-label="" data-price="160" aria-label="One more Dal Makhani">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Roti &amp; Naan <span lang="hi">रोटी और नान</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="chapati soft whole-wheat tawa bread. plain butter">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chapati">Chapati</span></span>
+    
+    <p class="dish__desc">Soft whole-wheat tawa bread.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Chapati|Plain" data-name="Chapati" data-label="Plain" data-price="12" aria-label="Add Chapati, Plain, ₹12">Plain <b>12</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Chapati|Butter" data-name="Chapati" data-label="Butter" data-price="15" aria-label="Add Chapati, Butter, ₹15">Butter <b>15</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="1" data-search="tandoori roti crisp-edged whole wheat, clay-oven baked. plain butter">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Tandoori Roti">Tandoori Roti</span></span>
+    
+    <p class="dish__desc">Crisp-edged whole wheat, clay-oven baked.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Tandoori Roti|Plain" data-name="Tandoori Roti" data-label="Plain" data-price="18" aria-label="Add Tandoori Roti, Plain, ₹18">Plain <b>18</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Tandoori Roti|Butter" data-name="Tandoori Roti" data-label="Butter" data-price="25" aria-label="Add Tandoori Roti, Butter, ₹25">Butter <b>25</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="1" data-search="tandoori naan soft, pillowy, blistered in the tandoor. plain butter">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Tandoori Naan">Tandoori Naan</span></span>
+    
+    <p class="dish__desc">Soft, pillowy, blistered in the tandoor.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Tandoori Naan|Plain" data-name="Tandoori Naan" data-label="Plain" data-price="25" aria-label="Add Tandoori Naan, Plain, ₹25">Plain <b>25</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Tandoori Naan|Butter" data-name="Tandoori Naan" data-label="Butter" data-price="35" aria-label="Add Tandoori Naan, Butter, ₹35">Butter <b>35</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="1" data-search="kulcha mildly leavened, coriander and nigella seeds. plain butter">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Kulcha">Kulcha</span></span>
+    
+    <p class="dish__desc">Mildly leavened, coriander and nigella seeds.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Kulcha|Plain" data-name="Kulcha" data-label="Plain" data-price="30" aria-label="Add Kulcha, Plain, ₹30">Plain <b>30</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Kulcha|Butter" data-name="Kulcha" data-label="Butter" data-price="35" aria-label="Add Kulcha, Butter, ₹35">Butter <b>35</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="1" data-search="cheese naan stuffed with melted cheese, brushed with butter. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Cheese Naan">Cheese Naan</span></span>
+    <span class="dish__price">65</span>
+    <p class="dish__desc">Stuffed with melted cheese, brushed with butter.</p>
+    <div class="dish__order" data-stepper="Cheese Naan|">
+    <button type="button" class="add" data-add="Cheese Naan|" data-name="Cheese Naan" data-label="" data-price="65" aria-label="Add Cheese Naan">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Cheese Naan|" aria-label="One less Cheese Naan">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Cheese Naan|" data-name="Cheese Naan" data-label="" data-price="65" aria-label="One more Cheese Naan">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="cheese garlic naan cheese naan with roasted garlic and coriander. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Cheese Garlic Naan">Cheese Garlic Naan</span><b class="tag">Signature</b></span>
+    <span class="dish__price">75</span>
+    <p class="dish__desc">Cheese naan with roasted garlic and coriander.</p>
+    <div class="dish__order" data-stepper="Cheese Garlic Naan|">
+    <button type="button" class="add" data-add="Cheese Garlic Naan|" data-name="Cheese Garlic Naan" data-label="" data-price="75" aria-label="Add Cheese Garlic Naan">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Cheese Garlic Naan|" aria-label="One less Cheese Garlic Naan">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Cheese Garlic Naan|" data-name="Cheese Garlic Naan" data-label="" data-price="75" aria-label="One more Cheese Garlic Naan">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="stuffed naan (aloo / paneer) spiced potato or seasoned paneer filling. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Stuffed Naan (Aloo / Paneer)">Stuffed Naan (Aloo / Paneer)</span></span>
+    <span class="dish__price">55</span>
+    <p class="dish__desc">Spiced potato or seasoned paneer filling.</p>
+    <div class="dish__order" data-stepper="Stuffed Naan (Aloo / Paneer)|">
+    <button type="button" class="add" data-add="Stuffed Naan (Aloo / Paneer)|" data-name="Stuffed Naan (Aloo / Paneer)" data-label="" data-price="55" aria-label="Add Stuffed Naan (Aloo / Paneer)">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Stuffed Naan (Aloo / Paneer)|" aria-label="One less Stuffed Naan (Aloo / Paneer)">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Stuffed Naan (Aloo / Paneer)|" data-name="Stuffed Naan (Aloo / Paneer)" data-label="" data-price="55" aria-label="One more Stuffed Naan (Aloo / Paneer)">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="laccha paratha multi-layered, flaky, brushed with ghee. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Laccha Paratha">Laccha Paratha</span></span>
+    <span class="dish__price">35</span>
+    <p class="dish__desc">Multi-layered, flaky, brushed with ghee.</p>
+    <div class="dish__order" data-stepper="Laccha Paratha|">
+    <button type="button" class="add" data-add="Laccha Paratha|" data-name="Laccha Paratha" data-label="" data-price="35" aria-label="Add Laccha Paratha">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Laccha Paratha|" aria-label="One less Laccha Paratha">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Laccha Paratha|" data-name="Laccha Paratha" data-label="" data-price="35" aria-label="One more Laccha Paratha">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="roomali roti paper-thin, hand-tossed handkerchief bread. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Roomali Roti">Roomali Roti</span></span>
+    <span class="dish__price">35</span>
+    <p class="dish__desc">Paper-thin, hand-tossed handkerchief bread.</p>
+    <div class="dish__order" data-stepper="Roomali Roti|">
+    <button type="button" class="add" data-add="Roomali Roti|" data-name="Roomali Roti" data-label="" data-price="35" aria-label="Add Roomali Roti">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Roomali Roti|" aria-label="One less Roomali Roti">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Roomali Roti|" data-name="Roomali Roti" data-label="" data-price="35" aria-label="One more Roomali Roti">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Paratha <span lang="hi">पराठा</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="paratha pan-roasted whole wheat: plain, layered with mint, or stuffed. plain pudina gobi aloo paneer">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paratha">Paratha</span></span>
+    
+    <p class="dish__desc">Pan-roasted whole wheat: plain, layered with mint, or stuffed.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Paratha|Plain" data-name="Paratha" data-label="Plain" data-price="35" aria-label="Add Paratha, Plain, ₹35">Plain <b>35</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Paratha|Pudina" data-name="Paratha" data-label="Pudina" data-price="40" aria-label="Add Paratha, Pudina, ₹40">Pudina <b>40</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Paratha|Gobi" data-name="Paratha" data-label="Gobi" data-price="45" aria-label="Add Paratha, Gobi, ₹45">Gobi <b>45</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Paratha|Aloo" data-name="Paratha" data-label="Aloo" data-price="45" aria-label="Add Paratha, Aloo, ₹45">Aloo <b>45</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Paratha|Paneer" data-name="Paratha" data-label="Paneer" data-price="65" aria-label="Add Paratha, Paneer, ₹65">Paneer <b>65</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li>
+          </ul>
+        </div>
+      
+    </section>
+    <section class="msec" id="m-biryani" data-msec="biryani" aria-labelledby="mh-biryani">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">चावल और बिरयानी</span>
+        <p class="msec__kicker">Long-grain basmati · slow-cooked on dum</p>
+        <h3 class="msec__name" id="mh-biryani">Rice &amp; Biryani</h3>
+        <p class="msec__intro">Every biryani is sealed and slow-cooked, and served with raita &amp; salan.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Dum Biryani <span lang="hi">दम बिरयानी</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="0" data-search="ghee roast matka biryani house speciality: desi ghee, coastal spice, sealed in a clay matka. chicken mutton">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Ghee Roast Matka Biryani">Ghee Roast Matka Biryani</span><b class="tag">Signature</b></span>
+    
+    <p class="dish__desc">House speciality: desi ghee, coastal spice, sealed in a clay matka.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Ghee Roast Matka Biryani|Chicken" data-name="Ghee Roast Matka Biryani" data-label="Chicken" data-price="300" aria-label="Add Ghee Roast Matka Biryani, Chicken, ₹300">Chicken <b>300</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Ghee Roast Matka Biryani|Mutton" data-name="Ghee Roast Matka Biryani" data-label="Mutton" data-price="350" aria-label="Add Ghee Roast Matka Biryani, Mutton, ₹350">Mutton <b>350</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="0" data-search="mutton dum biryani fall-off-the-bone mutton, birista, kewra, aged basmati. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mutton Dum Biryani">Mutton Dum Biryani</span></span>
+    <span class="dish__price">340</span>
+    <p class="dish__desc">Fall-off-the-bone mutton, birista, kewra, aged basmati.</p>
+    <div class="dish__order" data-stepper="Mutton Dum Biryani|">
+    <button type="button" class="add" data-add="Mutton Dum Biryani|" data-name="Mutton Dum Biryani" data-label="" data-price="340" aria-label="Add Mutton Dum Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mutton Dum Biryani|" aria-label="One less Mutton Dum Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mutton Dum Biryani|" data-name="Mutton Dum Biryani" data-label="" data-price="340" aria-label="One more Mutton Dum Biryani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken tikka biryani clay-oven chicken tikka layered with rich masala. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Tikka Biryani">Chicken Tikka Biryani</span></span>
+    <span class="dish__price">240</span>
+    <p class="dish__desc">Clay-oven chicken tikka layered with rich masala.</p>
+    <div class="dish__order" data-stepper="Chicken Tikka Biryani|">
+    <button type="button" class="add" data-add="Chicken Tikka Biryani|" data-name="Chicken Tikka Biryani" data-label="" data-price="240" aria-label="Add Chicken Tikka Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Tikka Biryani|" aria-label="One less Chicken Tikka Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Tikka Biryani|" data-name="Chicken Tikka Biryani" data-label="" data-price="240" aria-label="One more Chicken Tikka Biryani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="chicken dum biryani overnight-marinated chicken, saffron rice, dough-sealed. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Chicken Dum Biryani">Chicken Dum Biryani</span></span>
+    <span class="dish__price">220</span>
+    <p class="dish__desc">Overnight-marinated chicken, saffron rice, dough-sealed.</p>
+    <div class="dish__order" data-stepper="Chicken Dum Biryani|">
+    <button type="button" class="add" data-add="Chicken Dum Biryani|" data-name="Chicken Dum Biryani" data-label="" data-price="220" aria-label="Add Chicken Dum Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Chicken Dum Biryani|" aria-label="One less Chicken Dum Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Chicken Dum Biryani|" data-name="Chicken Dum Biryani" data-label="" data-price="220" aria-label="One more Chicken Dum Biryani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="0" data-search="egg dum biryani golden-roasted spiced eggs, herb-infused basmati. ">
+    <i class="mark mark--nonveg" role="img" aria-label="Non-vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Egg Dum Biryani">Egg Dum Biryani</span></span>
+    <span class="dish__price">170</span>
+    <p class="dish__desc">Golden-roasted spiced eggs, herb-infused basmati.</p>
+    <div class="dish__order" data-stepper="Egg Dum Biryani|">
+    <button type="button" class="add" data-add="Egg Dum Biryani|" data-name="Egg Dum Biryani" data-label="" data-price="170" aria-label="Add Egg Dum Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Egg Dum Biryani|" aria-label="One less Egg Dum Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Egg Dum Biryani|" data-name="Egg Dum Biryani" data-label="" data-price="170" aria-label="One more Egg Dum Biryani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer tikka biryani smoky tandoori paneer tikka, fresh herbs. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Tikka Biryani">Paneer Tikka Biryani</span></span>
+    <span class="dish__price">180</span>
+    <p class="dish__desc">Smoky tandoori paneer tikka, fresh herbs.</p>
+    <div class="dish__order" data-stepper="Paneer Tikka Biryani|">
+    <button type="button" class="add" data-add="Paneer Tikka Biryani|" data-name="Paneer Tikka Biryani" data-label="" data-price="180" aria-label="Add Paneer Tikka Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Tikka Biryani|" aria-label="One less Paneer Tikka Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Tikka Biryani|" data-name="Paneer Tikka Biryani" data-label="" data-price="180" aria-label="One more Paneer Tikka Biryani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="paneer biryani paneer in mughlai masala, caramelised onion, mint. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Paneer Biryani">Paneer Biryani</span></span>
+    <span class="dish__price">170</span>
+    <p class="dish__desc">Paneer in Mughlai masala, caramelised onion, mint.</p>
+    <div class="dish__order" data-stepper="Paneer Biryani|">
+    <button type="button" class="add" data-add="Paneer Biryani|" data-name="Paneer Biryani" data-label="" data-price="170" aria-label="Add Paneer Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Paneer Biryani|" aria-label="One less Paneer Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Paneer Biryani|" data-name="Paneer Biryani" data-label="" data-price="170" aria-label="One more Paneer Biryani">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg dum biryani garden vegetables in yogurt and spice, saffron basmati. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Dum Biryani">Veg Dum Biryani</span></span>
+    <span class="dish__price">160</span>
+    <p class="dish__desc">Garden vegetables in yogurt and spice, saffron basmati.</p>
+    <div class="dish__order" data-stepper="Veg Dum Biryani|">
+    <button type="button" class="add" data-add="Veg Dum Biryani|" data-name="Veg Dum Biryani" data-label="" data-price="160" aria-label="Add Veg Dum Biryani">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Dum Biryani|" aria-label="One less Veg Dum Biryani">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Dum Biryani|" data-name="Veg Dum Biryani" data-label="" data-price="160" aria-label="One more Veg Dum Biryani">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Rice &amp; Pulao <span lang="hi">चावल और पुलाव</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="steam rice fluffy long-grain basmati. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Steam Rice">Steam Rice</span></span>
+    <span class="dish__price">100</span>
+    <p class="dish__desc">Fluffy long-grain basmati.</p>
+    <div class="dish__order" data-stepper="Steam Rice|">
+    <button type="button" class="add" data-add="Steam Rice|" data-name="Steam Rice" data-label="" data-price="100" aria-label="Add Steam Rice">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Steam Rice|" aria-label="One less Steam Rice">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Steam Rice|" data-name="Steam Rice" data-label="" data-price="100" aria-label="One more Steam Rice">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="jeera rice tempered in ghee with roasted cumin. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Jeera Rice">Jeera Rice</span></span>
+    <span class="dish__price">120</span>
+    <p class="dish__desc">Tempered in ghee with roasted cumin.</p>
+    <div class="dish__order" data-stepper="Jeera Rice|">
+    <button type="button" class="add" data-add="Jeera Rice|" data-name="Jeera Rice" data-label="" data-price="120" aria-label="Add Jeera Rice">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Jeera Rice|" aria-label="One less Jeera Rice">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Jeera Rice|" data-name="Jeera Rice" data-label="" data-price="120" aria-label="One more Jeera Rice">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="veg pulao seasonal vegetables and whole garam masala. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Veg Pulao">Veg Pulao</span></span>
+    <span class="dish__price">150</span>
+    <p class="dish__desc">Seasonal vegetables and whole garam masala.</p>
+    <div class="dish__order" data-stepper="Veg Pulao|">
+    <button type="button" class="add" data-add="Veg Pulao|" data-name="Veg Pulao" data-label="" data-price="150" aria-label="Add Veg Pulao">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Veg Pulao|" aria-label="One less Veg Pulao">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Veg Pulao|" data-name="Veg Pulao" data-label="" data-price="150" aria-label="One more Veg Pulao">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="peas / paneer pulao sweet green peas or pan-seared paneer. peas paneer">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Peas / Paneer Pulao">Peas / Paneer Pulao</span></span>
+    
+    <p class="dish__desc">Sweet green peas or pan-seared paneer.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Peas / Paneer Pulao|Peas" data-name="Peas / Paneer Pulao" data-label="Peas" data-price="140" aria-label="Add Peas / Paneer Pulao, Peas, ₹140">Peas <b>140</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Peas / Paneer Pulao|Paneer" data-name="Peas / Paneer Pulao" data-label="Paneer" data-price="170" aria-label="Add Peas / Paneer Pulao, Paneer, ₹170">Paneer <b>170</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="1" data-search="kashmiri pulao mildly sweet, saffron, dry fruits and fresh fruit. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Kashmiri Pulao">Kashmiri Pulao</span></span>
+    <span class="dish__price">160</span>
+    <p class="dish__desc">Mildly sweet, saffron, dry fruits and fresh fruit.</p>
+    <div class="dish__order" data-stepper="Kashmiri Pulao|">
+    <button type="button" class="add" data-add="Kashmiri Pulao|" data-name="Kashmiri Pulao" data-label="" data-price="160" aria-label="Add Kashmiri Pulao">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Kashmiri Pulao|" aria-label="One less Kashmiri Pulao">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Kashmiri Pulao|" data-name="Kashmiri Pulao" data-label="" data-price="160" aria-label="One more Kashmiri Pulao">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="dal khichadi lentils and rice, plain or with garlic-cumin tadka. plain tadka">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Dal Khichadi">Dal Khichadi</span></span>
+    
+    <p class="dish__desc">Lentils and rice, plain or with garlic-cumin tadka.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Dal Khichadi|Plain" data-name="Dal Khichadi" data-label="Plain" data-price="150" aria-label="Add Dal Khichadi, Plain, ₹150">Plain <b>150</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Dal Khichadi|Tadka" data-name="Dal Khichadi" data-label="Tadka" data-price="160" aria-label="Add Dal Khichadi, Tadka, ₹160">Tadka <b>160</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li>
+          </ul>
+        </div>
+      
+    </section>
+    <section class="msec" id="m-sides" data-msec="sides" aria-labelledby="mh-sides">
+      <header class="msec__head">
+        <span class="msec__hi" lang="hi" aria-hidden="true">साथ में</span>
+        <p class="msec__kicker">Salads, raita, sweets &amp; sips</p>
+        <h3 class="msec__name" id="mh-sides">Sides &amp; Drinks</h3>
+        <p class="msec__intro">The little things that complete a good Indian meal.</p>
+      </header>
+      
+        <div class="mgroup">
+          <h4 class="mgroup__name">Salads &amp; Sides <span lang="hi">सलाद</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="fresh green salad cucumber, tomato, onion, carrot, radish, lemon, green chilli. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Fresh Green Salad">Fresh Green Salad</span></span>
+    <span class="dish__price">70</span>
+    <p class="dish__desc">Cucumber, tomato, onion, carrot, radish, lemon, green chilli.</p>
+    <div class="dish__order" data-stepper="Fresh Green Salad|">
+    <button type="button" class="add" data-add="Fresh Green Salad|" data-name="Fresh Green Salad" data-label="" data-price="70" aria-label="Add Fresh Green Salad">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Fresh Green Salad|" aria-label="One less Fresh Green Salad">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Fresh Green Salad|" data-name="Fresh Green Salad" data-label="" data-price="70" aria-label="One more Fresh Green Salad">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="russian salad potato, carrot, peas and pineapple in creamy mayonnaise. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Russian Salad">Russian Salad</span></span>
+    <span class="dish__price">140</span>
+    <p class="dish__desc">Potato, carrot, peas and pineapple in creamy mayonnaise.</p>
+    <div class="dish__order" data-stepper="Russian Salad|">
+    <button type="button" class="add" data-add="Russian Salad|" data-name="Russian Salad" data-label="" data-price="140" aria-label="Add Russian Salad">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Russian Salad|" aria-label="One less Russian Salad">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Russian Salad|" data-name="Russian Salad" data-label="" data-price="140" aria-label="One more Russian Salad">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="plain curd (200 g) thick, fresh homestyle yogurt, served chilled. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Plain Curd (200 g)">Plain Curd (200 g)</span></span>
+    <span class="dish__price">40</span>
+    <p class="dish__desc">Thick, fresh homestyle yogurt, served chilled.</p>
+    <div class="dish__order" data-stepper="Plain Curd (200 g)|">
+    <button type="button" class="add" data-add="Plain Curd (200 g)|" data-name="Plain Curd (200 g)" data-label="" data-price="40" aria-label="Add Plain Curd (200 g)">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Plain Curd (200 g)|" aria-label="One less Plain Curd (200 g)">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Plain Curd (200 g)|" data-name="Plain Curd (200 g)" data-label="" data-price="40" aria-label="One more Plain Curd (200 g)">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="raita chilled whisked yogurt with roasted cumin, black salt and coriander. mix veg boondi pineapple cucumber">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Raita">Raita</span></span>
+    
+    <p class="dish__desc">Chilled whisked yogurt with roasted cumin, black salt and coriander.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Raita|Mix Veg" data-name="Raita" data-label="Mix Veg" data-price="70" aria-label="Add Raita, Mix Veg, ₹70">Mix Veg <b>70</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Raita|Boondi" data-name="Raita" data-label="Boondi" data-price="75" aria-label="Add Raita, Boondi, ₹75">Boondi <b>75</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Raita|Pineapple" data-name="Raita" data-label="Pineapple" data-price="90" aria-label="Add Raita, Pineapple, ₹90">Pineapple <b>90</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Raita|Cucumber" data-name="Raita" data-label="Cucumber" data-price="100" aria-label="Add Raita, Cucumber, ₹100">Cucumber <b>100</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li><li class="dish" data-veg="1" data-search="papad crisp lentil wafers: flame-roasted, fried, or topped with onion, tomato &amp; chaat masala. roasted fry masala">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Papad">Papad</span></span>
+    
+    <p class="dish__desc">Crisp lentil wafers: flame-roasted, fried, or topped with onion, tomato &amp; chaat masala.</p>
+    <div class="dish__prices"><button type="button" class="pill" data-add="Papad|Roasted" data-name="Papad" data-label="Roasted" data-price="20" aria-label="Add Papad, Roasted, ₹20">Roasted <b>20</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Papad|Fry" data-name="Papad" data-label="Fry" data-price="25" aria-label="Add Papad, Fry, ₹25">Fry <b>25</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button><button type="button" class="pill" data-add="Papad|Masala" data-name="Papad" data-label="Masala" data-price="30" aria-label="Add Papad, Masala, ₹30">Masala <b>30</b><span class="pill__qty" data-pill-qty="" aria-hidden="true">+</span></button></div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Sweets <span lang="hi">मिठाई</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="gulab jamun (2 pcs) khoya dumplings in warm cardamom and rose syrup. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Gulab Jamun (2 pcs)">Gulab Jamun (2 pcs)</span></span>
+    <span class="dish__price">30</span>
+    <p class="dish__desc">Khoya dumplings in warm cardamom and rose syrup.</p>
+    <div class="dish__order" data-stepper="Gulab Jamun (2 pcs)|">
+    <button type="button" class="add" data-add="Gulab Jamun (2 pcs)|" data-name="Gulab Jamun (2 pcs)" data-label="" data-price="30" aria-label="Add Gulab Jamun (2 pcs)">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Gulab Jamun (2 pcs)|" aria-label="One less Gulab Jamun (2 pcs)">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Gulab Jamun (2 pcs)|" data-name="Gulab Jamun (2 pcs)" data-label="" data-price="30" aria-label="One more Gulab Jamun (2 pcs)">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+        <div class="mgroup">
+          <h4 class="mgroup__name">Beverages <span lang="hi">पेय</span></h4>
+          <ul class="mgrid">
+            <li class="dish" data-veg="1" data-search="buttermilk (chaas) spiced with roasted cumin, mint and black salt. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Buttermilk (Chaas)">Buttermilk (Chaas)</span></span>
+    <span class="dish__price">40</span>
+    <p class="dish__desc">Spiced with roasted cumin, mint and black salt.</p>
+    <div class="dish__order" data-stepper="Buttermilk (Chaas)|">
+    <button type="button" class="add" data-add="Buttermilk (Chaas)|" data-name="Buttermilk (Chaas)" data-label="" data-price="40" aria-label="Add Buttermilk (Chaas)">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Buttermilk (Chaas)|" aria-label="One less Buttermilk (Chaas)">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Buttermilk (Chaas)|" data-name="Buttermilk (Chaas)" data-label="" data-price="40" aria-label="One more Buttermilk (Chaas)">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="punjabi lassi thick, sweet, churned yogurt topped with malai. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Punjabi Lassi">Punjabi Lassi</span></span>
+    <span class="dish__price">80</span>
+    <p class="dish__desc">Thick, sweet, churned yogurt topped with malai.</p>
+    <div class="dish__order" data-stepper="Punjabi Lassi|">
+    <button type="button" class="add" data-add="Punjabi Lassi|" data-name="Punjabi Lassi" data-label="" data-price="80" aria-label="Add Punjabi Lassi">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Punjabi Lassi|" aria-label="One less Punjabi Lassi">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Punjabi Lassi|" data-name="Punjabi Lassi" data-label="" data-price="80" aria-label="One more Punjabi Lassi">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="virgin mojito fresh mint, lime and chilled soda. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Virgin Mojito">Virgin Mojito</span></span>
+    <span class="dish__price">90</span>
+    <p class="dish__desc">Fresh mint, lime and chilled soda.</p>
+    <div class="dish__order" data-stepper="Virgin Mojito|">
+    <button type="button" class="add" data-add="Virgin Mojito|" data-name="Virgin Mojito" data-label="" data-price="90" aria-label="Add Virgin Mojito">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Virgin Mojito|" aria-label="One less Virgin Mojito">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Virgin Mojito|" data-name="Virgin Mojito" data-label="" data-price="90" aria-label="One more Virgin Mojito">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="fresh lime soda sweet, salted or mixed. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Fresh Lime Soda">Fresh Lime Soda</span></span>
+    <span class="dish__price">50</span>
+    <p class="dish__desc">Sweet, salted or mixed.</p>
+    <div class="dish__order" data-stepper="Fresh Lime Soda|">
+    <button type="button" class="add" data-add="Fresh Lime Soda|" data-name="Fresh Lime Soda" data-label="" data-price="50" aria-label="Add Fresh Lime Soda">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Fresh Lime Soda|" aria-label="One less Fresh Lime Soda">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Fresh Lime Soda|" data-name="Fresh Lime Soda" data-label="" data-price="50" aria-label="One more Fresh Lime Soda">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="mineral water sealed packaged drinking water. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Mineral Water">Mineral Water</span></span>
+    <span class="dish__price">MRP</span>
+    <p class="dish__desc">Sealed packaged drinking water.</p>
+    <div class="dish__order" data-stepper="Mineral Water|">
+    <button type="button" class="add" data-add="Mineral Water|" data-name="Mineral Water" data-label="" data-price="" aria-label="Add Mineral Water">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Mineral Water|" aria-label="One less Mineral Water">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Mineral Water|" data-name="Mineral Water" data-label="" data-price="" aria-label="One more Mineral Water">+</button>
+    </div>
+  </div>
+  </li><li class="dish" data-veg="1" data-search="soft drinks chilled can or bottle. ">
+    <i class="mark mark--veg" role="img" aria-label="Vegetarian"></i>
+    <span class="dish__name"><span class="dish__name-text" data-raw="Soft Drinks">Soft Drinks</span></span>
+    <span class="dish__price">MRP</span>
+    <p class="dish__desc">Chilled can or bottle.</p>
+    <div class="dish__order" data-stepper="Soft Drinks|">
+    <button type="button" class="add" data-add="Soft Drinks|" data-name="Soft Drinks" data-label="" data-price="" aria-label="Add Soft Drinks">Add <span aria-hidden="true">+</span></button>
+    <div class="step" hidden="">
+      <button type="button" data-dec="Soft Drinks|" aria-label="One less Soft Drinks">−</button>
+      <output data-step-qty="" aria-live="polite"></output>
+      <button type="button" data-add="Soft Drinks|" data-name="Soft Drinks" data-label="" data-price="" aria-label="One more Soft Drinks">+</button>
+    </div>
+  </div>
+  </li>
+          </ul>
+        </div>
+      
+    </section><p class="menu__empty" data-menu-empty="" hidden=""></p></div>
+        <p class="menu__note" data-menu-note>All prices in Indian Rupees · Taxes as applicable · Please tell us about any food allergies.</p>
       </div>
     </section>
 
@@ -209,7 +1952,7 @@
           <img class="visit__dev" src="assets/wordmark-dev.svg" alt="" width="492" height="102">
         </div>
         <div class="visit__card">
-          <dl class="visit__list" data-visit-list></dl>
+          <dl class="visit__list" data-visit-list><div><dt>Address</dt><dd>Antop Hill, Mumbai 400037</dd></div><div><dt>Hours</dt><dd><span class="todo">Add opening hours</span></dd></div><div><dt>Call</dt><dd>+91 93954 61249</dd></div><div><dt>WhatsApp</dt><dd>+91 93954 61249</dd></div><div><dt>Instagram</dt><dd><a href="https://www.instagram.com/rishab.food/" target="_blank" rel="noopener">@rishab.food</a></dd></div></dl>
           <div class="visit__actions">
             <a class="btn btn--solid" data-call href="#visit">Call to order</a>
             <a class="btn btn--ghost" data-whatsapp href="#visit">WhatsApp us</a>
@@ -223,12 +1966,14 @@
   <footer class="foot">
     <div class="wrap foot__grid">
       <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true"></span><span class="brand__name">Rishab Food</span></a>
-      <p class="foot__strip">Indian <b>◆</b> Chinese <b>◆</b> Tandoor <b>◆</b> Shawarma</p>
-      <p class="foot__small" data-foot-note></p>
+      <p class="foot__strip">Indian <b aria-hidden="true">◆</b> Chinese <b aria-hidden="true">◆</b> Tandoor <b aria-hidden="true">◆</b> Shawarma</p>
+      <p class="foot__small" data-dinner-note>The dal makhani dinner clip is an AI-generated visual representation, not a photograph of our dishes; actual servings may look different.</p>
+      <p class="foot__small" data-foot-note>All prices in Indian Rupees · Taxes as applicable · Please tell us about any food allergies.</p>
+      <p class="foot__links"><a href="policies.html#privacy">Privacy</a><a href="policies.html#ordering">Ordering terms</a><a href="policies.html#allergens">Allergens</a></p>
       <details class="foot__credits">
         <summary>Photo credits</summary>
         <p>Prototype photographs are stand-ins from Wikimedia Commons, used under their licences until the restaurant's own photographs arrive:</p>
-        <ul data-credits></ul>
+        <ul data-credits><li><a href="https://commons.wikimedia.org/wiki/File:Seekh_Kebabs_on_Fire.JPG" target="_blank" rel="noopener">Seekh kebabs on skewers over glowing charcoal</a>, Sumitmalhotra, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Naan_Flatbread_inside_Tandoor_01.jpg" target="_blank" rel="noopener">Naan baking on the inside wall of a clay tandoor</a>, Ravi Dwivedi, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Tandoori_chicken_Indian.jpg" target="_blank" rel="noopener">Charred tandoori chicken on a plate</a>, pelican, CC BY-SA 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Panir_Tikka_Indian_cheese_grilled.jpg" target="_blank" rel="noopener">Paneer tikka skewer with peppers and onion</a>, Sonja Pauen, CC BY 2.0 DE</li><li><a href="https://commons.wikimedia.org/wiki/File:Manchow_soup_-_Indo-Chinese_cuisine.jpg" target="_blank" rel="noopener">A bowl of dark manchow soup with crispy noodles</a>, Sarkar Sayantan, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Hot-and-Sour-Soup-Bowl.jpg" target="_blank" rel="noopener">A bowl of hot and sour soup</a>, Evan-Amos, Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Shawarma_Sandwich.jpg" target="_blank" rel="noopener">A toasted chicken shawarma wrap cut open</a>, Siqbal, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%83%D1%80%D0%BC%D0%B0_%D0%B2_%D1%80%D1%83%D0%BA%D0%B5_1.jpg" target="_blank" rel="noopener">A shawarma wrap held in hand</a>, Varvara Kless-Kaminskaia, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Chicken_Hyderabadi_Biryani.JPG" target="_blank" rel="noopener">Chicken biryani served in a copper handi</a>, Dheerajk88, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Dum_Biryani_Plate.jpg" target="_blank" rel="noopener">A plate of dum biryani</a>, Umesh Tongbra, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:CreamyButterChicken.jpg" target="_blank" rel="noopener">Butter chicken in a creamy tomato gravy</a>, Amar Nath Adak, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Dal_Makhani..JPG" target="_blank" rel="noopener">Dal makhani finished with cream</a>, Miansari66, CC0</li><li><a href="https://commons.wikimedia.org/wiki/File:Naan_baked_in_Tandoor.jpg" target="_blank" rel="noopener">Freshly baked naan stacked high</a>, Ravi Dwivedi, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Seekh_Kabab_2.JPG" target="_blank" rel="noopener">Seekh kebabs with salad and chutney</a>, Miansari66, CC0</li><li><a href="https://commons.wikimedia.org/wiki/File:Plain_Lassi_in_a_glass.jpg" target="_blank" rel="noopener">A tall glass of lassi</a>, Kyu3a, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Tandoori_Chicken_with_oven.jpg" target="_blank" rel="noopener">Chicken roasting inside a clay tandoor</a>, Nitinmaul, CC BY-SA 4.0</li></ul>
       </details>
     </div>
   </footer>

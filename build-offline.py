@@ -28,7 +28,8 @@ OUT_DIR = ROOT.parent / "Demo"
 OUT_NAME = "Rishab Food - Website Demo"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 FONTS_CSS = "https://fonts.googleapis.com/css2?family=Gloock&family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap"
-KEEP_SUBSETS = ("devanagari", "latin-ext", "latin")  # drops vietnamese / cyrillic etc.
+LIVE = "https://rohankudiya.github.io/rishabfood/"
+KEEP_SUBSETS =("devanagari", "latin-ext", "latin")  # drops vietnamese / cyrillic etc.
 
 
 # Wikimedia asks automated clients for an honest, descriptive User-Agent and a gentle pace.
@@ -103,6 +104,7 @@ def bundle_js() -> str:
                     "--target=es2020", f"--outfile={out}", "--log-level=warning"], cwd=ROOT, check=True)
     js = out.read_text(encoding="utf-8")
     print(f"js: {len(js) // 1024} KB")
+    js = js.replace("policies.html", f"{LIVE}policies.html")
     return js.replace("</script", "<\\/script")
 
 
@@ -128,12 +130,16 @@ def main():
     html = re.sub(r'\s*<link rel="preconnect"[^>]*>', "", html)
     html = re.sub(r'\s*<link href="https://fonts\.googleapis[^>]*>', "", html)
     html = re.sub(r'\s*<link rel="stylesheet" href="https://cdn[^>]*>', "", html)
+    html = re.sub(r'\s*<link rel="stylesheet" href="assets/(?:fonts|vendor)/[^>]*>', "", html)  # inlined below
+    # the page's security policy only allows its own script files, which this one file inlines
+    html = re.sub(r'\s*<!-- Security:.*?-->\s*<meta http-equiv="Content-Security-Policy"[^>]*>', "", html, flags=re.S)
+    html = html.replace('href="policies.html', f'href="{LIVE}policies.html')  # the demo is one file: use the live page
     html = re.sub(r'\s*<script type="importmap">.*?</script>', "", html, flags=re.S)
     html = re.sub(r'\s*<script type="module" src="js/main\.js"></script>', "", html)
     html = html.replace('<link rel="stylesheet" href="styles.css">', f"<style>\n{css}\n</style>")
     html = html.replace('href="assets/logo-mark.svg"', f'href="{mark}"')
     html = html.replace('src="assets/wordmark-dev.svg"', f'src="{wordmark}"')
-    leftovers = re.findall(r'(?:src|href)="(?!data:|#)([^"]+)"', html)  # checked before the scripts go in
+    leftovers = re.findall(r'(?:src|href)="(?!data:|#|https://)([^"]+)"', html)  # checked before the scripts go in
     if leftovers:
         sys.exit(f"still linking to external files: {leftovers}")
 

@@ -4,6 +4,7 @@
 
 import Lenis from 'lenis';
 import { initOrder, orderAdd, orderPill } from './order.js';
+import { initDinner } from './dinner.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -47,6 +48,7 @@ async function boot() {
   const lenis = reduced ? null : new Lenis({ lerp: 0.11, wheelMultiplier: 0.9 });
   wireAnchors(lenis);
   initOrder({ site, menu, lenis });
+  initDinner({ reduced });
 
   addEventListener('pointermove', (e) => {
     state.pointerX = (e.clientX / innerWidth) * 2 - 1;
