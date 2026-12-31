@@ -139,7 +139,7 @@ def main():
     html = html.replace('<link rel="stylesheet" href="styles.css">', f"<style>\n{css}\n</style>")
     html = html.replace('href="assets/logo-mark.svg"', f'href="{mark}"')
     html = html.replace('src="assets/wordmark-dev.svg"', f'src="{wordmark}"')
-    leftovers = re.findall(r'(?:src|href)="(?!data:|#|https://)([^"]+)"', html)  # checked before the scripts go in
+    leftovers = re.findall(r'(?:src|href)="(?!data:|#|https://|tel:)([^"]+)"', html)  # checked before the scripts go in
     if leftovers:
         sys.exit(f"still linking to external files: {leftovers}")
 
