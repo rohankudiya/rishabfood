@@ -226,7 +226,7 @@ function wireContacts() {
   const callLinks = [s.phone, s.phone2].filter(Boolean).map((n) => `<a href="tel:${digits(n)}">${n}</a>`).join('<br>');
   const todo = (label) => `<span class="todo">Add ${label}</span>`;
   const rows = [
-    ['Address', s.address || todo('address')],
+    ['Address', s.address ? `<a href="${s.pinUrl}" target="_blank" rel="noopener">${s.address}</a>` : todo('address')],
     ['Hours', s.hours || todo('opening hours')],
     ['Call', callLinks || todo('phone number')],
     ['WhatsApp', s.whatsapp || todo('WhatsApp number')],
