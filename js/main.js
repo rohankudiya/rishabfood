@@ -189,15 +189,15 @@ function splitTitle() {
   $$('[data-enter]').forEach((el, i) => (el.style.animationDelay = `${0.1 + i * 0.12}s`));
 }
 
-/* ---------------- photos (stand-ins, hotlinked from Wikimedia Commons) ---------------- */
+/* ---------------- photos (stand-ins from Wikimedia Commons, served from assets/photos) ---------------- */
 
-const photoUrl = (p, w) => p.src || `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.file)}?width=${w}`;
+const photoUrl = (p) => p.src || `assets/photos/${p.id}.webp`; // the offline demo sets src
 function wirePhotos() {
   const byId = Object.fromEntries(data.photos.map((p) => [p.id, p]));
   $$('img[data-photo]').forEach((img) => {
     const p = byId[img.dataset.photo];
     if (!p) return;
-    img.src = photoUrl(p, 640);
+    img.src = photoUrl(p);
     img.alt = p.alt;
     img.loading = 'lazy';
     img.decoding = 'async';
@@ -367,7 +367,7 @@ function renderTunnel() {
   world.innerHTML = order
     .map((id) => byId[id])
     .filter(Boolean)
-    .map((p) => `<figure class="tunnel__item"><img src="${photoUrl(p, 720)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></figure>`)
+    .map((p) => `<figure class="tunnel__item"><img src="${photoUrl(p)}" alt="${esc(p.alt)}" loading="lazy" decoding="async"></figure>`)
     .join('');
   tunnel.items = $$('.tunnel__item', world).map((el, i) => ({ el, i }));
   layoutTunnel();

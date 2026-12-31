@@ -8,9 +8,8 @@ checklist to finish before the client's launch. Version 1.0, 11 December 2026.
 - A static website on GitHub Pages: HTML, CSS, JavaScript and JSON files. No server code.
 - **No login, no accounts, no database, no file uploads, no admin panel.** Nobody signs in, so there are
   no passwords to steal and no stored customer records to leak.
-- Every script, stylesheet and font is served from this site itself (`assets/vendor`, `assets/fonts`).
-  The only outside requests are the stand-in photos from Wikimedia Commons, until the client's own
-  photos replace them.
+- Every script, stylesheet, font and photo is served from this site itself (`assets/vendor`, `assets/fonts`,
+  `assets/photos`). Opening the site makes no outside requests.
 
 ## 2. Data rules
 
@@ -35,7 +34,7 @@ checklist to finish before the client's launch. Version 1.0, 11 December 2026.
 | 3 | Order form to WhatsApp | Fake or prank orders | Medium | Every order is confirmed by the restaurant in the chat before cooking |
 | 4 | Third-party code | A compromised CDN injects code into the page | Low | Libraries copied into the site; the Content Security Policy blocks scripts from anywhere else |
 | 5 | Menu and site data (`data/*.json`) | A bad edit puts script into the page | Low | The page escapes every value before showing it; the policy blocks inline scripts |
-| 6 | Stand-in photos (Wikimedia) | A photo changes or disappears | Low | Only images are allowed from Wikimedia; replace them with the client's photos before launch |
+| 6 | Stand-in photos (from Wikimedia Commons) | Shown as if they were the client's food | Low | Copies are served from this site and credited; replace them with the client's photos before launch |
 | 7 | The WhatsApp number | A scammer copies the site with a different number | Low | Share only the official link; get the Google Business listing verified |
 
 ## 4. Security rules in the page
@@ -62,7 +61,7 @@ Tick each line before the site goes live on the client's domain.
 **From the client**
 - [ ] FSSAI licence number (shows in the menu note when `site.json` `fssai` is filled)
 - [ ] Full written address and opening hours
-- [ ] Their own photographs, replacing every Wikimedia stand-in (then remove Wikimedia from the policy)
+- [ ] Their own photographs, replacing every Wikimedia stand-in in `assets/photos`
 - [ ] Confirm the cooking claims are true: "marinated overnight", "roasted over charcoal" in a clay
       tandoor, "dal makhani simmers overnight", biryani "sealed with dough", the "Bestseller" tags
 - [ ] Confirm the cancellation and problem-with-order wording in `policies.html`

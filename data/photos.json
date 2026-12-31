@@ -1,5 +1,5 @@
 {
-  "_comment": "STAND-IN photographs from Wikimedia Commons, hotlinked for the prototype only. Replace every one with the client's own photos before launch.",
+  "_comment": "STAND-IN photographs from Wikimedia Commons, resized copies in assets/photos/<id>.webp. Replace every one with the client's own photos before launch.",
   "photos": [
     { "id": "kebab-fire", "file": "Seekh_Kebabs_on_Fire.JPG", "alt": "Seekh kebabs on skewers over glowing charcoal", "by": "Sumitmalhotra", "licence": "CC BY-SA 4.0" },
     { "id": "naan-tandoor", "file": "Naan_Flatbread_inside_Tandoor_01.jpg", "alt": "Naan baking on the inside wall of a clay tandoor", "by": "Ravi Dwivedi", "licence": "CC BY-SA 4.0" },
