@@ -114,7 +114,7 @@ def jsonld(site, menu) -> dict:
         "hasMenu": {"@type": "Menu", "name": "Rishab Food menu", "url": LIVE + "#menu", "hasMenuSection": sections},
     }
     if site.get("phone"):
-        data["telephone"] = site["phone"]
+        data["telephone"] = [site["phone"], site["phone2"]] if site.get("phone2") else site["phone"]
     address = {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra",
                "addressCountry": "IN"}
     if site.get("address"):
@@ -153,7 +153,7 @@ def llms_txt(site, menu) -> str:
     if site.get("hours"):
         L.append(f"- Opening hours: {site['hours']}")
     if site.get("phone"):
-        L.append(f"- Phone: {site['phone']}")
+        L.append(f"- Phone: {site['phone']}" + (f", {site['phone2']}" if site.get("phone2") else ""))
     if site.get("whatsapp"):
         L.append(f"- WhatsApp orders: {site['whatsapp']} (the website builds the order message: {LIVE}#menu)")
     if site.get("instagram"):

@@ -6,9 +6,9 @@
 
 - Location: Antop Hill, Mumbai 400037
 - Directions: https://www.google.com/maps/dir/?api=1&destination=19.0222532,72.862984
-- Phone: +91 93954 61249
-- WhatsApp orders: +91 93954 61249 (the website builds the order message: https://rohankudiya.github.io/rishabfood/#menu)
-- Instagram: https://www.instagram.com/rishab.food/
+- Phone: +91 96533 28787, +91 96536 48787
+- WhatsApp orders: +91 96533 28787 (the website builds the order message: https://rohankudiya.github.io/rishabfood/#menu)
+- Instagram: https://www.instagram.com/rishabfood.in/
 - Website: https://rohankudiya.github.io/rishabfood/
 - Privacy and ordering terms: https://rohankudiya.github.io/rishabfood/policies.html
 
