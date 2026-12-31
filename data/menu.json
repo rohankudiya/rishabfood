@@ -1,5 +1,5 @@
 {
-  "source": "Rishab Food Menu v2 - A4 Proof.pdf (prices checked against the client's original PDFs)",
+  "source": "Same data as the printed table menu (Menu Design/Build files/menu_data.py, client's rates of 31 Dec 2026); shawarma from its own menu",
   "note": "All prices in Indian Rupees · Taxes as applicable · Please tell us about any food allergies",
   "sections": [
     {
@@ -8,16 +8,16 @@
       "intro": "Slow-simmered broths with garden vegetables and whole spices.",
       "groups": [
         { "name": "Vegetarian", "hi": "शाकाहारी", "items": [
-          { "name": "Veg Manchow Soup", "desc": "Dark Indo-Chinese broth, garlic, ginger, soy, crispy fried noodles.", "price": 110, "veg": true, "chinese": true },
-          { "name": "Veg Hot N Sour Soup", "desc": "Chilli heat meets tangy vinegar; cabbage, carrot, mushroom, bamboo shoot.", "price": 110, "veg": true, "chinese": true },
-          { "name": "Veg Sweet Corn Soup", "desc": "Velvety golden corn and diced vegetables, crushed black pepper.", "price": 110, "veg": true, "chinese": true },
-          { "name": "Lemon Coriander Soup", "desc": "Light clear broth, fresh lemon, coriander leaves, fine-diced veg.", "price": 110, "veg": true },
-          { "name": "Cream of Tomato Soup", "desc": "Slow-roasted tomatoes, fresh cream and herbs, golden croutons.", "price": 100, "veg": true }
+          {"name": "Veg Manchow Soup", "desc": "Dark Indo-Chinese broth, garlic, ginger, soy, crispy fried noodles.", "price": 150, "veg": true},
+          {"name": "Veg Hot & Sour Soup", "desc": "Chilli heat meets tangy vinegar; cabbage, carrot, mushroom, bamboo shoot.", "price": 140, "veg": true},
+          {"name": "Veg Sweet Corn Soup", "desc": "Velvety golden corn and diced vegetables, crushed black pepper.", "price": 130, "veg": true},
+          {"name": "Lemon Coriander Soup", "desc": "Light clear broth, fresh lemon, coriander leaves, fine-diced veg.", "price": 140, "veg": true},
+          {"name": "Cream of Tomato Soup", "desc": "Slow-roasted tomatoes, fresh cream and herbs, golden croutons.", "price": 140, "veg": true}
         ]},
         { "name": "Chicken", "hi": "चिकन", "items": [
-          { "name": "Chicken Manchow Soup", "desc": "Spiced chicken broth, shredded chicken, garlic, crunchy fried noodles.", "price": 130, "veg": false, "chinese": true },
-          { "name": "Chicken Hot N Sour Soup", "desc": "Spicy, tangy stock with shredded chicken, egg ribbons, white pepper.", "price": 130, "veg": false, "chinese": true },
-          { "name": "Chicken Sweet Corn Soup", "desc": "Mild, creamy broth with sweet corn, tender chicken, egg-drop swirls.", "price": 130, "veg": false, "chinese": true }
+          {"name": "Chicken Manchow Soup", "desc": "Spiced chicken broth, shredded chicken, garlic, crunchy fried noodles.", "price": 160, "veg": false},
+          {"name": "Chicken Hot & Sour Soup", "desc": "Spicy, tangy stock with shredded chicken, egg ribbons, white pepper.", "price": 160, "veg": false},
+          {"name": "Chicken Sweet Corn Soup", "desc": "Mild, creamy broth with sweet corn, tender chicken, egg-drop swirls.", "price": 160, "veg": false}
         ]}
       ]
     },
@@ -27,28 +27,25 @@
       "intro": "Marinated overnight, roasted over charcoal. Served with mint chutney & masala onion rings.",
       "groups": [
         { "name": "Chicken Tandoor", "hi": "चिकन तंदूरी", "items": [
-          { "name": "Chicken Tandoori", "desc": "Bone-in, hung curd, Kashmiri chilli, smoky clay-oven roast.", "prices": [{ "label": "Half", "price": 280 }, { "label": "Full", "price": 450 }], "veg": false },
-          { "name": "Chicken Schezwan Tandoori", "desc": "Indo-Chinese twist, basted in fiery Schezwan, char-grilled.", "prices": [{ "label": "Half", "price": 290 }, { "label": "Full", "price": 480 }], "veg": false, "chinese": true },
-          { "name": "Chicken Tikka", "desc": "Boneless chunks in spiced yogurt, skewered and roasted juicy.", "price": 210, "veg": false },
-          { "name": "Chicken Achari Tikka", "desc": "Tangy pickling spices, mustard oil and fennel. Chatpata.", "price": 220, "veg": false },
-          { "name": "Chicken Malai Tikka", "desc": "Cream, cashew, cheese and cardamom. Melt-in-the-mouth.", "price": 230, "veg": false },
-          { "name": "Chicken Hariyali Tikka", "desc": "Fresh mint, coriander and green chilli marinade.", "price": 230, "veg": false },
-          { "name": "Chicken Lasooni Tikka", "desc": "Roasted garlic and cream for a smoky garlic punch.", "price": 220, "veg": false },
-          { "name": "Chicken Reshmi Kebab", "desc": "Silky, mildly spiced, cream and yogurt marinade.", "price": 230, "veg": false },
-          { "name": "Chicken Angara Kebab", "desc": "Fiery, smoked red chilli and robust tandoori spice.", "price": 230, "veg": false },
-          { "name": "Chicken Banjara Kebab", "desc": "Rustic crushed coriander, black pepper and green herbs.", "price": 220, "veg": false },
-          { "name": "Chicken Kalimiri Kebab", "desc": "Creamy and peppery with freshly crushed black pepper.", "price": 200, "veg": false },
-          { "name": "Chicken Seekh Kebab", "desc": "Minced chicken, ginger, garlic, coriander, garam masala.", "price": 220, "veg": false }
+          {"name": "Chicken Tandoori", "desc": "Bone-in, hung curd, Kashmiri chilli, slow-roasted in the clay oven.", "prices": [{"label": "Half", "price": 280}, {"label": "Full", "price": 450}], "veg": false},
+          {"name": "Chicken Schezwan Tandoori", "desc": "Indo-Chinese twist, fiery Schezwan and roasted garlic marinade.", "prices": [{"label": "Half", "price": 290}, {"label": "Full", "price": 480}], "veg": false},
+          {"name": "Chicken Tikka", "desc": "Boneless chunks in spiced yogurt and roasted cumin, char-grilled.", "price": 320, "veg": false},
+          {"name": "Chicken Achari Tikka", "desc": "Tangy pickling spices: fennel, nigella, mustard, fenugreek.", "price": 340, "veg": false},
+          {"name": "Chicken Malai Tikka", "desc": "Cream, cheese, cashew and green cardamom. Melt-in-the-mouth.", "price": 340, "veg": false},
+          {"name": "Chicken Hariyali Tikka", "desc": "Fresh coriander, mint, green chilli and yogurt marinade.", "price": 320, "veg": false},
+          {"name": "Chicken Lasooni Tikka", "desc": "Bold roasted garlic, creamy yogurt, golden garlic flakes.", "price": 320, "veg": false},
+          {"name": "Chicken Reshmi Kebab", "desc": "Silky, mildly spiced, cream and cashew marinade.", "price": 350, "veg": false},
+          {"name": "Chicken Angara Kebab", "desc": "Fiery and smoky: crushed red chilli and dark tandoori masala.", "price": 320, "veg": false},
+          {"name": "Chicken Banjara Kebab", "desc": "Rustic: fresh herbs, crushed coriander seed, green chilli.", "price": 320, "veg": false},
+          {"name": "Chicken Kalimiri Kebab", "desc": "Creamy and peppery with freshly cracked black pepper.", "price": 320, "veg": false}
         ]},
         { "name": "Veg Kebabs", "hi": "शाकाहारी कबाब", "items": [
-          { "name": "Classic Paneer Tikka", "desc": "Paneer, peppers and onion in spiced yogurt, clay-oven roasted.", "price": 190, "veg": true },
-          { "name": "Achari Paneer Tikka", "desc": "Tangy Indian pickle spices and mustard.", "price": 190, "veg": true },
-          { "name": "Malai Paneer Tikka", "desc": "Fresh cream, cashew paste, mild aromatic spice.", "price": 200, "veg": true },
-          { "name": "Hariyali Paneer Tikka", "desc": "Mint, coriander and spinach green marinade.", "price": 190, "veg": true },
-          { "name": "Lasooni Paneer Tikka", "desc": "Roasted garlic, hung curd, smoky tandoori spice.", "price": 200, "veg": true },
-          { "name": "Tandoori Mushroom", "desc": "Button mushrooms in spiced yogurt, charcoal-roasted.", "price": 180, "veg": true },
-          { "name": "Veg Seekh Kebab", "desc": "Minced vegetables and paneer, grilled on skewers.", "price": 180, "veg": true },
-          { "name": "Hara Bhara Kebab", "desc": "Spinach, green peas and potato. Crisp outside, soft inside.", "price": 190, "veg": true }
+          {"name": "Classic Paneer Tikka", "desc": "Paneer, peppers and onion in hung curd and Kashmiri chilli.", "price": 250, "veg": true},
+          {"name": "Achari Paneer Tikka", "desc": "Tangy pickling spices and mustard oil, with onion and capsicum.", "price": 260, "veg": true},
+          {"name": "Malai Paneer Tikka", "desc": "Rich cream, cheese, cardamom and mild white pepper.", "price": 280, "veg": true},
+          {"name": "Hariyali Paneer Tikka", "desc": "Mint, coriander, green chilli and yogurt herb paste.", "price": 260, "veg": true},
+          {"name": "Lasooni Paneer Tikka", "desc": "Roasted garlic, creamy yogurt, crispy garlic flakes.", "price": 270, "veg": true},
+          {"name": "Tandoori Mushroom", "desc": "Button mushrooms, spiced yogurt, black pepper, smoky char.", "price": 260, "veg": true}
         ]}
       ]
     },
@@ -58,19 +55,19 @@
       "intro": "Roasted fresh daily, wrapped in warm pita, with garlic toum & pickles.",
       "groups": [
         { "name": "Chicken Shawarma", "hi": "चिकन शावरमा", "items": [
-          { "name": "Classic Chicken Shawarma", "desc": "Spit-roasted chicken, garlic toum, lettuce, pickles, fries.", "price": 99, "veg": false },
-          { "name": "Spicy Chicken Shawarma", "desc": "House red chilli-garlic sauce, pickled turnip, spicy mayo.", "price": 120, "veg": false },
-          { "name": "Famous Chicken Shawarma", "desc": "Our signature: extra chicken, double garlic, tahini, fries.", "price": 125, "veg": false, "tag": "Bestseller" },
-          { "name": "Chicken Tikka Shawarma", "desc": "Tandoori chicken tikka, mint chutney, onion, capsicum.", "price": 125, "veg": false },
-          { "name": "Shish Kebab Shawarma", "desc": "Chargrilled herb-yogurt chicken skewers, garlic, pickles.", "price": 145, "veg": false },
-          { "name": "Peri Peri Spicy Chicken Shawarma", "desc": "Flame-roasted peri-peri chicken, jalapeños, peri mayo.", "price": 120, "veg": false },
-          { "name": "Special Cheese Chicken Shawarma", "desc": "Mozzarella & cheddar, garlic sauce, fries, toasted wrap.", "price": 150, "veg": false }
+          {"name": "Classic Chicken Shawarma", "desc": "Spit-roasted chicken, garlic toum, lettuce, pickles, fries.", "price": 99, "veg": false},
+          {"name": "Spicy Chicken Shawarma", "desc": "House red chilli-garlic sauce, pickled turnip, spicy mayo.", "price": 120, "veg": false},
+          {"name": "Famous Chicken Shawarma", "desc": "Our signature: extra chicken, double garlic, tahini, fries.", "price": 125, "veg": false, "tag": "Bestseller"},
+          {"name": "Chicken Tikka Shawarma", "desc": "Tandoori chicken tikka, mint chutney, onion, capsicum.", "price": 125, "veg": false},
+          {"name": "Shish Kebab Shawarma", "desc": "Chargrilled herb-yogurt chicken skewers, garlic, pickles.", "price": 145, "veg": false},
+          {"name": "Peri Peri Spicy Chicken Shawarma", "desc": "Flame-roasted peri-peri chicken, jalapeños, peri mayo.", "price": 120, "veg": false},
+          {"name": "Special Cheese Chicken Shawarma", "desc": "Mozzarella & cheddar, garlic sauce, fries, toasted wrap.", "price": 150, "veg": false}
         ]},
         { "name": "Veg Wraps", "hi": "शाकाहारी रैप", "items": [
-          { "name": "Exotic Veg Shawarma", "desc": "Grilled peppers, zucchini, corn, garlic toum and tahini.", "price": 110, "veg": true },
-          { "name": "Traditional Falafel Wrap", "desc": "Chickpea falafel, hummus, pickled turnip, tahini.", "price": 99, "veg": true },
-          { "name": "Classic Batata Wrap", "desc": "Lebanese-style spiced fries, garlic paste, pickles.", "price": 90, "veg": true },
-          { "name": "Paneer Tikka Shawarma", "desc": "Tandoori paneer, mint chutney, onion, capsicum.", "price": 110, "veg": true }
+          {"name": "Exotic Veg Shawarma", "desc": "Grilled peppers, zucchini, corn, garlic toum and tahini.", "price": 110, "veg": true},
+          {"name": "Traditional Falafel Wrap", "desc": "Chickpea falafel, hummus, pickled turnip, tahini.", "price": 99, "veg": true},
+          {"name": "Classic Batata Wrap", "desc": "Lebanese-style spiced fries, garlic paste, pickles.", "price": 90, "veg": true},
+          {"name": "Paneer Tikka Shawarma", "desc": "Tandoori paneer, mint chutney, onion, capsicum.", "price": 110, "veg": true}
         ]}
       ],
       "footnote": "Add-ons: extra cheese, extra filling, garlic toum or peri-peri dip, rumali roti or open platter. Ask our team for add-on prices."
@@ -81,32 +78,31 @@
       "intro": "Cooked fresh to order. Ask us to make it milder or hotter.",
       "groups": [
         { "name": "Paneer Special", "hi": "पनीर स्पेशल", "items": [
-          { "name": "Paneer Butter Masala", "desc": "Rich tomato, butter and cashew gravy.", "price": 195, "veg": true },
-          { "name": "Paneer Tikka Masala", "desc": "Char-grilled paneer tikka in smoky onion-tomato masala.", "price": 220, "veg": true },
-          { "name": "Shahi Paneer", "desc": "Mughlai cashew and cream sauce, mildly sweet.", "price": 200, "veg": true },
-          { "name": "Paneer Lababdar", "desc": "Creamy, tangy gravy with grated paneer and melon seeds.", "price": 210, "veg": true },
-          { "name": "Paneer Makhani", "desc": "Smooth buttery tomato gravy, kasuri methi.", "price": 220, "veg": true },
-          { "name": "Paneer Kadai", "desc": "Capsicum, onion, roasted coriander-chilli kadai spice.", "price": 190, "veg": true },
-          { "name": "Palak Paneer", "desc": "Mildly spiced spinach and garlic purée.", "price": 180, "veg": true },
-          { "name": "Mutter Paneer", "desc": "Paneer and sweet green peas in spiced tomato gravy.", "price": 170, "veg": true },
-          { "name": "Paneer Bhurji", "desc": "Scrambled paneer, onion, tomato, green chilli.", "price": 220, "veg": true },
-          { "name": "Paneer Kolhapuri", "desc": "Fiery Maharashtrian roasted coconut-chilli masala.", "price": 190, "veg": true }
+          {"name": "Paneer Butter Masala", "desc": "Rich, velvety tomato, butter and cashew gravy.", "price": 220, "veg": true},
+          {"name": "Paneer Tikka Masala", "desc": "Char-grilled paneer tikka in smoky onion-tomato masala.", "price": 280, "veg": true},
+          {"name": "Shahi Paneer", "desc": "Mughlai cashew and cream sauce, mildly sweet.", "price": 270, "veg": true},
+          {"name": "Paneer Lababdar", "desc": "Creamy, tangy gravy with grated paneer and fragrant spice.", "price": 250, "veg": true},
+          {"name": "Paneer Makhani", "desc": "Smooth buttery tomato gravy, kasuri methi.", "price": 250, "veg": true},
+          {"name": "Paneer Kadai", "desc": "Crunchy capsicum and onion in thick kadai masala.", "price": 240, "veg": true},
+          {"name": "Palak Paneer", "desc": "Mildly spiced spinach and garlic purée.", "price": 210, "veg": true},
+          {"name": "Mutter Paneer", "desc": "Paneer and green peas in spiced tomato gravy.", "price": 240, "veg": true},
+          {"name": "Paneer Bhurji", "desc": "Scrambled paneer, onion, tomato, green chilli, coriander.", "price": 250, "veg": true},
+          {"name": "Paneer Kolhapuri", "desc": "Fiery Maharashtrian roasted coconut-chilli masala.", "price": 230, "veg": true}
         ]},
-        { "name": "Veg & Kofta", "hi": "सब्ज़ी और कोफ़्ता", "items": [
-          { "name": "Mix Veg", "desc": "Seasonal vegetables in a mild onion-tomato masala.", "price": 130, "veg": true },
-          { "name": "Veg Kadai", "desc": "Vegetables and peppers wok-tossed in kadai spices.", "price": 150, "veg": true },
-          { "name": "Veg Kolhapuri", "desc": "Spicy coconut and red chilli Kolhapuri gravy.", "price": 160, "veg": true },
-          { "name": "Veg Jaipuri", "desc": "Rajasthani vegetables and paneer, topped with papad.", "price": 170, "veg": true },
-          { "name": "Veg Handi", "desc": "Clay-pot style brown onion and cashew gravy.", "price": 170, "veg": true },
-          { "name": "Malai Kofta", "desc": "Paneer-potato dumplings in creamy cashew-tomato sauce.", "price": 180, "veg": true },
-          { "name": "Mutter Mushroom", "desc": "Button mushrooms and green peas, robust curry.", "price": 160, "veg": true },
-          { "name": "Bhindi Masala / Fry", "desc": "Okra with caramelised onion, semi-dry or crispy.", "price": 125, "veg": true }
+        { "name": "Veg Curries", "hi": "सब्ज़ी", "items": [
+          {"name": "Mix Veg", "desc": "Seasonal vegetables in a mild onion-tomato masala.", "price": 190, "veg": true},
+          {"name": "Veg Kadai", "desc": "Vegetables and bell peppers in aromatic kadai spices.", "price": 210, "veg": true},
+          {"name": "Veg Kolhapuri", "desc": "Spicy coconut and red chilli Kolhapuri gravy.", "price": 180, "veg": true},
+          {"name": "Veg Hyderabadi", "desc": "Vegetables and paneer in creamy green herb-cashew gravy.", "price": 210, "veg": true},
+          {"name": "Veg Handi", "desc": "Clay-pot style onion and cashew gravy.", "price": 240, "veg": true},
+          {"name": "Mutter Mushroom", "desc": "Button mushrooms and green peas, robust curry.", "price": 180, "veg": true},
+          {"name": "Bhindi Masala / Fry", "desc": "Okra with caramelised onion, semi-dry or crisp.", "price": 190, "veg": true}
         ]},
         { "name": "Aloo & Chana", "hi": "आलू और चना", "items": [
-          { "name": "Aloo Gobi Masala", "desc": "Potato and cauliflower with turmeric and ginger.", "price": 120, "veg": true },
-          { "name": "Aloo Jeera", "desc": "Golden potatoes tempered with roasted cumin.", "price": 120, "veg": true },
-          { "name": "Chana Masala", "desc": "Chickpeas, tangy tomato-onion gravy, dry mango.", "price": 150, "veg": true },
-          { "name": "Amritsari Chhole", "desc": "Punjabi dark chickpeas, tea-infused, bold whole spice.", "price": 170, "veg": true }
+          {"name": "Aloo Gobi Masala", "desc": "Potato and cauliflower with turmeric and ginger.", "price": 150, "veg": true},
+          {"name": "Aloo Jeera", "desc": "Golden potatoes tempered with roasted cumin.", "price": 140, "veg": true},
+          {"name": "Chole Masala", "desc": "Chickpeas, tangy tomato-onion gravy, dry mango.", "price": 160, "veg": true},
+          {"name": "Amritsari Chole", "desc": "Punjabi dark chickpeas, tea-infused, bold whole spice.", "price": 200, "veg": true}
         ]}
       ]
     },
@@ -116,31 +112,30 @@
       "intro": "Chicken, mutton and egg, cooked the way North Indian kitchens have for generations.",
       "groups": [
         { "name": "Chicken Special", "hi": "चिकन स्पेशल", "items": [
-          { "name": "Butter Chicken", "desc": "Tandoor-roasted chicken, velvety tomato-cashew, cream & butter.", "price": 230, "veg": false },
-          { "name": "Chicken Tikka Masala", "desc": "Smoky tikka in rich, spiced onion-tomato masala.", "price": 250, "veg": false },
-          { "name": "Chicken Angara", "desc": "Charcoal-smoked, bold red chilli gravy. For spice lovers.", "price": 240, "veg": false },
-          { "name": "Chicken Do Pyaza", "desc": "Double onions, caramelised and crunchy, semi-thick masala.", "price": 220, "veg": false },
-          { "name": "Kadai Chicken", "desc": "Bell peppers, onion, tomato, coriander-peppercorn spice.", "price": 220, "veg": false },
-          { "name": "Chicken Masala", "desc": "Classic thick onion-tomato gravy with garam masala.", "price": 210, "veg": false },
-          { "name": "Chicken Curry (Homestyle)", "desc": "Light, slow-simmered with ginger, garlic, whole spice.", "price": 190, "veg": false },
-          { "name": "Chicken Handi", "desc": "Earthen-pot cooked in yogurt and browned-onion gravy.", "prices": [{ "label": "Half", "price": 230 }, { "label": "Full", "price": 420 }], "veg": false },
-          { "name": "Chicken Korma", "desc": "Mughlai cashew, almond and saffron-kissed sauce.", "price": 230, "veg": false },
-          { "name": "Chicken Mughlai", "desc": "Nuts, cream, whole spice and egg-enriched gravy.", "price": 230, "veg": false },
-          { "name": "Chicken Laziz", "desc": "Boneless, cashew-tomato gravy with kasuri methi.", "price": 240, "veg": false },
-          { "name": "Chicken Hyderabadi", "desc": "Nizami green masala of coriander, mint and chilli.", "price": 240, "veg": false }
+          {"name": "Butter Chicken", "desc": "Tandoori chicken in creamy tomato gravy with butter.", "price": 350, "veg": false},
+          {"name": "Chicken Tikka Masala", "desc": "Chargrilled tikka in rich, spiced onion-tomato masala.", "price": 340, "veg": false},
+          {"name": "Chicken Angara", "desc": "Smoky, spicy curry with roasted whole spices.", "price": 340, "veg": false},
+          {"name": "Chicken Do Pyaza", "desc": "Double the onions, aromatic spices.", "price": 320, "veg": false},
+          {"name": "Kadai Chicken", "desc": "Bell peppers, onion, tomato, fresh-ground kadai masala.", "price": 360, "veg": false},
+          {"name": "Chicken Masala", "desc": "Classic thick onion-tomato gravy.", "price": 260, "veg": false},
+          {"name": "Chicken Handi", "desc": "Slow-cooked in a rich, aromatic gravy.", "prices": [{"label": "Full", "price": 420}], "veg": false},
+          {"name": "Chicken Korma", "desc": "Mild, creamy Mughlai: yogurt, nuts, aromatic spice.", "price": 300, "veg": false},
+          {"name": "Chicken Mughlai", "desc": "Royal curry finished with cream, mild spice and egg.", "price": 300, "veg": false},
+          {"name": "Chicken Laziz", "desc": "Velvety, spiced cashew-tomato gravy.", "price": 370, "veg": false},
+          {"name": "Chicken Hyderabadi", "desc": "Spicy green masala of mint, coriander, roasted spice.", "price": 340, "veg": false}
         ]},
         { "name": "Mutton", "hi": "मटन", "items": [
-          { "name": "Mutton Rogan Josh", "desc": "Kashmiri chilli, fennel and whole spice, slow-braised.", "price": 380, "veg": false },
-          { "name": "Mutton Rara", "desc": "Punjabi mutton pieces with spiced kheema in rich gravy.", "price": 350, "veg": false },
-          { "name": "Mutton Masala", "desc": "Thick, heavily spiced onion-tomato masala.", "price": 320, "veg": false },
-          { "name": "Mutton Curry", "desc": "Traditional homestyle curry, ginger, garlic, whole spice.", "price": 300, "veg": false },
-          { "name": "Mutton Handi", "desc": "Clay pot, browned onion and yogurt. Fall-apart tender.", "price": 390, "veg": false },
-          { "name": "Mutton Kheema Ghotala", "desc": "Spiced minced mutton folded with creamy scrambled egg.", "price": 280, "veg": false }
+          {"name": "Mutton Rogan Josh", "desc": "Kashmiri-style, slow-cooked in rich aromatic red gravy.", "price": 380, "veg": false},
+          {"name": "Mutton Rara", "desc": "Mutton pieces with spiced minced mutton, rich gravy.", "price": 450, "veg": false},
+          {"name": "Mutton Masala", "desc": "Thick, hearty spiced onion-tomato masala.", "price": 340, "veg": false},
+          {"name": "Mutton Kadai", "desc": "Bell peppers, onion and fresh-ground kadai spices.", "price": 380, "veg": false},
+          {"name": "Mutton Handi", "desc": "Slow-cooked traditional curry, aromatic whole spice.", "price": 630, "veg": false},
+          {"name": "Mutton Keema", "desc": "Spicy minced mutton cooked on the tawa.", "price": 450, "veg": false}
         ]},
         { "name": "Egg", "hi": "अंडा", "items": [
-          { "name": "Egg Masala", "desc": "Boiled eggs in thick, tangy, spicy onion-tomato masala.", "price": 160, "veg": false },
-          { "name": "Egg Curry", "desc": "Homestyle aromatic onion and tomato gravy.", "price": 150, "veg": false },
-          { "name": "Egg Bhurji", "desc": "Street-style spiced scrambled eggs.", "price": 140, "veg": false }
+          {"name": "Egg Masala", "desc": "Boiled eggs in thick, spicy onion-tomato masala.", "price": 170, "veg": false},
+          {"name": "Egg Bhurji", "desc": "Indian-style scrambled eggs, onion, tomato, coriander.", "price": 150, "veg": false},
+          {"name": "Egg Omelette", "desc": "Fluffy Indian-style omelette.", "price": 100, "veg": false}
         ]}
       ]
     },
@@ -150,24 +145,18 @@
       "intro": "Slow-cooked lentils, and flatbreads made to order.",
       "groups": [
         { "name": "Dal Special", "hi": "दाल स्पेशल", "items": [
-          { "name": "Dal Tadka", "desc": "Toor dal tempered in desi ghee, cumin, garlic, red chilli.", "price": 140, "veg": true },
-          { "name": "Dal Fry", "desc": "Yellow lentils with onion, tomato, ginger and garlic.", "price": 120, "veg": true },
-          { "name": "Butter Dal Fry", "desc": "Finished with a generous dollop of white butter.", "price": 140, "veg": true },
-          { "name": "Dal Makhani", "desc": "Black urad and rajma simmered overnight, cream & butter.", "price": 160, "veg": true }
+          {"name": "Dal Tadka", "desc": "Toor dal in desi ghee, cumin, garlic, dried red chilli.", "price": 160, "veg": true},
+          {"name": "Dal Fry", "desc": "Yellow lentils with onion, tomato, ginger and garlic.", "price": 150, "veg": true},
+          {"name": "Butter Dal Fry", "desc": "Finished with a generous dollop of white butter.", "price": 180, "veg": true},
+          {"name": "Dal Makhani", "desc": "Black urad and rajma simmered overnight, cream & butter.", "price": 210, "veg": true}
         ]},
         { "name": "Roti & Naan", "hi": "रोटी और नान", "items": [
-          { "name": "Chapati", "desc": "Soft whole-wheat tawa bread.", "prices": [{ "label": "Plain", "price": 12 }, { "label": "Butter", "price": 15 }], "veg": true },
-          { "name": "Tandoori Roti", "desc": "Crisp-edged whole wheat, clay-oven baked.", "prices": [{ "label": "Plain", "price": 18 }, { "label": "Butter", "price": 25 }], "veg": true },
-          { "name": "Tandoori Naan", "desc": "Soft, pillowy, blistered in the tandoor.", "prices": [{ "label": "Plain", "price": 25 }, { "label": "Butter", "price": 35 }], "veg": true },
-          { "name": "Kulcha", "desc": "Mildly leavened, coriander and nigella seeds.", "prices": [{ "label": "Plain", "price": 30 }, { "label": "Butter", "price": 35 }], "veg": true },
-          { "name": "Cheese Naan", "desc": "Stuffed with melted cheese, brushed with butter.", "price": 65, "veg": true },
-          { "name": "Cheese Garlic Naan", "desc": "Cheese naan with roasted garlic and coriander.", "price": 75, "veg": true, "tag": "Signature" },
-          { "name": "Stuffed Naan (Aloo / Paneer)", "desc": "Spiced potato or seasoned paneer filling.", "price": 55, "veg": true },
-          { "name": "Laccha Paratha", "desc": "Multi-layered, flaky, brushed with ghee.", "price": 35, "veg": true },
-          { "name": "Roomali Roti", "desc": "Paper-thin, hand-tossed handkerchief bread.", "price": 35, "veg": true }
-        ]},
-        { "name": "Paratha", "hi": "पराठा", "items": [
-          { "name": "Paratha", "desc": "Pan-roasted whole wheat: plain, layered with mint, or stuffed.", "prices": [{ "label": "Plain", "price": 35 }, { "label": "Pudina", "price": 40 }, { "label": "Gobi", "price": 45 }, { "label": "Aloo", "price": 45 }, { "label": "Paneer", "price": 65 }], "veg": true }
+          {"name": "Chapati", "desc": "Soft whole-wheat tawa bread.", "prices": [{"label": "Plain", "price": 16}, {"label": "Butter", "price": 20}], "veg": true},
+          {"name": "Tandoori Roti", "desc": "Crisp-edged whole wheat, clay-oven baked.", "prices": [{"label": "Plain", "price": 20}, {"label": "Butter", "price": 26}], "veg": true},
+          {"name": "Tandoori Naan", "desc": "Soft, pillowy, blistered in the tandoor.", "prices": [{"label": "Plain", "price": 35}, {"label": "Butter", "price": 40}], "veg": true},
+          {"name": "Kulcha", "desc": "Mildly leavened, coriander and nigella seeds.", "prices": [{"label": "Plain", "price": 35}, {"label": "Butter", "price": 40}], "veg": true},
+          {"name": "Garlic Naan", "desc": "Topped with roasted garlic.", "price": 55, "veg": true},
+          {"name": "Laccha Paratha", "desc": "Multi-layered, flaky, brushed with ghee.", "price": 40, "veg": true}
         ]}
       ]
     },
@@ -177,53 +166,96 @@
       "intro": "Every biryani is sealed and slow-cooked, and served with raita & salan.",
       "groups": [
         { "name": "Dum Biryani", "hi": "दम बिरयानी", "items": [
-          { "name": "Ghee Roast Matka Biryani", "desc": "House speciality: desi ghee, coastal spice, sealed in a clay matka.", "prices": [{ "label": "Chicken", "price": 300 }, { "label": "Mutton", "price": 350 }], "veg": false, "tag": "Signature" },
-          { "name": "Mutton Dum Biryani", "desc": "Fall-off-the-bone mutton, birista, kewra, aged basmati.", "price": 340, "veg": false },
-          { "name": "Chicken Tikka Biryani", "desc": "Clay-oven chicken tikka layered with rich masala.", "price": 240, "veg": false },
-          { "name": "Chicken Dum Biryani", "desc": "Overnight-marinated chicken, saffron rice, dough-sealed.", "price": 220, "veg": false },
-          { "name": "Egg Dum Biryani", "desc": "Golden-roasted spiced eggs, herb-infused basmati.", "price": 170, "veg": false },
-          { "name": "Paneer Tikka Biryani", "desc": "Smoky tandoori paneer tikka, fresh herbs.", "price": 180, "veg": true },
-          { "name": "Paneer Biryani", "desc": "Paneer in Mughlai masala, caramelised onion, mint.", "price": 170, "veg": true },
-          { "name": "Veg Dum Biryani", "desc": "Garden vegetables in yogurt and spice, saffron basmati.", "price": 160, "veg": true }
+          {"name": "Special Ghee Roast Biryani", "desc": "House speciality: pure desi ghee, Chettinad spice.", "prices": [{"label": "Chicken", "price": 300}, {"label": "Mutton", "price": 450}], "veg": false, "tag": "Signature"},
+          {"name": "Mutton Dum Biryani", "desc": "Fall-off-the-bone mutton, caramelised onion, kewra, aged basmati.", "price": 410, "veg": false},
+          {"name": "Chicken Tikka Biryani", "desc": "Clay-oven chicken tikka layered with rich masala.", "price": 350, "veg": false},
+          {"name": "Chicken Dum Biryani", "desc": "Overnight-marinated chicken, saffron rice, dough-sealed.", "price": 300, "veg": false},
+          {"name": "Egg Dum Biryani", "desc": "Golden-roasted spiced eggs, herb-infused basmati.", "price": 220, "veg": false},
+          {"name": "Paneer Tikka Biryani", "desc": "Smoky paneer tikka, masala gravy, fresh herbs.", "price": 300, "veg": true},
+          {"name": "Paneer Biryani", "desc": "Paneer in Mughlai masala, caramelised onion, mint.", "price": 240, "veg": true},
+          {"name": "Veg Dum Biryani", "desc": "Garden vegetables in yogurt and spice, saffron basmati.", "price": 250, "veg": true}
         ]},
         { "name": "Rice & Pulao", "hi": "चावल और पुलाव", "items": [
-          { "name": "Steam Rice", "desc": "Fluffy long-grain basmati.", "price": 100, "veg": true },
-          { "name": "Jeera Rice", "desc": "Tempered in ghee with roasted cumin.", "price": 120, "veg": true },
-          { "name": "Veg Pulao", "desc": "Seasonal vegetables and whole garam masala.", "price": 150, "veg": true },
-          { "name": "Peas / Paneer Pulao", "desc": "Sweet green peas or pan-seared paneer.", "prices": [{ "label": "Peas", "price": 140 }, { "label": "Paneer", "price": 170 }], "veg": true },
-          { "name": "Kashmiri Pulao", "desc": "Mildly sweet, saffron, dry fruits and fresh fruit.", "price": 160, "veg": true },
-          { "name": "Dal Khichadi", "desc": "Lentils and rice, plain or with garlic-cumin tadka.", "prices": [{ "label": "Plain", "price": 150 }, { "label": "Tadka", "price": 160 }], "veg": true }
+          {"name": "Steamed Rice", "desc": "Fluffy long-grain basmati.", "price": 100, "veg": true},
+          {"name": "Jeera Rice", "desc": "Tempered in ghee with roasted cumin.", "price": 120, "veg": true},
+          {"name": "Veg Pulao", "desc": "Seasonal vegetables and whole spices.", "price": 170, "veg": true},
+          {"name": "Peas / Paneer Pulao", "desc": "Sweet green peas or pan-seared paneer.", "prices": [{"label": "Peas", "price": 160}, {"label": "Paneer", "price": 170}], "veg": true},
+          {"name": "Dal Khichdi", "desc": "Lentils and rice, with optional cumin-ghee tadka.", "prices": [{"label": "Plain", "price": 160}, {"label": "Tadka", "price": 180}], "veg": true}
         ]}
       ],
       "byKilo": [
-        { "label": "Veg", "price": 1000, "veg": true },
-        { "label": "Paneer", "price": 1200, "veg": true },
-        { "label": "Chicken", "price": 1350, "veg": false },
-        { "label": "Mutton", "price": 1800, "veg": false }
+        {"label": "Veg", "price": 1000, "veg": true},
+        {"label": "Paneer", "price": 1200, "veg": true},
+        {"label": "Chicken", "price": 1550, "veg": false},
+        {"label": "Mutton", "price": 1800, "veg": false}
+      ]
+    },
+    {
+      "id": "chinese", "name": "Chinese", "hi": "चाइनीज़",
+      "kicker": "Authentic Indo-Chinese · from the wok",
+      "intro": "Wok-tossed over high flame. Most starters come dry or in gravy.",
+      "groups": [
+        { "name": "Veg Starters", "hi": "शाकाहारी स्टार्टर्स", "items": [
+          {"name": "Veg Manchurian", "desc": "Fried vegetable dumplings in savoury soy, ginger and garlic.", "prices": [{"label": "Dry", "price": 190}, {"label": "Gravy", "price": 200}], "veg": true},
+          {"name": "Paneer Chilli", "desc": "Paneer with bell peppers, onion and spicy chilli-soy glaze.", "prices": [{"label": "Dry", "price": 230}, {"label": "Gravy", "price": 240}], "veg": true},
+          {"name": "Mushroom Chilli", "desc": "Button mushrooms, crunchy capsicum, spring onion, spicy sauce.", "prices": [{"label": "Dry", "price": 210}, {"label": "Gravy", "price": 220}], "veg": true},
+          {"name": "Paneer 65", "desc": "Crispy paneer, tangy South-style chilli-garlic seasoning.", "price": 220, "veg": true},
+          {"name": "Veg Crispy", "desc": "Batter-fried vegetables in a sweet, spicy, tangy chilli glaze.", "price": 190, "veg": true},
+          {"name": "Chilli Potato", "desc": "Crisp potato fingers, sesame, spring onion, chilli sauce.", "price": 150, "veg": true}
+        ]},
+        { "name": "Non-Veg Starters", "hi": "मांसाहारी स्टार्टर्स", "items": [
+          {"name": "Chicken Manchurian", "desc": "Chicken in ginger, garlic, coriander and dark soy.", "prices": [{"label": "Dry", "price": 230}, {"label": "Gravy", "price": 240}], "veg": false},
+          {"name": "Chicken Chilli", "desc": "Boneless chicken stir-fried with green chilli, onion, capsicum.", "prices": [{"label": "Dry", "price": 250}, {"label": "Gravy", "price": 260}], "veg": false},
+          {"name": "Chicken Lollipop", "desc": "Spiced wings, fried crisp or coated in fiery Schezwan.", "prices": [{"label": "Dry", "price": 240}, {"label": "Gravy", "price": 350}], "veg": false},
+          {"name": "Chicken 65", "desc": "Crispy boneless chicken, curry leaves, red chilli tempering.", "price": 220, "veg": false},
+          {"name": "Chicken Crispy", "desc": "Crunchy chicken strips in a sweet and spicy garlic glaze.", "price": 280, "veg": false},
+          {"name": "Kung Pao Chicken", "desc": "Diced chicken, roasted peanuts, dry red chilli, sweet-spicy sauce.", "price": 260, "veg": false},
+          {"name": "Burnt Garlic Chicken", "desc": "Smoky wok sauce finished with golden roasted garlic.", "price": 250, "veg": false}
+        ]},
+        { "name": "Fried Rice", "hi": "फ़्राइड राइस", "items": [
+          {"name": "Veg Fried Rice", "desc": "Fresh-chopped vegetables and soy sauce.", "price": 150, "veg": true},
+          {"name": "Veg Schezwan Fried Rice", "desc": "Spicy, with house-made Schezwan sauce.", "price": 170, "veg": true},
+          {"name": "Veg Triple Schezwan Fried Rice", "desc": "Schezwan rice and noodles, topped with veg Manchurian gravy.", "price": 250, "veg": true},
+          {"name": "Veg Manchurian Rice", "desc": "Fried rice with crispy veg Manchurian in savoury gravy.", "price": 230, "veg": true},
+          {"name": "Veg Chopper Rice", "desc": "Fried rice under a rich, tangy vegetable chopper gravy.", "price": 230, "veg": true},
+          {"name": "Burnt Garlic Chilli Rice", "desc": "Crispy golden garlic, green chilli and spring onion.", "price": 230, "veg": true},
+          {"name": "Chicken Fried Rice", "desc": "Shredded chicken, scrambled egg and crisp vegetables.", "price": 180, "veg": false},
+          {"name": "Chicken Schezwan Fried Rice", "desc": "Fiery Schezwan rice with juicy chicken and spring onion.", "price": 220, "veg": false},
+          {"name": "Chicken Triple Schezwan Fried Rice", "desc": "Chicken Schezwan rice, crispy noodles, spicy chicken gravy.", "price": 280, "veg": false},
+          {"name": "Chicken Manchurian Rice", "desc": "Fried rice with chicken Manchurian in soy-garlic gravy.", "price": 230, "veg": false},
+          {"name": "Chicken Chopper Rice", "desc": "Chicken fried rice crowned with thick, spicy chopper gravy.", "price": 240, "veg": false}
+        ]},
+        { "name": "Noodles", "hi": "नूडल्स", "items": [
+          {"name": "Veg Hakka Noodles", "desc": "Stir-fried with cabbage, carrot, capsicum and spring onion.", "price": 170, "veg": true},
+          {"name": "Veg Schezwan Noodles", "desc": "Hakka noodles in spicy, garlicky Schezwan chilli paste.", "price": 180, "veg": true},
+          {"name": "Veg Triple Schezwan Noodles", "desc": "Schezwan noodles, crispy fried noodles, veg Manchurian gravy.", "price": 250, "veg": true},
+          {"name": "Veg Burnt Garlic Chilli Noodles", "desc": "Roasted garlic flakes, fresh red chilli, mixed veggies.", "price": 230, "veg": true},
+          {"name": "Veg Singapore Noodles", "desc": "Thin noodles with exotic veggies, mild curry spice.", "price": 220, "veg": true},
+          {"name": "Chicken Hakka Noodles", "desc": "Tender chicken strips, egg and julienned vegetables.", "price": 190, "veg": false},
+          {"name": "Chicken Schezwan Noodles", "desc": "Fiery Schezwan noodles, chicken and crunchy spring onion.", "price": 200, "veg": false},
+          {"name": "Chicken Triple Schezwan Noodles", "desc": "Schezwan noodles, crispy noodles and spicy chicken gravy.", "price": 280, "veg": false},
+          {"name": "Chicken Burnt Garlic Chilli Noodles", "desc": "Crispy golden garlic and spicy chilli oil.", "price": 230, "veg": false},
+          {"name": "Chicken Singapore Noodles", "desc": "Curry-flavoured noodles, chicken strips, egg, bell peppers.", "price": 230, "veg": false}
+        ]}
       ]
     },
     {
       "id": "sides", "name": "Sides & Drinks", "hi": "साथ में",
-      "kicker": "Salads, raita, sweets & sips",
+      "kicker": "Salads, raita & sips",
       "intro": "The little things that complete a good Indian meal.",
       "groups": [
         { "name": "Salads & Sides", "hi": "सलाद", "items": [
-          { "name": "Fresh Green Salad", "desc": "Cucumber, tomato, onion, carrot, radish, lemon, green chilli.", "price": 70, "veg": true },
-          { "name": "Russian Salad", "desc": "Potato, carrot, peas and pineapple in creamy mayonnaise.", "price": 140, "veg": true },
-          { "name": "Plain Curd (200 g)", "desc": "Thick, fresh homestyle yogurt, served chilled.", "price": 40, "veg": true },
-          { "name": "Raita", "desc": "Chilled whisked yogurt with roasted cumin, black salt and coriander.", "prices": [{ "label": "Mix Veg", "price": 70 }, { "label": "Boondi", "price": 75 }, { "label": "Pineapple", "price": 90 }, { "label": "Cucumber", "price": 100 }], "veg": true },
-          { "name": "Papad", "desc": "Crisp lentil wafers: flame-roasted, fried, or topped with onion, tomato & chaat masala.", "prices": [{ "label": "Roasted", "price": 20 }, { "label": "Fry", "price": 25 }, { "label": "Masala", "price": 30 }], "veg": true }
-        ]},
-        { "name": "Sweets", "hi": "मिठाई", "items": [
-          { "name": "Gulab Jamun (2 pcs)", "desc": "Khoya dumplings in warm cardamom and rose syrup.", "price": 30, "veg": true }
+          {"name": "Fresh Green Salad", "desc": "Cucumber, tomato, onion, carrot, radish, lemon, green chilli.", "price": 100, "veg": true},
+          {"name": "Plain Curd (200 g)", "desc": "Thick, fresh homestyle yogurt, served chilled.", "price": 60, "veg": true},
+          {"name": "Raita", "desc": "Chilled whisked yogurt with roasted cumin, black salt and coriander.", "prices": [{"label": "Mix Veg", "price": 100}, {"label": "Boondi", "price": 100}, {"label": "Cucumber", "price": 100}], "veg": true},
+          {"name": "Papad", "desc": "Crisp lentil wafers: flame-roasted, fried, or topped with onion, tomato & chaat masala.", "prices": [{"label": "Roasted", "price": 20}, {"label": "Fried", "price": 25}, {"label": "Masala", "price": 30}], "veg": true}
         ]},
         { "name": "Beverages", "hi": "पेय", "items": [
-          { "name": "Buttermilk (Chaas)", "desc": "Spiced with roasted cumin, mint and black salt.", "price": 40, "veg": true },
-          { "name": "Punjabi Lassi", "desc": "Thick, sweet, churned yogurt topped with malai.", "price": 80, "veg": true },
-          { "name": "Virgin Mojito", "desc": "Fresh mint, lime and chilled soda.", "price": 90, "veg": true },
-          { "name": "Fresh Lime Soda", "desc": "Sweet, salted or mixed.", "price": 50, "veg": true },
-          { "name": "Mineral Water", "desc": "Sealed packaged drinking water.", "price": "MRP", "veg": true },
-          { "name": "Soft Drinks", "desc": "Chilled can or bottle.", "price": "MRP", "veg": true }
+          {"name": "Buttermilk (Chaas)", "desc": "Roasted cumin, fresh mint, black salt.", "price": 40, "veg": true},
+          {"name": "Punjabi Lassi", "desc": "Thick, sweet, churned yogurt topped with malai.", "price": 80, "veg": true},
+          {"name": "Fresh Lime Soda", "desc": "Sweet, salted or mixed.", "price": 110, "veg": true},
+          {"name": "Mineral Water", "desc": "Sealed packaged drinking water.", "price": "MRP", "veg": true},
+          {"name": "Soft Drinks", "desc": "Chilled can or bottle.", "price": "MRP", "veg": true}
         ]}
       ]
     }
