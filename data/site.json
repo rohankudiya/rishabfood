@@ -1,7 +1,7 @@
 {
   "_comment": "Client details still to come (Project Notes, section 3). Empty strings render as clearly marked placeholders. mapsUrl opens directions to the pin the client shared (https://maps.app.goo.gl/D1zLe8xYcPm6b6sn9, Antop Hill, Mumbai 400037); swap it for the Google listing link once the shop is on Maps. address is from the client's old printed menu (photo, 2026-12-31) and links to pinUrl, the client's own pin. orderHours (11 AM to 11 PM, Indian time; closedDays uses 0 = Sunday) was confirmed by the client on 2026-12-31.",
   "name": "Rishab Food",
-  "nameHi": "ऋषभ फूड",
+  "nameHi": "ऋषब फूड",
   "cuisines": ["Indian", "Chinese", "Tandoor", "Shawarma"],
   "area": "Antop Hill, Mumbai",
   "address": "Ground Floor, Correia House 1, M.T. Vishwasrao Road, Near Sengol Hospital, Wadala (East), Antop Hill, Mumbai 400037",
