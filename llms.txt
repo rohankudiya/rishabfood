@@ -1,12 +1,13 @@
 # Rishab Food (ऋषब फूड)
 
-> Rishab Food is a restaurant kitchen in Mumbai, India, cooking Indian, Chinese, Tandoor and Shawarma food to order: a charcoal tandoor, an Indo-Chinese wok, a shawarma spit and sealed dum biryani pots. Order on WhatsApp for pickup or delivery; pay by UPI or cash.
+> Rishab Food is a restaurant kitchen in Mumbai, India, cooking Indian, Chinese, Tandoor and Shawarma food to order: a charcoal tandoor, an Indo-Chinese wok, a shawarma spit and sealed dum biryani pots. Dine in, or order on WhatsApp for takeaway or delivery; pay by UPI or cash.
 
 ## Contact and ordering
 
 - Location: Ground Floor, Correia House 1, M.T. Vishwasrao Road, Near Sengol Hospital, Wadala (East), Antop Hill, Mumbai 400037
 - Directions: https://www.google.com/maps/dir/?api=1&destination=19.0222532,72.862984
 - Opening hours: 11 AM – 11 PM
+- Service: Dine-in · Takeaway · Delivery. Free home delivery, only in Antop Hill, minimum order ₹300
 - Phone: +91 96533 28787, +91 96536 48787
 - WhatsApp orders: +91 96533 28787 (the website builds the order message: https://rohankudiya.github.io/rishabfood/#menu)
 - Instagram: https://www.instagram.com/rishabfood.in/

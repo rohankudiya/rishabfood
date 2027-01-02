@@ -106,7 +106,7 @@ def jsonld(site, menu) -> dict:
         "url": LIVE,
         "logo": LIVE + "assets/logo-mark.svg",
         "description": "Charcoal tandoor, Indo-Chinese wok, shawarma spit and dum biryani, cooked to order. "
-                       "Order on WhatsApp for pickup or delivery.",
+                       "Dine in, or order on WhatsApp for takeaway or delivery.",
         "servesCuisine": site["cuisines"],
         "priceRange": f"₹{min(nums)}–₹{max(nums)}",
         "currenciesAccepted": "INR",
@@ -144,7 +144,7 @@ def llms_txt(site, menu) -> str:
     L = [f"# {site['name']} ({site['nameHi']})", "",
          f"> {site['name']} is a restaurant kitchen in Mumbai, India, cooking {', '.join(site['cuisines'][:-1])} "
          f"and {site['cuisines'][-1]} food to order: a charcoal tandoor, an Indo-Chinese wok, a shawarma spit "
-         "and sealed dum biryani pots. Order on WhatsApp for pickup or delivery; pay by UPI or cash.", "",
+         "and sealed dum biryani pots. Dine in, or order on WhatsApp for takeaway or delivery; pay by UPI or cash.", "",
          "## Contact and ordering", ""]
     if site.get("address"):
         L.append(f"- Location: {site['address']}")
@@ -152,6 +152,8 @@ def llms_txt(site, menu) -> str:
         L.append(f"- Directions: {site['mapsUrl']}")
     if site.get("hours"):
         L.append(f"- Opening hours: {site['hours']}")
+    if site.get("service"):
+        L.append(f"- Service: {site['service']}. Free home delivery, only in {site['delivery']['area']}, minimum order ₹{site['delivery']['minOrder']}")
     if site.get("phone"):
         L.append(f"- Phone: {site['phone']}" + (f", {site['phone2']}" if site.get("phone2") else ""))
     if site.get("whatsapp"):

@@ -88,6 +88,9 @@ function totals() {
   return { items, sum, mrp };
 }
 
+// Delivery has a minimum order (site.json delivery). MRP items have no price here, so they don't count.
+const shortOfMin = () => `Add ${inr(siteRef.delivery.minOrder - totals().sum)} more for delivery, or choose Pickup.`;
+
 /* ---------- UI ---------- */
 
 let ui;
@@ -134,6 +137,9 @@ function sync() {
     </li>`).join('');
   $('[data-sum]', ui.dialog).textContent = inr(sum) + (mrp ? ' + MRP items' : '');
   $('[data-cart-notice]', ui.dialog).textContent = cartNotice;
+  $('[data-order-err]', ui.dialog).textContent = '';
+  const { area, minOrder } = siteRef.delivery;
+  $('[data-delivery-note]', ui.dialog).textContent = `Free home delivery, only in ${area}. Minimum order ${inr(minOrder)}.${sum < minOrder ? ` ${shortOfMin()}` : ''}`;
   $$('[data-add]').forEach((b) => { b.disabled = (cart.get(b.dataset.add)?.qty || 0) >= MAX_QTY; });
   if (items === 0 && ui.dialog.open && ui.done.hidden) close();
 }
@@ -187,7 +193,7 @@ function message(id, f) {
     '',
     `*Total: ${inr(sum)}*${mrp ? ' + MRP items' : ''}`,
     'Taxes/packaging as applicable',
-    f.type === 'Delivery' ? 'Delivery charge: to be confirmed' : null,
+    f.type === 'Delivery' ? `Delivery: free, only in ${siteRef.delivery.area}` : null,
     '',
     `Type: ${f.type}`,
     `Name: ${f.name}`,
@@ -242,6 +248,7 @@ export function initOrder({ site, menu, lenis }) {
             <label><input type="radio" name="type" value="Pickup" checked><span>Pickup</span></label>
             <label><input type="radio" name="type" value="Delivery"><span>Delivery</span></label>
           </fieldset>
+          <p class="order__notice" data-delivery-note hidden></p>
           <label class="field"><span>Your name</span><input name="name" autocomplete="name" maxlength="60" required></label>
           <label class="field" data-address hidden><span>Delivery address</span><textarea name="address" rows="2" autocomplete="street-address" maxlength="300"></textarea></label>
           <fieldset class="seg">
@@ -303,6 +310,8 @@ export function initOrder({ site, menu, lenis }) {
   form.addEventListener('change', () => {
     const delivery = fe.type.value === 'Delivery';
     $('[data-address]', form).hidden = !delivery;
+    $('[data-delivery-note]', form).hidden = !delivery;
+    $('[data-order-err]', form).textContent = '';
   });
 
   form.addEventListener('submit', (e) => {
@@ -316,6 +325,7 @@ export function initOrder({ site, menu, lenis }) {
     };
     const err = $('[data-order-err]', form);
     if (!refreshOpen()) { err.textContent = ''; return; }
+    if (f.type === 'Delivery' && totals().sum < site.delivery.minOrder) { err.textContent = shortOfMin(); return; }
     if (!f.name) { err.textContent = 'Please add your name.'; fe.name.focus(); return; }
     if (f.type === 'Delivery' && !f.address) { err.textContent = 'Please add the delivery address.'; fe.address.focus(); return; }
     err.textContent = '';
